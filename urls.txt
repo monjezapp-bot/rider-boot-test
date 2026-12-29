@@ -1,5 +1,4 @@
-https://instinct-chat-updates.pages.dev/instinct-chat-0.1.65.apk?cb=1798587299
+https://instinct-chat-updates.pages.dev/instinct-chat-0.1.65.apk?cb=1798587551
 https://togo-rider-dl.pages.dev/apk/ichat/instinct-chat-0.1.68-fix.apk
 com.instinct.chat
 .ChatActivity
---el conv 1 --es title Test
