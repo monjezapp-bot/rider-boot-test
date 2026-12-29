@@ -1,0 +1,7 @@
+Starting: Intent { cmp=com.instinct.chat/.ChatActivity (has extras) }
+Status: ok
+LaunchState: COLD
+Activity: com.instinct.chat/.ChatActivity
+TotalTime: 1197
+WaitTime: 1199
+Complete

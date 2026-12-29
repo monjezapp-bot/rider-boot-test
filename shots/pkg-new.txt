@@ -1,23 +1,23 @@
 Activity Resolver Table:
   Full MIME Types:
       video/*:
-        9bcd2c6 com.instinct.chat/.ChatActivity filter 665a5b4
+        fd565d8 com.instinct.chat/.ChatActivity filter 456cc16
           Action: "android.intent.action.SEND"
           Category: "android.intent.category.DEFAULT"
           StaticType: "video"
           mPriority=0, mOrder=0, mHasStaticPartialTypes=true, mHasDynamicPartialTypes=false
-        9bcd2c6 com.instinct.chat/.ChatActivity filter d235552
+        fd565d8 com.instinct.chat/.ChatActivity filter 4270784
           Action: "android.intent.action.SEND_MULTIPLE"
           Category: "android.intent.category.DEFAULT"
           StaticType: "video"
           mPriority=0, mOrder=0, mHasStaticPartialTypes=true, mHasDynamicPartialTypes=false
       image/*:
-        9bcd2c6 com.instinct.chat/.ChatActivity filter 8c24287
+        fd565d8 com.instinct.chat/.ChatActivity filter ff45d31
           Action: "android.intent.action.SEND"
           Category: "android.intent.category.DEFAULT"
           StaticType: "image"
           mPriority=0, mOrder=0, mHasStaticPartialTypes=true, mHasDynamicPartialTypes=false
-        9bcd2c6 com.instinct.chat/.ChatActivity filter efc95dd
+        fd565d8 com.instinct.chat/.ChatActivity filter a27c997
           Action: "android.intent.action.SEND_MULTIPLE"
           Category: "android.intent.category.DEFAULT"
           StaticType: "image"
@@ -25,23 +25,23 @@ Activity Resolver Table:
 
   Wild MIME Types:
       image:
-        9bcd2c6 com.instinct.chat/.ChatActivity filter 8c24287
+        fd565d8 com.instinct.chat/.ChatActivity filter ff45d31
           Action: "android.intent.action.SEND"
           Category: "android.intent.category.DEFAULT"
           StaticType: "image"
           mPriority=0, mOrder=0, mHasStaticPartialTypes=true, mHasDynamicPartialTypes=false
-        9bcd2c6 com.instinct.chat/.ChatActivity filter efc95dd
+        fd565d8 com.instinct.chat/.ChatActivity filter a27c997
           Action: "android.intent.action.SEND_MULTIPLE"
           Category: "android.intent.category.DEFAULT"
           StaticType: "image"
           mPriority=0, mOrder=0, mHasStaticPartialTypes=true, mHasDynamicPartialTypes=false
       video:
-        9bcd2c6 com.instinct.chat/.ChatActivity filter 665a5b4
+        fd565d8 com.instinct.chat/.ChatActivity filter 456cc16
           Action: "android.intent.action.SEND"
           Category: "android.intent.category.DEFAULT"
           StaticType: "video"
           mPriority=0, mOrder=0, mHasStaticPartialTypes=true, mHasDynamicPartialTypes=false
-        9bcd2c6 com.instinct.chat/.ChatActivity filter d235552
+        fd565d8 com.instinct.chat/.ChatActivity filter 4270784
           Action: "android.intent.action.SEND_MULTIPLE"
           Category: "android.intent.category.DEFAULT"
           StaticType: "video"
@@ -49,29 +49,29 @@ Activity Resolver Table:
 
   Non-Data Actions:
       android.intent.action.MAIN:
-        7758108 com.instinct.chat/.LoginActivity filter e8890a1
+        37ba54a com.instinct.chat/.LoginActivity filter 93e1cbb
           Action: "android.intent.action.MAIN"
           Category: "android.intent.category.LAUNCHER"
 
   MIME Typed Actions:
       android.intent.action.SEND:
-        9bcd2c6 com.instinct.chat/.ChatActivity filter 8c24287
+        fd565d8 com.instinct.chat/.ChatActivity filter ff45d31
           Action: "android.intent.action.SEND"
           Category: "android.intent.category.DEFAULT"
           StaticType: "image"
           mPriority=0, mOrder=0, mHasStaticPartialTypes=true, mHasDynamicPartialTypes=false
-        9bcd2c6 com.instinct.chat/.ChatActivity filter 665a5b4
+        fd565d8 com.instinct.chat/.ChatActivity filter 456cc16
           Action: "android.intent.action.SEND"
           Category: "android.intent.category.DEFAULT"
           StaticType: "video"
           mPriority=0, mOrder=0, mHasStaticPartialTypes=true, mHasDynamicPartialTypes=false
       android.intent.action.SEND_MULTIPLE:
-        9bcd2c6 com.instinct.chat/.ChatActivity filter efc95dd
+        fd565d8 com.instinct.chat/.ChatActivity filter a27c997
           Action: "android.intent.action.SEND_MULTIPLE"
           Category: "android.intent.category.DEFAULT"
           StaticType: "image"
           mPriority=0, mOrder=0, mHasStaticPartialTypes=true, mHasDynamicPartialTypes=false
-        9bcd2c6 com.instinct.chat/.ChatActivity filter d235552
+        fd565d8 com.instinct.chat/.ChatActivity filter 4270784
           Action: "android.intent.action.SEND_MULTIPLE"
           Category: "android.intent.category.DEFAULT"
           StaticType: "video"
@@ -80,41 +80,41 @@ Activity Resolver Table:
 Receiver Resolver Table:
   Non-Data Actions:
       com.instinct.chat.INSTALL_STATUS:
-        b768023 com.instinct.chat/.InstallReceiver filter a916920
+        d009b6d com.instinct.chat/.InstallReceiver filter beb93a2
           Action: "com.instinct.chat.INSTALL_STATUS"
       android.intent.action.BOOT_COMPLETED:
-        cb1b2d9 com.instinct.chat/.BootReceiver filter 8fd749e
+        b956833 com.instinct.chat/.BootReceiver filter ecf17f0
           Action: "android.intent.action.BOOT_COMPLETED"
 
 Domain verification status:
 
 Registered ContentProviders:
   com.instinct.chat/.ApkProvider:
-    Provider{a924050 com.instinct.chat/.ApkProvider}
+    Provider{e589229 com.instinct.chat/.ApkProvider}
 
 ContentProvider Authorities:
   [com.instinct.chat.apk]:
-    Provider{a924050 com.instinct.chat/.ApkProvider}
-      applicationInfo=ApplicationInfo{dbdf249 com.instinct.chat}
+    Provider{e589229 com.instinct.chat/.ApkProvider}
+      applicationInfo=ApplicationInfo{cf4e9ae com.instinct.chat}
 
 Key Set Manager:
   [com.instinct.chat]
       Signing KeySets: 56
 
 Packages:
-  Package [com.instinct.chat] (728974e):
+  Package [com.instinct.chat] (e0eb34f):
     appId=10192
-    pkg=Package{eb6606f com.instinct.chat}
-    codePath=/data/app/~~3QqzHynaQy_xomniOXDmPQ==/com.instinct.chat-jXi0obIG2cj65iqQtA9gRQ==
-    resourcePath=/data/app/~~3QqzHynaQy_xomniOXDmPQ==/com.instinct.chat-jXi0obIG2cj65iqQtA9gRQ==
-    legacyNativeLibraryDir=/data/app/~~3QqzHynaQy_xomniOXDmPQ==/com.instinct.chat-jXi0obIG2cj65iqQtA9gRQ==/lib
+    pkg=Package{4fe9adc com.instinct.chat}
+    codePath=/data/app/~~BEn6axtc-o9kqMFeNIQQcA==/com.instinct.chat-pCjss2rWYs0r1NrQDUM-TQ==
+    resourcePath=/data/app/~~BEn6axtc-o9kqMFeNIQQcA==/com.instinct.chat-pCjss2rWYs0r1NrQDUM-TQ==
+    legacyNativeLibraryDir=/data/app/~~BEn6axtc-o9kqMFeNIQQcA==/com.instinct.chat-pCjss2rWYs0r1NrQDUM-TQ==/lib
     extractNativeLibs=true
     primaryCpuAbi=null
     secondaryCpuAbi=null
     cpuAbiOverride=null
-    versionCode=68 minSdk=23 targetSdk=34
+    versionCode=69 minSdk=23 targetSdk=34
     minExtensionVersions=[]
-    versionName=0.1.67
+    versionName=0.1.68
     usesNonSdkApi=false
     splits=[base]
     apkSigningVersion=3
@@ -123,15 +123,15 @@ Packages:
     forceQueryable=false
     dataDir=/data/user/0/com.instinct.chat
     supportsScreens=[small, medium, large, xlarge, resizeable, anyDensity]
-    timeStamp=2026-12-29 23:32:13
-    lastUpdateTime=2026-12-29 23:32:13
+    timeStamp=2026-12-29 23:37:28
+    lastUpdateTime=2026-12-29 23:37:28
     installerPackageName=null
     installerPackageUid=-1
     initiatingPackageName=com.android.shell
     originatingPackageName=null
     packageSource=1
     appMetadataFilePath=null
-    signatures=PackageSignatures{d877ad6 version:3, signatures:[8bc64496], past signatures:[]}
+    signatures=PackageSignatures{545a8e0 version:3, signatures:[8bc64496], past signatures:[]}
     installPermissionsFixed=true
     pkgFlags=[ HAS_CODE ALLOW_CLEAR_USER_DATA ]
     privatePkgFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION ALLOW_AUDIO_PLAYBACK_CAPTURE PRIVATE_FLAG_ALLOW_NATIVE_HEAP_POINTER_TAGGING ]
@@ -160,9 +160,9 @@ Packages:
       android.permission.ACCESS_NETWORK_STATE: granted=true
       android.permission.VIBRATE: granted=true
       android.permission.REQUEST_INSTALL_PACKAGES: granted=false
-    User 0: ceDataInode=319665 installed=true hidden=false suspended=false distractionFlags=0 stopped=false notLaunched=false enabled=0 instant=false virtual=false
+    User 0: ceDataInode=320010 installed=true hidden=false suspended=false distractionFlags=0 stopped=false notLaunched=false enabled=0 instant=false virtual=false
       installReason=0
-      firstInstallTime=2026-12-29 23:31:44
+      firstInstallTime=2026-12-29 23:37:13
       uninstallReason=0
       overlay paths:
         /product/overlay/EmulationPixel6/EmulationPixel6Overlay.apk
@@ -172,10 +172,10 @@ Packages:
         /product/overlay/NavigationBarModeGestural/NavigationBarModeGesturalOverlay.apk
       gids=[3003]
       runtime permissions:
-        android.permission.POST_NOTIFICATIONS: granted=true, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
-        android.permission.ACCESS_FINE_LOCATION: granted=true, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
+        android.permission.POST_NOTIFICATIONS: granted=false, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
+        android.permission.ACCESS_FINE_LOCATION: granted=false, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
         android.permission.READ_MEDIA_VISUAL_USER_SELECTED: granted=false, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
-        android.permission.ACCESS_COARSE_LOCATION: granted=true, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
+        android.permission.ACCESS_COARSE_LOCATION: granted=false, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
         android.permission.READ_MEDIA_IMAGES: granted=false, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
         android.permission.READ_MEDIA_VIDEO: granted=false, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
         android.permission.RECORD_AUDIO: granted=false, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
@@ -198,10 +198,10 @@ Queries:
 
 Dexopt state:
   [com.instinct.chat]
-    path: /data/app/~~3QqzHynaQy_xomniOXDmPQ==/com.instinct.chat-jXi0obIG2cj65iqQtA9gRQ==/base.apk
+    path: /data/app/~~BEn6axtc-o9kqMFeNIQQcA==/com.instinct.chat-pCjss2rWYs0r1NrQDUM-TQ==/base.apk
       x86_64: [status=verify] [reason=install] [primary-abi]
-        [location is /data/app/~~3QqzHynaQy_xomniOXDmPQ==/com.instinct.chat-jXi0obIG2cj65iqQtA9gRQ==/oat/x86_64/base.odex]
+        [location is /data/app/~~BEn6axtc-o9kqMFeNIQQcA==/com.instinct.chat-pCjss2rWYs0r1NrQDUM-TQ==/oat/x86_64/base.odex]
 
 Compiler stats:
   [com.instinct.chat]
-     base.apk - 286
+     base.apk - 198
