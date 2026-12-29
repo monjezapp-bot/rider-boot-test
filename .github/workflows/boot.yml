@@ -1,14 +1,9 @@
 name: boot
 on:
   workflow_dispatch:
-    inputs:
-      base_url:
-        description: "APK to install first (baseline)"
-        required: true
-      new_url:
-        description: "APK to install over it (optional)"
-        required: false
-        default: ""
+  push:
+    paths:
+      - urls.txt
 permissions:
   contents: write
 jobs:
@@ -21,11 +16,16 @@ jobs:
         run: |
           set -e
           mkdir -p shots
-          curl -fL --retry 3 -o base.apk "${{ inputs.base_url }}"
+          cp urls.txt shots/urls.txt
+          BASE=$(sed -n '1p' urls.txt)
+          NEW=$(sed -n '2p' urls.txt || true)
+          echo "base=$BASE"
+          curl -fL --retry 3 -o base.apk "$BASE"
           sha256sum base.apk | tee shots/base.sha256
           ls -l base.apk
-          if [ -n "${{ inputs.new_url }}" ]; then
-            curl -fL --retry 3 -o new.apk "${{ inputs.new_url }}"
+          if [ -n "$NEW" ]; then
+            echo "new=$NEW"
+            curl -fL --retry 3 -o new.apk "$NEW"
             sha256sum new.apk | tee shots/new.sha256
             ls -l new.apk
           fi
