@@ -1,7 +1,7 @@
-Starting: Intent { cmp=com.instinct.chat/.ChatActivity }
+Starting: Intent { cmp=dev.togo.rider.offlinemap/.MainActivity }
 Status: ok
 LaunchState: COLD
-Activity: com.instinct.chat/.LoginActivity
-TotalTime: 3488
-WaitTime: 3509
+Activity: dev.togo.rider.offlinemap/.MainActivity
+TotalTime: 2228
+WaitTime: 2347
 Complete

@@ -1,1 +1,1 @@
-com.instinct.chat
+dev.togo.rider.offlinemap

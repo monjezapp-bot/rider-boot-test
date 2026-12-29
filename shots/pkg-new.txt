@@ -1,168 +1,124 @@
 Activity Resolver Table:
-  Full MIME Types:
-      video/*:
-        82941f2 com.instinct.chat/.ChatActivity filter d97b6c0
-          Action: "android.intent.action.SEND"
-          Category: "android.intent.category.DEFAULT"
-          StaticType: "video"
-          mPriority=0, mOrder=0, mHasStaticPartialTypes=true, mHasDynamicPartialTypes=false
-        82941f2 com.instinct.chat/.ChatActivity filter 858b3e
-          Action: "android.intent.action.SEND_MULTIPLE"
-          Category: "android.intent.category.DEFAULT"
-          StaticType: "video"
-          mPriority=0, mOrder=0, mHasStaticPartialTypes=true, mHasDynamicPartialTypes=false
-      image/*:
-        82941f2 com.instinct.chat/.ChatActivity filter ed50043
-          Action: "android.intent.action.SEND"
-          Category: "android.intent.category.DEFAULT"
-          StaticType: "image"
-          mPriority=0, mOrder=0, mHasStaticPartialTypes=true, mHasDynamicPartialTypes=false
-        82941f2 com.instinct.chat/.ChatActivity filter bc77ff9
-          Action: "android.intent.action.SEND_MULTIPLE"
-          Category: "android.intent.category.DEFAULT"
-          StaticType: "image"
-          mPriority=0, mOrder=0, mHasStaticPartialTypes=true, mHasDynamicPartialTypes=false
-
-  Wild MIME Types:
-      image:
-        82941f2 com.instinct.chat/.ChatActivity filter ed50043
-          Action: "android.intent.action.SEND"
-          Category: "android.intent.category.DEFAULT"
-          StaticType: "image"
-          mPriority=0, mOrder=0, mHasStaticPartialTypes=true, mHasDynamicPartialTypes=false
-        82941f2 com.instinct.chat/.ChatActivity filter bc77ff9
-          Action: "android.intent.action.SEND_MULTIPLE"
-          Category: "android.intent.category.DEFAULT"
-          StaticType: "image"
-          mPriority=0, mOrder=0, mHasStaticPartialTypes=true, mHasDynamicPartialTypes=false
-      video:
-        82941f2 com.instinct.chat/.ChatActivity filter d97b6c0
-          Action: "android.intent.action.SEND"
-          Category: "android.intent.category.DEFAULT"
-          StaticType: "video"
-          mPriority=0, mOrder=0, mHasStaticPartialTypes=true, mHasDynamicPartialTypes=false
-        82941f2 com.instinct.chat/.ChatActivity filter 858b3e
-          Action: "android.intent.action.SEND_MULTIPLE"
-          Category: "android.intent.category.DEFAULT"
-          StaticType: "video"
-          mPriority=0, mOrder=0, mHasStaticPartialTypes=true, mHasDynamicPartialTypes=false
-
   Non-Data Actions:
       android.intent.action.MAIN:
-        4a45954 com.instinct.chat/.LoginActivity filter 829d0fd
+        c3d7c8f dev.togo.rider.offlinemap/.MainActivity filter 7bbcb1c
           Action: "android.intent.action.MAIN"
           Category: "android.intent.category.LAUNCHER"
 
-  MIME Typed Actions:
-      android.intent.action.SEND:
-        82941f2 com.instinct.chat/.ChatActivity filter ed50043
-          Action: "android.intent.action.SEND"
-          Category: "android.intent.category.DEFAULT"
-          StaticType: "image"
-          mPriority=0, mOrder=0, mHasStaticPartialTypes=true, mHasDynamicPartialTypes=false
-        82941f2 com.instinct.chat/.ChatActivity filter d97b6c0
-          Action: "android.intent.action.SEND"
-          Category: "android.intent.category.DEFAULT"
-          StaticType: "video"
-          mPriority=0, mOrder=0, mHasStaticPartialTypes=true, mHasDynamicPartialTypes=false
-      android.intent.action.SEND_MULTIPLE:
-        82941f2 com.instinct.chat/.ChatActivity filter bc77ff9
-          Action: "android.intent.action.SEND_MULTIPLE"
-          Category: "android.intent.category.DEFAULT"
-          StaticType: "image"
-          mPriority=0, mOrder=0, mHasStaticPartialTypes=true, mHasDynamicPartialTypes=false
-        82941f2 com.instinct.chat/.ChatActivity filter 858b3e
-          Action: "android.intent.action.SEND_MULTIPLE"
-          Category: "android.intent.category.DEFAULT"
-          StaticType: "video"
-          mPriority=0, mOrder=0, mHasStaticPartialTypes=true, mHasDynamicPartialTypes=false
-
 Receiver Resolver Table:
   Non-Data Actions:
-      com.instinct.chat.INSTALL_STATUS:
-        93d5d9f com.instinct.chat/.InstallReceiver filter 9a17eec
-          Action: "com.instinct.chat.INSTALL_STATUS"
-      android.intent.action.BOOT_COMPLETED:
-        4f722b5 com.instinct.chat/.BootReceiver filter 6cb1d4a
-          Action: "android.intent.action.BOOT_COMPLETED"
+      androidx.profileinstaller.action.SAVE_PROFILE:
+        49f52ab dev.togo.rider.offlinemap/androidx.profileinstaller.ProfileInstallReceiver filter 9de2ec6
+          Action: "androidx.profileinstaller.action.SAVE_PROFILE"
+      androidx.profileinstaller.action.INSTALL_PROFILE:
+        49f52ab dev.togo.rider.offlinemap/androidx.profileinstaller.ProfileInstallReceiver filter e487d08
+          Action: "androidx.profileinstaller.action.INSTALL_PROFILE"
+      androidx.profileinstaller.action.SKIP_FILE:
+        49f52ab dev.togo.rider.offlinemap/androidx.profileinstaller.ProfileInstallReceiver filter 725dca1
+          Action: "androidx.profileinstaller.action.SKIP_FILE"
+      androidx.profileinstaller.action.BENCHMARK_OPERATION:
+        49f52ab dev.togo.rider.offlinemap/androidx.profileinstaller.ProfileInstallReceiver filter 8fe6e87
+          Action: "androidx.profileinstaller.action.BENCHMARK_OPERATION"
+      dev.togo.rider.offlinemap.SHIFT_ALARM:
+        6803325 dev.togo.rider.offlinemap/.ShiftAlarmReceiver filter 7c93cfa
+          Action: "dev.togo.rider.offlinemap.SHIFT_ALARM"
 
 Domain verification status:
 
+Permissions:
+  Permission [dev.togo.rider.offlinemap.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION] (4db2e9b):
+    sourcePackage=dev.togo.rider.offlinemap
+    uid=10192 gids=[] type=0 prot=signature
+    perm=PermissionInfo{684238 dev.togo.rider.offlinemap.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION}
+    flags=0x0
+
 Registered ContentProviders:
-  com.instinct.chat/.ApkProvider:
-    Provider{a9884cd com.instinct.chat/.ApkProvider}
+  dev.togo.rider.offlinemap/androidx.startup.InitializationProvider:
+    Provider{fe17211 dev.togo.rider.offlinemap/androidx.startup.InitializationProvider}
+  dev.togo.rider.offlinemap/androidx.core.content.FileProvider:
+    Provider{de4ef76 dev.togo.rider.offlinemap/androidx.core.content.FileProvider}
 
 ContentProvider Authorities:
-  [com.instinct.chat.apk]:
-    Provider{a9884cd com.instinct.chat/.ApkProvider}
-      applicationInfo=ApplicationInfo{ef53182 com.instinct.chat}
+  [dev.togo.rider.offlinemap.androidx-startup]:
+    Provider{fe17211 dev.togo.rider.offlinemap/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{6b41977 dev.togo.rider.offlinemap}
+  [dev.togo.rider.offlinemap.updates]:
+    Provider{de4ef76 dev.togo.rider.offlinemap/androidx.core.content.FileProvider}
+      applicationInfo=ApplicationInfo{37b49e4 dev.togo.rider.offlinemap}
 
 Key Set Manager:
-  [com.instinct.chat]
+  [dev.togo.rider.offlinemap]
       Signing KeySets: 56
 
 Packages:
-  Package [com.instinct.chat] (7e093):
+  Package [dev.togo.rider.offlinemap] (65a1e4d):
     appId=10192
-    pkg=Package{e7998d0 com.instinct.chat}
-    codePath=/data/app/~~6qkewlHTqn28KLEYfRFXeA==/com.instinct.chat-zpjpYtFKhwVz1RP5k2-B-A==
-    resourcePath=/data/app/~~6qkewlHTqn28KLEYfRFXeA==/com.instinct.chat-zpjpYtFKhwVz1RP5k2-B-A==
-    legacyNativeLibraryDir=/data/app/~~6qkewlHTqn28KLEYfRFXeA==/com.instinct.chat-zpjpYtFKhwVz1RP5k2-B-A==/lib
-    extractNativeLibs=true
-    primaryCpuAbi=null
+    pkg=Package{6288d02 dev.togo.rider.offlinemap}
+    codePath=/data/app/~~lRsX_SRb3ytl7ShlKYRl0w==/dev.togo.rider.offlinemap-E3E2mpytVfKmAPKIQ0_kOw==
+    resourcePath=/data/app/~~lRsX_SRb3ytl7ShlKYRl0w==/dev.togo.rider.offlinemap-E3E2mpytVfKmAPKIQ0_kOw==
+    legacyNativeLibraryDir=/data/app/~~lRsX_SRb3ytl7ShlKYRl0w==/dev.togo.rider.offlinemap-E3E2mpytVfKmAPKIQ0_kOw==/lib
+    extractNativeLibs=false
+    primaryCpuAbi=x86_64
     secondaryCpuAbi=null
     cpuAbiOverride=null
-    versionCode=69 minSdk=23 targetSdk=34
+    versionCode=18376 minSdk=24 targetSdk=34
     minExtensionVersions=[]
-    versionName=0.1.68
+    versionName=1.0
     usesNonSdkApi=false
     splits=[base]
     apkSigningVersion=3
     flags=[ HAS_CODE ALLOW_CLEAR_USER_DATA ]
     privateFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION ALLOW_AUDIO_PLAYBACK_CAPTURE PRIVATE_FLAG_ALLOW_NATIVE_HEAP_POINTER_TAGGING ]
     forceQueryable=false
-    dataDir=/data/user/0/com.instinct.chat
+    dataDir=/data/user/0/dev.togo.rider.offlinemap
     supportsScreens=[small, medium, large, xlarge, resizeable, anyDensity]
-    timeStamp=2026-12-29 23:41:27
-    lastUpdateTime=2026-12-29 23:41:28
+    timeStamp=2026-12-29 23:47:12
+    lastUpdateTime=2026-12-29 23:47:14
     installerPackageName=null
     installerPackageUid=-1
     initiatingPackageName=com.android.shell
     originatingPackageName=null
     packageSource=1
     appMetadataFilePath=null
-    signatures=PackageSignatures{d48e3ce version:3, signatures:[8bc64496], past signatures:[]}
+    signatures=PackageSignatures{bc6d613 version:3, signatures:[fd6c2561], past signatures:[]}
     installPermissionsFixed=true
     pkgFlags=[ HAS_CODE ALLOW_CLEAR_USER_DATA ]
     privatePkgFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION ALLOW_AUDIO_PLAYBACK_CAPTURE PRIVATE_FLAG_ALLOW_NATIVE_HEAP_POINTER_TAGGING ]
     apexModuleName=null
+    declared permissions:
+      dev.togo.rider.offlinemap.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: prot=signature
     requested permissions:
       android.permission.INTERNET
-      android.permission.ACCESS_NETWORK_STATE
-      android.permission.REQUEST_INSTALL_PACKAGES
-      android.permission.RECORD_AUDIO
-      android.permission.POST_NOTIFICATIONS
-      android.permission.FOREGROUND_SERVICE
-      android.permission.FOREGROUND_SERVICE_DATA_SYNC
-      android.permission.RECEIVE_BOOT_COMPLETED
-      android.permission.VIBRATE
-      android.permission.READ_CONTACTS
-      android.permission.READ_MEDIA_IMAGES
-      android.permission.READ_MEDIA_VIDEO
       android.permission.ACCESS_FINE_LOCATION
       android.permission.ACCESS_COARSE_LOCATION
-      android.permission.READ_MEDIA_VISUAL_USER_SELECTED
+      android.permission.REQUEST_INSTALL_PACKAGES
+      android.permission.ACCESS_NETWORK_STATE
+      android.permission.ACCESS_WIFI_STATE
+      android.permission.VIBRATE
+      android.permission.FOREGROUND_SERVICE
+      android.permission.FOREGROUND_SERVICE_DATA_SYNC
+      android.permission.FOREGROUND_SERVICE_LOCATION
+      android.permission.WAKE_LOCK
+      android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS
+      android.permission.POST_NOTIFICATIONS
+      android.permission.SCHEDULE_EXACT_ALARM
+      dev.togo.rider.offlinemap.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
     install permissions:
       android.permission.FOREGROUND_SERVICE: granted=true
-      android.permission.RECEIVE_BOOT_COMPLETED: granted=true
+      android.permission.FOREGROUND_SERVICE_LOCATION: granted=true
+      android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS: granted=true
       android.permission.INTERNET: granted=true
+      dev.togo.rider.offlinemap.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
       android.permission.FOREGROUND_SERVICE_DATA_SYNC: granted=true
       android.permission.ACCESS_NETWORK_STATE: granted=true
+      android.permission.SCHEDULE_EXACT_ALARM: granted=false
       android.permission.VIBRATE: granted=true
+      android.permission.ACCESS_WIFI_STATE: granted=true
       android.permission.REQUEST_INSTALL_PACKAGES: granted=false
-    User 0: ceDataInode=319636 installed=true hidden=false suspended=false distractionFlags=0 stopped=false notLaunched=false enabled=0 instant=false virtual=false
+      android.permission.WAKE_LOCK: granted=true
+    User 0: ceDataInode=319995 installed=true hidden=false suspended=false distractionFlags=0 stopped=false notLaunched=false enabled=0 instant=false virtual=false
       installReason=0
-      firstInstallTime=2026-12-29 23:41:07
+      firstInstallTime=2026-12-29 23:46:54
       uninstallReason=0
       overlay paths:
         /product/overlay/EmulationPixel6/EmulationPixel6Overlay.apk
@@ -174,12 +130,7 @@ Packages:
       runtime permissions:
         android.permission.POST_NOTIFICATIONS: granted=false, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
         android.permission.ACCESS_FINE_LOCATION: granted=false, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
-        android.permission.READ_MEDIA_VISUAL_USER_SELECTED: granted=false, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
         android.permission.ACCESS_COARSE_LOCATION: granted=false, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
-        android.permission.READ_MEDIA_IMAGES: granted=false, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
-        android.permission.READ_MEDIA_VIDEO: granted=false, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
-        android.permission.RECORD_AUDIO: granted=false, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
-        android.permission.READ_CONTACTS: granted=false, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
 
 Queries:
   system apps queryable: false
@@ -187,21 +138,17 @@ Queries:
   queries via package name:
   queries via component:
     com.google.android.settings.intelligence:
-      com.instinct.chat
-    com.google.android.apps.photos:
-      com.instinct.chat
-    com.google.android.apps.maps:
-      com.instinct.chat
+      dev.togo.rider.offlinemap
   queryable via interaction:
     User 0:
   queryable via uses-library:
 
 Dexopt state:
-  [com.instinct.chat]
-    path: /data/app/~~6qkewlHTqn28KLEYfRFXeA==/com.instinct.chat-zpjpYtFKhwVz1RP5k2-B-A==/base.apk
+  [dev.togo.rider.offlinemap]
+    path: /data/app/~~lRsX_SRb3ytl7ShlKYRl0w==/dev.togo.rider.offlinemap-E3E2mpytVfKmAPKIQ0_kOw==/base.apk
       x86_64: [status=verify] [reason=install] [primary-abi]
-        [location is /data/app/~~6qkewlHTqn28KLEYfRFXeA==/com.instinct.chat-zpjpYtFKhwVz1RP5k2-B-A==/oat/x86_64/base.odex]
+        [location is /data/app/~~lRsX_SRb3ytl7ShlKYRl0w==/dev.togo.rider.offlinemap-E3E2mpytVfKmAPKIQ0_kOw==/oat/x86_64/base.odex]
 
 Compiler stats:
-  [com.instinct.chat]
-     base.apk - 235
+  [dev.togo.rider.offlinemap]
+     base.apk - 979

@@ -1,7 +1,8 @@
-Starting: Intent { cmp=com.instinct.chat/.ChatActivity }
+Starting: Intent { cmp=dev.togo.rider.offlinemap/.MainActivity }
+Warning: Activity not started, intent has been delivered to currently running top-most instance.
 Status: ok
-LaunchState: COLD
-Activity: com.instinct.chat/.LoginActivity
-TotalTime: 1567
-WaitTime: 1572
+LaunchState: UNKNOWN (0)
+Activity: com.google.android.permissioncontroller/com.android.permissioncontroller.permission.ui.GrantPermissionsActivity
+TotalTime: 0
+WaitTime: 6
 Complete

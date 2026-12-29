@@ -1,1 +1,1 @@
-.ChatActivity
+.MainActivity

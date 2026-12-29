@@ -1,4 +1,4 @@
-https://instinct-chat-updates.pages.dev/instinct-chat-0.1.65.apk?cb=1798587551
-https://togo-rider-dl.pages.dev/apk/ichat/instinct-chat-0.1.68-fix.apk
-com.instinct.chat
-.ChatActivity
+https://togo-rider-dl.pages.dev/rider-18374.apk
+https://togo-rider-dl.pages.dev/apk/18376/rider-18376.apk
+dev.togo.rider.offlinemap
+.MainActivity
