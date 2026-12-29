@@ -44,37 +44,23 @@ jobs:
           disable-animations: true
           emulator-options: -no-snapshot -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none
           script: |
-            set -x
-            P=dev.togo.rider.offlinemap
-            A=$P/.MainActivity
-            shot () { adb exec-out screencap -p > "shots/$1" || true; }
-            focus () { adb shell dumpsys window 2>/dev/null | grep -m1 mCurrentFocus >> "shots/$1" || true; }
-            adb logcat -c
+            adb logcat -c || true
             adb install -r base.apk || true
-            adb shell pm grant $P android.permission.ACCESS_FINE_LOCATION || true
-            adb shell pm grant $P android.permission.ACCESS_COARSE_LOCATION || true
-            adb shell pm grant $P android.permission.POST_NOTIFICATIONS || true
+            adb shell pm grant dev.togo.rider.offlinemap android.permission.ACCESS_FINE_LOCATION || true
+            adb shell pm grant dev.togo.rider.offlinemap android.permission.ACCESS_COARSE_LOCATION || true
+            adb shell pm grant dev.togo.rider.offlinemap android.permission.POST_NOTIFICATIONS || true
             adb shell input keyevent 82 || true
-            adb shell am start -W -n $A || true
-            sleep 90
-            shot 1-base-90s.png
-            focus base-focus-90s.txt
+            adb shell am start -W -n dev.togo.rider.offlinemap/dev.togo.rider.offlinemap.MainActivity || true
+            sleep 5
+            adb exec-out screencap -p > shots/0-base-5s.png || true
+            sleep 85
+            adb exec-out screencap -p > shots/1-base-90s.png || true
+            adb shell dumpsys window > shots/base-window-90s.txt || true
             sleep 60
-            shot 2-base-150s.png
-            adb shell dumpsys activity activities | head -40 > shots/base-activities.txt || true
+            adb exec-out screencap -p > shots/2-base-150s.png || true
             adb logcat -d > shots/base-logcat.txt || true
-            if [ -f new.apk ]; then
-              adb logcat -c
-              adb install -r new.apk || true
-              adb shell am start -W -n $A || true
-              sleep 90
-              shot 3-new-90s.png
-              focus new-focus-90s.txt
-              sleep 60
-              shot 4-new-150s.png
-              adb shell dumpsys activity activities | head -40 > shots/new-activities.txt || true
-              adb logcat -d > shots/new-logcat.txt || true
-            fi
+            adb shell dumpsys activity activities > shots/base-activities.txt || true
+            [ -f new.apk ] && sh -c 'adb logcat -c; adb install -r new.apk; adb shell am start -W -n dev.togo.rider.offlinemap/dev.togo.rider.offlinemap.MainActivity; sleep 5; adb exec-out screencap -p > shots/3-new-5s.png; sleep 85; adb exec-out screencap -p > shots/4-new-90s.png; adb shell dumpsys window > shots/new-window-90s.txt; sleep 60; adb exec-out screencap -p > shots/5-new-150s.png; adb logcat -d > shots/new-logcat.txt; adb shell dumpsys activity activities > shots/new-activities.txt' || true
             adb logcat -d > shots/logcat-all.txt || true
       - name: Commit results
         if: always()
