@@ -1,3 +1,7 @@
-Starting: Intent { cmp=com.instinct.chat/.MainActivity }
-Error type 3
-Error: Activity class {com.instinct.chat/com.instinct.chat.MainActivity} does not exist.
+Starting: Intent { cmp=com.instinct.chat/.ChatActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.instinct.chat/.ChatActivity
+TotalTime: 2310
+WaitTime: 2338
+Complete
