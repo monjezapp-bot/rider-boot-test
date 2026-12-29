@@ -61,45 +61,41 @@ WINDOW MANAGER POLICY STATE (dumpsys window policy)
         mTrusted=false
         mCurrentUserId=0
     Looper state:
-      Looper (android.ui, tid 22) {e010b11}
+      Looper (android.ui, tid 22) {ae688bf}
         (Total messages: 0, polling=true, quitting=false)
 
 WINDOW MANAGER ANIMATOR STATE (dumpsys window animator)
     Display{#0 state=ON size=1080x2400 ROTATION_0}:
-      Window #0: WindowStateAnimator{702edb9 com.android.systemui.wallpapers.ImageWallpaper}
-      Window #1: WindowStateAnimator{6c3c5fe com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}
-      Window #2: WindowStateAnimator{822e15f com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}
-      Window #3: WindowStateAnimator{5ff17ac dev.togo.rider.offlinemap/dev.togo.rider.offlinemap.MainActivity}
-      Window #4: WindowStateAnimator{1dbac75 InputMethod}
-      Window #5: WindowStateAnimator{92440a ShellDropTarget}
-      Window #6: WindowStateAnimator{8be347b StatusBar}
-      Window #7: WindowStateAnimator{f1c0298 NotificationShade}
-      Window #8: WindowStateAnimator{1479af1 NavigationBar0}
-      Window #9: WindowStateAnimator{41896d6 EdgeBackGestureHandler0}
-      Window #10: WindowStateAnimator{bf19d57 SecondaryHomeHandle0}
-      Window #11: WindowStateAnimator{c1ab044 ScreenDecorOverlay}
-      Window #12: WindowStateAnimator{1a9f52d ScreenDecorOverlayBottom}
+      Window #0: WindowStateAnimator{71bfb6f com.android.systemui.wallpapers.ImageWallpaper}
+      Window #1: WindowStateAnimator{460107c com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}
+      Window #2: WindowStateAnimator{dd4fd05 dev.togo.rider.offlinemap/dev.togo.rider.offlinemap.MainActivity}
+      Window #3: WindowStateAnimator{fa5715a InputMethod}
+      Window #4: WindowStateAnimator{796df8b ShellDropTarget}
+      Window #5: WindowStateAnimator{3dbb868 StatusBar}
+      Window #6: WindowStateAnimator{f2d6481 NotificationShade}
+      Window #7: WindowStateAnimator{7b94926 NavigationBar0}
+      Window #8: WindowStateAnimator{791e967 EdgeBackGestureHandler0}
+      Window #9: WindowStateAnimator{ae7f314 SecondaryHomeHandle0}
+      Window #10: WindowStateAnimator{64ac7bd ScreenDecorOverlay}
+      Window #11: WindowStateAnimator{fe0d1b2 ScreenDecorOverlayBottom}
 
 
 
 WINDOW MANAGER SESSIONS (dumpsys window sessions)
-  Session Session{1502121 1711:u0a10131}:
-    mNumWindow=1 mCanAddInternalSystemWindow=false mAppOverlaySurfaces={} mAlertWindowSurfaces={} mClientDead=false mSurfaceSession=android.view.SurfaceSession@bdf4a62
-    mPackageName=com.google.android.googlequicksearchbox
-  Session Session{18c176a 1094:u0a10169}:
-    mNumWindow=1 mCanAddInternalSystemWindow=false mAppOverlaySurfaces={} mAlertWindowSurfaces={} mClientDead=false mSurfaceSession=android.view.SurfaceSession@88b7f3
+  Session Session{dc71f3 1084:u0a10169}:
+    mNumWindow=1 mCanAddInternalSystemWindow=false mAppOverlaySurfaces={} mAlertWindowSurfaces={} mClientDead=false mSurfaceSession=android.view.SurfaceSession@449b503
     mPackageName=com.google.android.apps.nexuslauncher
-  Session Session{8f617e0 1547:u0a10144}:
-    mNumWindow=1 mCanAddInternalSystemWindow=false mAppOverlaySurfaces={} mAlertWindowSurfaces={} mClientDead=false mSurfaceSession=android.view.SurfaceSession@b348cb0
+  Session Session{69a1dfa 1575:u0a10147}:
+    mNumWindow=1 mCanAddInternalSystemWindow=false mAppOverlaySurfaces={} mAlertWindowSurfaces={} mClientDead=false mSurfaceSession=android.view.SurfaceSession@bdb2c80
     mPackageName=com.google.android.inputmethod.latin
-  Session Session{b2b17a5 838:u0a10168}:
-    mNumWindow=9 mCanAddInternalSystemWindow=true mAppOverlaySurfaces={} mAlertWindowSurfaces={} mClientDead=false mSurfaceSession=android.view.SurfaceSession@85db729
-    mPackageName=com.android.systemui
-  Session Session{eac89c5 2934:u0a10192}:
-    mNumWindow=1 mCanAddInternalSystemWindow=false mAppOverlaySurfaces={} mAlertWindowSurfaces={} mClientDead=false mSurfaceSession=android.view.SurfaceSession@6baaae
+  Session Session{939b527 2972:u0a10192}:
+    mNumWindow=1 mCanAddInternalSystemWindow=false mAppOverlaySurfaces={} mAlertWindowSurfaces={} mClientDead=false mSurfaceSession=android.view.SurfaceSession@ee122b9
     mPackageName=dev.togo.rider.offlinemap
-  Session Session{fb0c7e2 1052:1000}:
-    mNumWindow=0 mCanAddInternalSystemWindow=true mAppOverlaySurfaces={} mAlertWindowSurfaces={} mClientDead=false mSurfaceSession=android.view.SurfaceSession@c6ce04f
+  Session Session{9c90c08 830:u0a10168}:
+    mNumWindow=9 mCanAddInternalSystemWindow=true mAppOverlaySurfaces={} mAlertWindowSurfaces={} mClientDead=false mSurfaceSession=android.view.SurfaceSession@28656fe
+    mPackageName=com.android.systemui
+  Session Session{cb19305 1041:1000}:
+    mNumWindow=0 mCanAddInternalSystemWindow=true mAppOverlaySurfaces={} mAlertWindowSurfaces={} mClientDead=false mSurfaceSession=android.view.SurfaceSession@8289e5f
     mPackageName=com.android.settings
 
 WINDOW MANAGER DISPLAY CONTENTS (dumpsys window displays)
@@ -107,12 +103,12 @@ WINDOW MANAGER DISPLAY CONTENTS (dumpsys window displays)
     init=1080x2400 420dpi mMinSizeOfResizeableTaskDp=220 cur=1080x2400 app=1080x2209 rng=1080x954-2272x2209
     deferred=false mLayoutNeeded=false mTouchExcludeRegion=SkRegion((0,0,1080,2400))
 
-  mLastOrientationSource=WindowedMagnification:0:31@262748734
-  deepestLastOrientationSource=ActivityRecord{d24302f u0 dev.togo.rider.offlinemap/.MainActivity t8}
-  overrideConfig={1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h842dp 420dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 128 - 1080, 2337) mMaxBounds=Rect(0, 0 - 1080, 2400) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} as.3 s.142 fontWeightAdjustment=0}
-  mLayoutSeq=137
-  mCurrentFocus=Window{76f2c7d u0 dev.togo.rider.offlinemap/dev.togo.rider.offlinemap.MainActivity}
-  mFocusedApp=ActivityRecord{d24302f u0 dev.togo.rider.offlinemap/.MainActivity t8}
+  mLastOrientationSource=WindowedMagnification:0:31@43985300
+  deepestLastOrientationSource=ActivityRecord{6e4457f u0 dev.togo.rider.offlinemap/.MainActivity t8}
+  overrideConfig={1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h842dp 420dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 128 - 1080, 2337) mMaxBounds=Rect(0, 0 - 1080, 2400) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} as.3 s.145 fontWeightAdjustment=0}
+  mLayoutSeq=148
+  mCurrentFocus=Window{e74c13b u0 dev.togo.rider.offlinemap/dev.togo.rider.offlinemap.MainActivity}
+  mFocusedApp=ActivityRecord{6e4457f u0 dev.togo.rider.offlinemap/.MainActivity t8}
 
   mHoldScreenWindow=null
   mObscuringWindow=null
@@ -170,22 +166,22 @@ WINDOW MANAGER DISPLAY CONTENTS (dumpsys window displays)
   Task display areas in top down Z order:
     TaskDisplayArea DefaultTaskDisplayArea
       overrideConfig={0.0 ?mcc0mnc ?localeList ?layoutDir ?swdp ?wdp ?hdp ?density ?lsize ?long ?ldr ?wideColorGamut ?orien ?uimode ?night ?touch ?keyb/?/? ?nav/? winConfig={ mBounds=Rect(0, 0 - 0, 0) mAppBounds=null mMaxBounds=Rect(0, 0 - 0, 0) mDisplayRotation=undefined mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=undefined} ?fontWeightAdjustment}
-      mPreferredTopFocusableRootTask=Task{86e1fc5 #8 type=standard A=10192:dev.togo.rider.offlinemap}
-      mLastFocusedRootTask=Task{86e1fc5 #8 type=standard A=10192:dev.togo.rider.offlinemap}
+      mPreferredTopFocusableRootTask=Task{8758eaa #8 type=standard A=10192:dev.togo.rider.offlinemap}
+      mLastFocusedRootTask=Task{8758eaa #8 type=standard A=10192:dev.togo.rider.offlinemap}
       Application tokens in top down Z order:
-      * Task{86e1fc5 #8 type=standard A=10192:dev.togo.rider.offlinemap U=0 visible=true visibleRequested=true mode=fullscreen translucent=false sz=1}
+      * Task{8758eaa #8 type=standard A=10192:dev.togo.rider.offlinemap U=0 visible=true visibleRequested=true mode=fullscreen translucent=false sz=1}
         bounds=[0,0][1080,2400]
-        * ActivityRecord{d24302f u0 dev.togo.rider.offlinemap/.MainActivity t8}
-      * Task{48a45ec #1 type=home U=0 visible=false visibleRequested=false mode=fullscreen translucent=true sz=1}
+        * ActivityRecord{6e4457f u0 dev.togo.rider.offlinemap/.MainActivity t8}
+      * Task{dcf2c32 #1 type=home U=0 visible=false visibleRequested=false mode=fullscreen translucent=true sz=1}
         bounds=[0,0][1080,2400]
-        * Task{7892081 #7 type=home I=com.google.android.apps.nexuslauncher/.NexusLauncherActivity U=0 rootTaskId=1 visible=false visibleRequested=false mode=fullscreen translucent=true sz=1}
+        * Task{26cc23e #7 type=home I=com.google.android.apps.nexuslauncher/.NexusLauncherActivity U=0 rootTaskId=1 visible=false visibleRequested=false mode=fullscreen translucent=true sz=1}
           bounds=[0,0][1080,2400]
-          * ActivityRecord{aacf905 u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t7}
-      * Task{ce0b385 #2 type=undefined U=0 visible=false visibleRequested=false mode=fullscreen translucent=true sz=2}
+          * ActivityRecord{a7d32f9 u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t7}
+      * Task{8df7981 #2 type=undefined U=0 visible=false visibleRequested=false mode=fullscreen translucent=true sz=2}
         bounds=[0,0][1080,2400]
-        * Task{f4ee1af #4 type=undefined U=0 rootTaskId=2 visible=false visibleRequested=false mode=multi-window translucent=true sz=0}
+        * Task{c3e8667 #4 type=undefined U=0 rootTaskId=2 visible=false visibleRequested=false mode=multi-window translucent=true sz=0}
           bounds=[0,2400][1080,3600]
-        * Task{e0d4fcf #3 type=undefined U=0 rootTaskId=2 visible=false visibleRequested=false mode=multi-window translucent=true sz=0}
+        * Task{8f23a26 #3 type=undefined U=0 rootTaskId=2 visible=false visibleRequested=false mode=multi-window translucent=true sz=0}
           bounds=[0,0][1080,2400]
 
   no ScreenRotationAnimation 
@@ -208,27 +204,27 @@ WINDOW MANAGER DISPLAY CONTENTS (dumpsys window displays)
     mHdmiPlugged=false
     mLastBehavior=DEFAULT
     mShowingDream=false mDreamingLockscreen=false
-    mStatusBar=Window{34323ff u0 StatusBar}
-    mExpandedPanel=Window{91227d2 u0 NotificationShade}
+    mStatusBar=Window{1508cd9 u0 StatusBar}
+    mExpandedPanel=Window{74e2aa1 u0 NotificationShade}
     isKeyguardShowing=false
-    mNavigationBar=Window{b3cb9e3 u0 NavigationBar0}
+    mNavigationBar=Window{f90e57a u0 NavigationBar0}
     mNavBarOpacityMode=2
     mNavigationBarCanMove=false
     mNavigationBarPosition=4
-    mLeftGestureHost=Window{b3cb9e3 u0 NavigationBar0}
-    mTopGestureHost=Window{34323ff u0 StatusBar}
-    mRightGestureHost=Window{b3cb9e3 u0 NavigationBar0}
-    mBottomGestureHost=Window{b3cb9e3 u0 NavigationBar0}
-    mFocusedWindow=Window{76f2c7d u0 dev.togo.rider.offlinemap/dev.togo.rider.offlinemap.MainActivity}
-    mTopFullscreenOpaqueWindowState=Window{76f2c7d u0 dev.togo.rider.offlinemap/dev.togo.rider.offlinemap.MainActivity}
-    mSystemBarColorApps={ActivityRecord{d24302f u0 dev.togo.rider.offlinemap/.MainActivity t8}}
-    mNavBarColorWindowCandidate=Window{76f2c7d u0 dev.togo.rider.offlinemap/dev.togo.rider.offlinemap.MainActivity}
-    mNavBarBackgroundWindow=Window{76f2c7d u0 dev.togo.rider.offlinemap/dev.togo.rider.offlinemap.MainActivity}
+    mLeftGestureHost=Window{f90e57a u0 NavigationBar0}
+    mTopGestureHost=Window{1508cd9 u0 StatusBar}
+    mRightGestureHost=Window{f90e57a u0 NavigationBar0}
+    mBottomGestureHost=Window{f90e57a u0 NavigationBar0}
+    mFocusedWindow=Window{e74c13b u0 dev.togo.rider.offlinemap/dev.togo.rider.offlinemap.MainActivity}
+    mTopFullscreenOpaqueWindowState=Window{e74c13b u0 dev.togo.rider.offlinemap/dev.togo.rider.offlinemap.MainActivity}
+    mSystemBarColorApps={ActivityRecord{6e4457f u0 dev.togo.rider.offlinemap/.MainActivity t8}}
+    mNavBarColorWindowCandidate=Window{e74c13b u0 dev.togo.rider.offlinemap/dev.togo.rider.offlinemap.MainActivity}
+    mNavBarBackgroundWindow=Window{e74c13b u0 dev.togo.rider.offlinemap/dev.togo.rider.offlinemap.MainActivity}
     mLastStatusBarAppearanceRegions=
       AppearanceRegion{ bounds=[0,0][1080,2400]}
     mLastLetterboxDetails=
     mStatusBarBackgroundWindows=
-      Window{76f2c7d u0 dev.togo.rider.offlinemap/dev.togo.rider.offlinemap.MainActivity}
+      Window{e74c13b u0 dev.togo.rider.offlinemap/dev.togo.rider.offlinemap.MainActivity}
     mTopIsFullscreen=false
     mForceShowNavigationBarEnabled=false mAllowLockscreenWhenOn=false
     mRemoteInsetsControllerControlsSystemBars=false
@@ -242,7 +238,7 @@ WINDOW MANAGER DISPLAY CONTENTS (dumpsys window displays)
       mSwipeStartThreshold=Rect(63, 160 - 63, 63)
       mSwipeDistanceThreshold=63
     Looper state:
-      Looper (android.ui, tid 22) {e010b11}
+      Looper (android.ui, tid 22) {ae688bf}
         (Total messages: 0, polling=true, quitting=false)
 
   DisplayRotation
@@ -264,7 +260,7 @@ WINDOW MANAGER DISPLAY CONTENTS (dumpsys window displays)
         mLastFilteredX=0.0
         mLastFilteredY=9.776321
         mLastFilteredZ=0.812345
-        mLastFilteredTimestampNanos=143028106280 (31.904087ms ago)
+        mLastFilteredTimestampNanos=131017495092 (17.21051ms ago)
         mTiltHistory={last: 5.0}
         mFlat=false
         mSwinging=false
@@ -280,7 +276,7 @@ WINDOW MANAGER DISPLAY CONTENTS (dumpsys window displays)
     mFixedToUserRotation=false
 
   InputConsumers:
-    name=recents_animation_input_consumer pid=1094 user=UserHandle{0}
+    name=recents_animation_input_consumer pid=1084 user=UserHandle{0}
 
   WindowInsetsStateController
     InsetsState
@@ -290,132 +286,132 @@ WINDOW MANAGER DISPLAY CONTENTS (dumpsys window displays)
       mRoundedCornerFrame=Rect(0, 0 - 0, 0)
       mPrivacyIndicatorBounds=PrivacyIndicatorBounds {static bounds=Rect(827, 0 - 1043, 128) rotation=0}
       mDisplayShape=DisplayShape{ spec=-1893857183 displayWidth=1080 displayHeight=2400 physicalPixelDisplaySizeRatio=1.0 rotation=0 offsetX=0 offsetY=0 scale=1.0}
-        InsetsSource id=d9030001 type=navigationBars frame=[0,2337][1080,2400] visible=true flags=SUPPRESS_SCRIM insetsRoundedCornerFrame=false
-        InsetsSource id=d9030004 type=systemGestures frame=[0,0][78,2400] visible=true flags= insetsRoundedCornerFrame=false
-        InsetsSource id=d9030005 type=mandatorySystemGestures frame=[0,2316][1080,2400] visible=true flags= insetsRoundedCornerFrame=false
-        InsetsSource id=d9030006 type=tappableElement frame=[0,0][0,0] visible=true flags= insetsRoundedCornerFrame=false
-        InsetsSource id=d9030024 type=systemGestures frame=[1002,0][1080,2400] visible=true flags= insetsRoundedCornerFrame=false
         InsetsSource id=3 type=ime frame=[0,0][0,0] visible=false flags= insetsRoundedCornerFrame=false
         InsetsSource id=27 type=displayCutout frame=[0,0][1080,128] visible=true flags= insetsRoundedCornerFrame=false
-        InsetsSource id=3e410000 type=statusBars frame=[0,0][1080,128] visible=true flags= insetsRoundedCornerFrame=false
-        InsetsSource id=3e410005 type=mandatorySystemGestures frame=[0,0][1080,160] visible=true flags= insetsRoundedCornerFrame=false
-        InsetsSource id=3e410006 type=tappableElement frame=[0,0][1080,128] visible=true flags= insetsRoundedCornerFrame=false
+        InsetsSource id=d500000 type=statusBars frame=[0,0][1080,128] visible=true flags= insetsRoundedCornerFrame=false
+        InsetsSource id=d500005 type=mandatorySystemGestures frame=[0,0][1080,160] visible=true flags= insetsRoundedCornerFrame=false
+        InsetsSource id=d500006 type=tappableElement frame=[0,0][1080,128] visible=true flags= insetsRoundedCornerFrame=false
+        InsetsSource id=49450001 type=navigationBars frame=[0,2337][1080,2400] visible=true flags=SUPPRESS_SCRIM insetsRoundedCornerFrame=false
+        InsetsSource id=49450004 type=systemGestures frame=[0,0][78,2400] visible=true flags= insetsRoundedCornerFrame=false
+        InsetsSource id=49450005 type=mandatorySystemGestures frame=[0,2316][1080,2400] visible=true flags= insetsRoundedCornerFrame=false
+        InsetsSource id=49450006 type=tappableElement frame=[0,0][0,0] visible=true flags= insetsRoundedCornerFrame=false
+        InsetsSource id=49450024 type=systemGestures frame=[1002,0][1080,2400] visible=true flags= insetsRoundedCornerFrame=false
     Control map:
-      Window{76f2c7d u0 dev.togo.rider.offlinemap/dev.togo.rider.offlinemap.MainActivity}:
+      Window{e74c13b u0 dev.togo.rider.offlinemap/dev.togo.rider.offlinemap.MainActivity}:
         InsetsSourceControl: {3 mType=ime mSurfacePosition=Point(0, 0) mInsetsHint=Insets{left=0, top=0, right=0, bottom=0}}
-        InsetsSourceControl: {d9030001 mType=navigationBars initiallyVisible mSurfacePosition=Point(0, 2274) mInsetsHint=Insets{left=0, top=0, right=0, bottom=63}}
-        InsetsSourceControl: {3e410000 mType=statusBars initiallyVisible mSurfacePosition=Point(0, 0) mInsetsHint=Insets{left=0, top=128, right=0, bottom=0}}
+        InsetsSourceControl: {d500000 mType=statusBars initiallyVisible mSurfacePosition=Point(0, 0) mInsetsHint=Insets{left=0, top=128, right=0, bottom=0}}
+        InsetsSourceControl: {49450001 mType=navigationBars initiallyVisible mSurfacePosition=Point(0, 2274) mInsetsHint=Insets{left=0, top=0, right=0, bottom=63}}
     InsetsSourceProviders:
       InsetsSourceProvider
-        mSource=InsetsSource id=3e410006 type=tappableElement frame=[0,0][1080,128] visible=true flags= insetsRoundedCornerFrame=false
+        mSource=InsetsSource id=49450024 type=systemGestures frame=[1002,0][1080,2400] visible=true flags= insetsRoundedCornerFrame=false
+        mSourceFrame=Rect(1002, 0 - 1080, 2400)
+        mIsLeashReadyForDispatching=true
+        mWindowContainer=Window{f90e57a u0 NavigationBar0}
+      InsetsSourceProvider
+        mSource=InsetsSource id=49450006 type=tappableElement frame=[0,0][0,0] visible=true flags= insetsRoundedCornerFrame=false
+        mSourceFrame=Rect(0, 0 - 0, 0)
+        mIsLeashReadyForDispatching=true
+        mWindowContainer=Window{f90e57a u0 NavigationBar0}
+      InsetsSourceProvider
+        mSource=InsetsSource id=49450005 type=mandatorySystemGestures frame=[0,2316][1080,2400] visible=true flags= insetsRoundedCornerFrame=false
+        mSourceFrame=Rect(0, 2316 - 1080, 2400)
+        mIsLeashReadyForDispatching=true
+        mWindowContainer=Window{f90e57a u0 NavigationBar0}
+      InsetsSourceProvider
+        mSource=InsetsSource id=49450004 type=systemGestures frame=[0,0][78,2400] visible=true flags= insetsRoundedCornerFrame=false
+        mSourceFrame=Rect(0, 0 - 78, 2400)
+        mIsLeashReadyForDispatching=true
+        mWindowContainer=Window{f90e57a u0 NavigationBar0}
+      InsetsSourceProvider
+        mSource=InsetsSource id=49450001 type=navigationBars frame=[0,2337][1080,2400] visible=true flags=SUPPRESS_SCRIM insetsRoundedCornerFrame=false
+        mSourceFrame=Rect(0, 2337 - 1080, 2400)
+        mOverrideFrames={2011=Rect(0, 2274 - 1080, 2400)}
+        mControl=InsetsSourceControl mId=49450001 mType=navigationBars mLeash=Surface(name=Surface(name=f90e57a NavigationBar0)/@0x7849b1b - animation-leash of insets_animation)/@0xaa20b98 mInitiallyVisible=true mSurfacePosition=Point(0, 2274) mInsetsHint=Insets{left=0, top=0, right=0, bottom=63} mSkipAnimationOnce=false
+        mIsLeashReadyForDispatching=true
+        mWindowContainer=Window{f90e57a u0 NavigationBar0}
+        mAdapter=ControlAdapter mCapturedLeash=Surface(name=Surface(name=f90e57a NavigationBar0)/@0x7849b1b - animation-leash of insets_animation)/@0xaa20b98
+        mControlTarget=Window{e74c13b u0 dev.togo.rider.offlinemap/dev.togo.rider.offlinemap.MainActivity}
+      InsetsSourceProvider
+        mSource=InsetsSource id=d500006 type=tappableElement frame=[0,0][1080,128] visible=true flags= insetsRoundedCornerFrame=false
         mSourceFrame=Rect(0, 0 - 1080, 128)
         mIsLeashReadyForDispatching=true
-        mWindowContainer=Window{34323ff u0 StatusBar}
+        mWindowContainer=Window{1508cd9 u0 StatusBar}
       InsetsSourceProvider
-        mSource=InsetsSource id=3e410005 type=mandatorySystemGestures frame=[0,0][1080,160] visible=true flags= insetsRoundedCornerFrame=false
+        mSource=InsetsSource id=d500005 type=mandatorySystemGestures frame=[0,0][1080,160] visible=true flags= insetsRoundedCornerFrame=false
         mSourceFrame=Rect(0, 0 - 1080, 160)
         mIsLeashReadyForDispatching=true
-        mWindowContainer=Window{34323ff u0 StatusBar}
+        mWindowContainer=Window{1508cd9 u0 StatusBar}
       InsetsSourceProvider
-        mSource=InsetsSource id=3e410000 type=statusBars frame=[0,0][1080,128] visible=true flags= insetsRoundedCornerFrame=false
+        mSource=InsetsSource id=d500000 type=statusBars frame=[0,0][1080,128] visible=true flags= insetsRoundedCornerFrame=false
         mSourceFrame=Rect(0, 0 - 1080, 128)
-        mControl=InsetsSourceControl mId=3e410000 mType=statusBars mLeash=Surface(name=Surface(name=34323ff StatusBar)/@0x76edf2a - animation-leash of insets_animation)/@0x96141c8 mInitiallyVisible=true mSurfacePosition=Point(0, 0) mInsetsHint=Insets{left=0, top=128, right=0, bottom=0} mSkipAnimationOnce=false
+        mControl=InsetsSourceControl mId=d500000 mType=statusBars mLeash=Surface(name=Surface(name=1508cd9 StatusBar)/@0xed77e38 - animation-leash of insets_animation)/@0x6176ff1 mInitiallyVisible=true mSurfacePosition=Point(0, 0) mInsetsHint=Insets{left=0, top=128, right=0, bottom=0} mSkipAnimationOnce=false
         mIsLeashReadyForDispatching=true
-        mWindowContainer=Window{34323ff u0 StatusBar}
-        mAdapter=ControlAdapter mCapturedLeash=Surface(name=Surface(name=34323ff StatusBar)/@0x76edf2a - animation-leash of insets_animation)/@0x96141c8
-        mControlTarget=Window{76f2c7d u0 dev.togo.rider.offlinemap/dev.togo.rider.offlinemap.MainActivity}
+        mWindowContainer=Window{1508cd9 u0 StatusBar}
+        mAdapter=ControlAdapter mCapturedLeash=Surface(name=Surface(name=1508cd9 StatusBar)/@0xed77e38 - animation-leash of insets_animation)/@0x6176ff1
+        mControlTarget=Window{e74c13b u0 dev.togo.rider.offlinemap/dev.togo.rider.offlinemap.MainActivity}
       ImeInsetsSourceProvider
         mSource=InsetsSource id=3 type=ime frame=[0,0][0,0] visible=false flags= insetsRoundedCornerFrame=false
         mSourceFrame=Rect(0, 2274 - 1080, 2400)
-        mControl=InsetsSourceControl mId=3 mType=ime mLeash=Surface(name=Surface(name=de6931f InputMethod)/@0xf07beb1 - animation-leash of insets_animation)/@0x9242261 mInitiallyVisible=false mSurfacePosition=Point(0, 0) mInsetsHint=Insets{left=0, top=0, right=0, bottom=0} mSkipAnimationOnce=false
+        mControl=InsetsSourceControl mId=3 mType=ime mLeash=Surface(name=Surface(name=10bcf8b InputMethod)/@0x73a175 - animation-leash of insets_animation)/@0x17c47d6 mInitiallyVisible=false mSurfacePosition=Point(0, 0) mInsetsHint=Insets{left=0, top=0, right=0, bottom=0} mSkipAnimationOnce=false
         mIsLeashReadyForDispatching=true
-        mWindowContainer=Window{de6931f u0 InputMethod}
-        mAdapter=ControlAdapter mCapturedLeash=Surface(name=Surface(name=de6931f InputMethod)/@0xf07beb1 - animation-leash of insets_animation)/@0x9242261
-        mControlTarget=Window{76f2c7d u0 dev.togo.rider.offlinemap/dev.togo.rider.offlinemap.MainActivity}
+        mWindowContainer=Window{10bcf8b u0 InputMethod}
+        mAdapter=ControlAdapter mCapturedLeash=Surface(name=Surface(name=10bcf8b InputMethod)/@0x73a175 - animation-leash of insets_animation)/@0x17c47d6
+        mControlTarget=Window{e74c13b u0 dev.togo.rider.offlinemap/dev.togo.rider.offlinemap.MainActivity}
         mImeShowing=false
-      InsetsSourceProvider
-        mSource=InsetsSource id=d9030024 type=systemGestures frame=[1002,0][1080,2400] visible=true flags= insetsRoundedCornerFrame=false
-        mSourceFrame=Rect(1002, 0 - 1080, 2400)
-        mIsLeashReadyForDispatching=true
-        mWindowContainer=Window{b3cb9e3 u0 NavigationBar0}
-      InsetsSourceProvider
-        mSource=InsetsSource id=d9030006 type=tappableElement frame=[0,0][0,0] visible=true flags= insetsRoundedCornerFrame=false
-        mSourceFrame=Rect(0, 0 - 0, 0)
-        mIsLeashReadyForDispatching=true
-        mWindowContainer=Window{b3cb9e3 u0 NavigationBar0}
-      InsetsSourceProvider
-        mSource=InsetsSource id=d9030005 type=mandatorySystemGestures frame=[0,2316][1080,2400] visible=true flags= insetsRoundedCornerFrame=false
-        mSourceFrame=Rect(0, 2316 - 1080, 2400)
-        mIsLeashReadyForDispatching=true
-        mWindowContainer=Window{b3cb9e3 u0 NavigationBar0}
-      InsetsSourceProvider
-        mSource=InsetsSource id=d9030004 type=systemGestures frame=[0,0][78,2400] visible=true flags= insetsRoundedCornerFrame=false
-        mSourceFrame=Rect(0, 0 - 78, 2400)
-        mIsLeashReadyForDispatching=true
-        mWindowContainer=Window{b3cb9e3 u0 NavigationBar0}
-      InsetsSourceProvider
-        mSource=InsetsSource id=d9030001 type=navigationBars frame=[0,2337][1080,2400] visible=true flags=SUPPRESS_SCRIM insetsRoundedCornerFrame=false
-        mSourceFrame=Rect(0, 2337 - 1080, 2400)
-        mOverrideFrames={2011=Rect(0, 2274 - 1080, 2400)}
-        mControl=InsetsSourceControl mId=d9030001 mType=navigationBars mLeash=Surface(name=Surface(name=b3cb9e3 NavigationBar0)/@0x16b45e - animation-leash of insets_animation)/@0xee26186 mInitiallyVisible=true mSurfacePosition=Point(0, 2274) mInsetsHint=Insets{left=0, top=0, right=0, bottom=63} mSkipAnimationOnce=false
-        mIsLeashReadyForDispatching=true
-        mWindowContainer=Window{b3cb9e3 u0 NavigationBar0}
-        mAdapter=ControlAdapter mCapturedLeash=Surface(name=Surface(name=b3cb9e3 NavigationBar0)/@0x16b45e - animation-leash of insets_animation)/@0xee26186
-        mControlTarget=Window{76f2c7d u0 dev.togo.rider.offlinemap/dev.togo.rider.offlinemap.MainActivity}
 
 
 WINDOW MANAGER TOKENS (dumpsys window tokens)
   All tokens:
   Display #0
     mInTouchMode=true
-  WindowToken{be18f6a type=2024 android.os.BinderProxy@ab58955}
-  WindowToken{aa0499d type=2019 android.os.BinderProxy@3246047}
-  WindowToken{d46ef1e type=2000 android.os.BinderProxy@f26bfa0}
-  WindowToken{92b7d46 type=2040 android.os.BinderProxy@3808788}
-  WindowToken{a262a1f type=2024 android.os.BinderProxy@897b9be}
-  WindowToken{a831b5e type=2024 android.os.BinderProxy@b083e3}
-  WallpaperWindowToken{3f1157a token=android.os.Binder@a761da5}
-  ActivityRecord{d24302f u0 dev.togo.rider.offlinemap/.MainActivity t8}
-  ActivityRecord{aacf905 u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t7}
-  WindowToken{2e8153d type=2038 android.os.BinderProxy@deb01d2}
-  WindowToken{e630c0c type=2011 android.os.Binder@2466b3f}
-  WindowToken{db4548c type=2024 android.os.BinderProxy@f6585bf}
+  WindowToken{f254c21 type=2024 android.os.BinderProxy@4e9fa88}
+  WindowToken{c330b6b type=2038 android.os.BinderProxy@d9dad9e}
+  WindowToken{b0c1f9c type=2019 android.os.BinderProxy@2805ec3}
+  WindowToken{faf9978 type=2024 android.os.BinderProxy@6585adb}
+  WindowToken{5aeeb4e type=2024 android.os.BinderProxy@9537450}
+  ActivityRecord{a7d32f9 u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t7}
+  WindowToken{8f7a2f7 type=2024 android.os.BinderProxy@f42aef6}
+  WindowToken{bc94308 type=2040 android.os.BinderProxy@52f12fa}
+  ActivityRecord{6e4457f u0 dev.togo.rider.offlinemap/.MainActivity t8}
+  WindowToken{95b6b20 type=2000 android.os.BinderProxy@1890752}
+  WallpaperWindowToken{23fc924 token=android.os.Binder@4a0db7}
+  WindowToken{f6d3c9d type=2011 android.os.Binder@ca9af74}
 
 WINDOW MANAGER WINDOWS (dumpsys window windows)
-  Window #0 Window{eb88c5b u0 ScreenDecorOverlayBottom}:
-    mDisplayId=0 rootTaskId=1 mSession=Session{b2b17a5 838:u0a10168} mClient=android.os.BinderProxy@ab58955
+  Window #0 Window{da137e7 u0 ScreenDecorOverlayBottom}:
+    mDisplayId=0 rootTaskId=1 mSession=Session{9c90c08 830:u0a10168} mClient=android.os.BinderProxy@f42aef6
     mOwnerUid=10168 showForAllUsers=true package=com.android.systemui appop=NONE
     mAttrs={(0,0)(fillxwrap) gr=BOTTOM CENTER_VERTICAL sim={adjust=pan} layoutInDisplayCutoutMode=always ty=NAVIGATION_BAR_PANEL fmt=TRANSLUCENT
       fl=NOT_FOCUSABLE NOT_TOUCHABLE NOT_TOUCH_MODAL LAYOUT_IN_SCREEN SPLIT_TOUCH FLAG_SLIPPERY
       pfl=SHOW_FOR_ALL_USERS NO_MOVE_ANIMATION IS_ROUNDED_CORNERS_OVERLAY COLOR_SPACE_AGNOSTIC USE_BLAST FIT_INSETS_CONTROLLED TRUSTED_OVERLAY
       vsysui=LAYOUT_STABLE
       bhv=DEFAULT}
-    Requested w=1080 h=63 mLayoutSeq=137
+    Requested w=1080 h=63 mLayoutSeq=148
     mHasSurface=true isReadyForDisplay()=true mWindowRemovalAllowed=false
-    WindowStateAnimator{1a9f52d ScreenDecorOverlayBottom}:
+    WindowStateAnimator{fe0d1b2 ScreenDecorOverlayBottom}:
       Surface: shown=true layer=0 alpha=1.0 rect=(0.0,0.0)  transform=(1.0, 0.0, 0.0, 1.0)
     mForceSeamlesslyRotate=true seamlesslyRotate: pending=null    isOnScreen=true
     isVisible=true
     keepClearAreas: restricted=[], unrestricted=[]
     mPrepareSyncSeqId=0
-  Window #1 Window{4dd7b3f u0 ScreenDecorOverlay}:
-    mDisplayId=0 rootTaskId=1 mSession=Session{b2b17a5 838:u0a10168} mClient=android.os.BinderProxy@b083e3
+  Window #1 Window{299a846 u0 ScreenDecorOverlay}:
+    mDisplayId=0 rootTaskId=1 mSession=Session{9c90c08 830:u0a10168} mClient=android.os.BinderProxy@4e9fa88
     mOwnerUid=10168 showForAllUsers=true package=com.android.systemui appop=NONE
     mAttrs={(0,0)(fillxwrap) gr=TOP CENTER_VERTICAL sim={adjust=pan} layoutInDisplayCutoutMode=always ty=NAVIGATION_BAR_PANEL fmt=TRANSLUCENT
       fl=NOT_FOCUSABLE NOT_TOUCHABLE NOT_TOUCH_MODAL LAYOUT_IN_SCREEN SPLIT_TOUCH FLAG_SLIPPERY
       pfl=SHOW_FOR_ALL_USERS NO_MOVE_ANIMATION IS_ROUNDED_CORNERS_OVERLAY COLOR_SPACE_AGNOSTIC USE_BLAST FIT_INSETS_CONTROLLED TRUSTED_OVERLAY
       vsysui=LAYOUT_STABLE
       bhv=DEFAULT}
-    Requested w=1080 h=128 mLayoutSeq=137
+    Requested w=1080 h=128 mLayoutSeq=148
     mHasSurface=true isReadyForDisplay()=true mWindowRemovalAllowed=false
-    WindowStateAnimator{c1ab044 ScreenDecorOverlay}:
+    WindowStateAnimator{64ac7bd ScreenDecorOverlay}:
       Surface: shown=true layer=0 alpha=1.0 rect=(0.0,0.0)  transform=(1.0, 0.0, 0.0, 1.0)
     mForceSeamlesslyRotate=true seamlesslyRotate: pending=null    isOnScreen=true
     isVisible=true
     keepClearAreas: restricted=[], unrestricted=[]
     mPrepareSyncSeqId=0
-  Window #2 Window{7d2d7d5 u0 SecondaryHomeHandle0}:
-    mDisplayId=0 rootTaskId=1 mSession=Session{b2b17a5 838:u0a10168} mClient=android.os.BinderProxy@f6585bf
+  Window #2 Window{380246f u0 SecondaryHomeHandle0}:
+    mDisplayId=0 rootTaskId=1 mSession=Session{9c90c08 830:u0a10168} mClient=android.os.BinderProxy@9537450
     mOwnerUid=10168 showForAllUsers=true package=com.android.systemui appop=NONE
     mAttrs={(0,0)(0x0) sim={adjust=pan} ty=NAVIGATION_BAR_PANEL fmt=TRANSLUCENT
       fl=NOT_FOCUSABLE NOT_TOUCHABLE NOT_TOUCH_MODAL LAYOUT_IN_SCREEN HARDWARE_ACCELERATED FLAG_SLIPPERY
@@ -424,14 +420,14 @@ WINDOW MANAGER WINDOWS (dumpsys window windows)
       fitTypes=NAVIGATION_BARS CAPTION_BAR}
     Requested w=-1 h=-1 mLayoutSeq=32
     mHasSurface=false isReadyForDisplay()=false mWindowRemovalAllowed=false
-    WindowStateAnimator{bf19d57 SecondaryHomeHandle0}:
+    WindowStateAnimator{ae7f314 SecondaryHomeHandle0}:
       mShownAlpha=0.0 mAlpha=1.0 mLastAlpha=0.0
     mForceSeamlesslyRotate=false seamlesslyRotate: pending=null    isOnScreen=false
     isVisible=false
     keepClearAreas: restricted=[], unrestricted=[]
     mPrepareSyncSeqId=0
-  Window #3 Window{60f916c u0 EdgeBackGestureHandler0}:
-    mDisplayId=0 rootTaskId=1 mSession=Session{b2b17a5 838:u0a10168} mClient=android.os.BinderProxy@897b9be
+  Window #3 Window{700d524 u0 EdgeBackGestureHandler0}:
+    mDisplayId=0 rootTaskId=1 mSession=Session{9c90c08 830:u0a10168} mClient=android.os.BinderProxy@6585adb
     mOwnerUid=10168 showForAllUsers=true package=com.android.systemui appop=NONE
     mAttrs={(0,0)(276x704) sim={adjust=pan} ty=NAVIGATION_BAR_PANEL fmt=TRANSLUCENT
       fl=NOT_FOCUSABLE NOT_TOUCHABLE LAYOUT_IN_SCREEN HARDWARE_ACCELERATED
@@ -439,151 +435,151 @@ WINDOW MANAGER WINDOWS (dumpsys window windows)
       bhv=DEFAULT}
     Requested w=-1 h=-1 mLayoutSeq=23
     mHasSurface=false isReadyForDisplay()=false mWindowRemovalAllowed=false
-    WindowStateAnimator{41896d6 EdgeBackGestureHandler0}:
+    WindowStateAnimator{791e967 EdgeBackGestureHandler0}:
       mShownAlpha=0.0 mAlpha=1.0 mLastAlpha=0.0
     mForceSeamlesslyRotate=false seamlesslyRotate: pending=null    isOnScreen=false
     isVisible=false
     keepClearAreas: restricted=[], unrestricted=[]
     mPrepareSyncSeqId=0
-  Window #4 Window{b3cb9e3 u0 NavigationBar0}:
-    mDisplayId=0 rootTaskId=1 mSession=Session{b2b17a5 838:u0a10168} mClient=android.os.BinderProxy@9bcd074
+  Window #4 Window{f90e57a u0 NavigationBar0}:
+    mDisplayId=0 rootTaskId=1 mSession=Session{9c90c08 830:u0a10168} mClient=android.os.BinderProxy@b59f340
     mOwnerUid=10168 showForAllUsers=true package=com.android.systemui appop=NONE
     mAttrs={(0,0)(fillx126) gr=BOTTOM CENTER_VERTICAL sim={adjust=pan} layoutInDisplayCutoutMode=always ty=NAVIGATION_BAR fmt=TRANSLUCENT
       fl=NOT_FOCUSABLE NOT_TOUCH_MODAL WATCH_OUTSIDE_TOUCH SPLIT_TOUCH
       pfl=LAYOUT_SIZE_EXTENDED_BY_CUTOUT COLOR_SPACE_AGNOSTIC USE_BLAST FIT_INSETS_CONTROLLED TRUSTED_OVERLAY
       bhv=DEFAULT
       providedInsets:
-        InsetsFrameProvider: {id=#d9030001, index=0, type=navigationBars, source=FRAME, flags=[SUPPRESS_SCRIM], insetsSize=Insets{left=0, top=0, right=0, bottom=63}, insetsSizeOverrides=[TypedInsetsSize: {windowType=INPUT_METHOD, insetsSize=null}]}
-        InsetsFrameProvider: {id=#d9030006, index=0, type=tappableElement, source=FRAME, flags=[], insetsSize=Insets{left=0, top=0, right=0, bottom=0}}
-        InsetsFrameProvider: {id=#d9030005, index=0, type=mandatorySystemGestures, source=FRAME, flags=[], insetsSize=Insets{left=0, top=0, right=0, bottom=84}}
-        InsetsFrameProvider: {id=#d9030004, index=0, type=systemGestures, source=DISPLAY, flags=[], insetsSize=Insets{left=78, top=0, right=0, bottom=0}, mMinimalInsetsSizeInDisplayCutoutSafe=Insets{left=78, top=0, right=0, bottom=0}}
-        InsetsFrameProvider: {id=#d9030024, index=1, type=systemGestures, source=DISPLAY, flags=[], insetsSize=Insets{left=0, top=0, right=78, bottom=0}, mMinimalInsetsSizeInDisplayCutoutSafe=Insets{left=0, top=0, right=78, bottom=0}}
+        InsetsFrameProvider: {id=#49450001, index=0, type=navigationBars, source=FRAME, flags=[SUPPRESS_SCRIM], insetsSize=Insets{left=0, top=0, right=0, bottom=63}, insetsSizeOverrides=[TypedInsetsSize: {windowType=INPUT_METHOD, insetsSize=null}]}
+        InsetsFrameProvider: {id=#49450006, index=0, type=tappableElement, source=FRAME, flags=[], insetsSize=Insets{left=0, top=0, right=0, bottom=0}}
+        InsetsFrameProvider: {id=#49450005, index=0, type=mandatorySystemGestures, source=FRAME, flags=[], insetsSize=Insets{left=0, top=0, right=0, bottom=84}}
+        InsetsFrameProvider: {id=#49450004, index=0, type=systemGestures, source=DISPLAY, flags=[], insetsSize=Insets{left=78, top=0, right=0, bottom=0}, mMinimalInsetsSizeInDisplayCutoutSafe=Insets{left=78, top=0, right=0, bottom=0}}
+        InsetsFrameProvider: {id=#49450024, index=1, type=systemGestures, source=DISPLAY, flags=[], insetsSize=Insets{left=0, top=0, right=78, bottom=0}, mMinimalInsetsSizeInDisplayCutoutSafe=Insets{left=0, top=0, right=78, bottom=0}}
       paramsForRotation:
         ROTATION_0={(0,0)(fillx126) gr=BOTTOM CENTER_VERTICAL layoutInDisplayCutoutMode=always ty=NAVIGATION_BAR fmt=TRANSLUCENT
           fl=NOT_FOCUSABLE NOT_TOUCH_MODAL WATCH_OUTSIDE_TOUCH SPLIT_TOUCH FLAG_SLIPPERY
           pfl=LAYOUT_SIZE_EXTENDED_BY_CUTOUT COLOR_SPACE_AGNOSTIC FIT_INSETS_CONTROLLED TRUSTED_OVERLAY
           bhv=DEFAULT
           providedInsets:
-            InsetsFrameProvider: {id=#d9030001, index=0, type=navigationBars, source=FRAME, flags=[SUPPRESS_SCRIM], insetsSize=Insets{left=0, top=0, right=0, bottom=63}, insetsSizeOverrides=[TypedInsetsSize: {windowType=INPUT_METHOD, insetsSize=null}]}
-            InsetsFrameProvider: {id=#d9030006, index=0, type=tappableElement, source=FRAME, flags=[], insetsSize=Insets{left=0, top=0, right=0, bottom=0}}
-            InsetsFrameProvider: {id=#d9030005, index=0, type=mandatorySystemGestures, source=FRAME, flags=[], insetsSize=Insets{left=0, top=0, right=0, bottom=84}}
-            InsetsFrameProvider: {id=#d9030004, index=0, type=systemGestures, source=DISPLAY, flags=[], insetsSize=Insets{left=78, top=0, right=0, bottom=0}, mMinimalInsetsSizeInDisplayCutoutSafe=Insets{left=78, top=0, right=0, bottom=0}}
-            InsetsFrameProvider: {id=#d9030024, index=1, type=systemGestures, source=DISPLAY, flags=[], insetsSize=Insets{left=0, top=0, right=78, bottom=0}, mMinimalInsetsSizeInDisplayCutoutSafe=Insets{left=0, top=0, right=78, bottom=0}}}
+            InsetsFrameProvider: {id=#49450001, index=0, type=navigationBars, source=FRAME, flags=[SUPPRESS_SCRIM], insetsSize=Insets{left=0, top=0, right=0, bottom=63}, insetsSizeOverrides=[TypedInsetsSize: {windowType=INPUT_METHOD, insetsSize=null}]}
+            InsetsFrameProvider: {id=#49450006, index=0, type=tappableElement, source=FRAME, flags=[], insetsSize=Insets{left=0, top=0, right=0, bottom=0}}
+            InsetsFrameProvider: {id=#49450005, index=0, type=mandatorySystemGestures, source=FRAME, flags=[], insetsSize=Insets{left=0, top=0, right=0, bottom=84}}
+            InsetsFrameProvider: {id=#49450004, index=0, type=systemGestures, source=DISPLAY, flags=[], insetsSize=Insets{left=78, top=0, right=0, bottom=0}, mMinimalInsetsSizeInDisplayCutoutSafe=Insets{left=78, top=0, right=0, bottom=0}}
+            InsetsFrameProvider: {id=#49450024, index=1, type=systemGestures, source=DISPLAY, flags=[], insetsSize=Insets{left=0, top=0, right=78, bottom=0}, mMinimalInsetsSizeInDisplayCutoutSafe=Insets{left=0, top=0, right=78, bottom=0}}}
         ROTATION_90={(0,0)(fillx126) gr=BOTTOM CENTER_VERTICAL layoutInDisplayCutoutMode=always ty=NAVIGATION_BAR fmt=TRANSLUCENT
           fl=NOT_FOCUSABLE NOT_TOUCH_MODAL WATCH_OUTSIDE_TOUCH SPLIT_TOUCH FLAG_SLIPPERY
           pfl=LAYOUT_SIZE_EXTENDED_BY_CUTOUT COLOR_SPACE_AGNOSTIC FIT_INSETS_CONTROLLED TRUSTED_OVERLAY
           bhv=DEFAULT
           providedInsets:
-            InsetsFrameProvider: {id=#d9030001, index=0, type=navigationBars, source=FRAME, flags=[SUPPRESS_SCRIM], insetsSize=Insets{left=0, top=0, right=0, bottom=63}, insetsSizeOverrides=[TypedInsetsSize: {windowType=INPUT_METHOD, insetsSize=null}]}
-            InsetsFrameProvider: {id=#d9030006, index=0, type=tappableElement, source=FRAME, flags=[], insetsSize=Insets{left=0, top=0, right=0, bottom=0}}
-            InsetsFrameProvider: {id=#d9030005, index=0, type=mandatorySystemGestures, source=FRAME, flags=[], insetsSize=Insets{left=0, top=0, right=0, bottom=84}}
-            InsetsFrameProvider: {id=#d9030004, index=0, type=systemGestures, source=DISPLAY, flags=[], insetsSize=Insets{left=78, top=0, right=0, bottom=0}, mMinimalInsetsSizeInDisplayCutoutSafe=Insets{left=78, top=0, right=0, bottom=0}}
-            InsetsFrameProvider: {id=#d9030024, index=1, type=systemGestures, source=DISPLAY, flags=[], insetsSize=Insets{left=0, top=0, right=78, bottom=0}, mMinimalInsetsSizeInDisplayCutoutSafe=Insets{left=0, top=0, right=78, bottom=0}}}
+            InsetsFrameProvider: {id=#49450001, index=0, type=navigationBars, source=FRAME, flags=[SUPPRESS_SCRIM], insetsSize=Insets{left=0, top=0, right=0, bottom=63}, insetsSizeOverrides=[TypedInsetsSize: {windowType=INPUT_METHOD, insetsSize=null}]}
+            InsetsFrameProvider: {id=#49450006, index=0, type=tappableElement, source=FRAME, flags=[], insetsSize=Insets{left=0, top=0, right=0, bottom=0}}
+            InsetsFrameProvider: {id=#49450005, index=0, type=mandatorySystemGestures, source=FRAME, flags=[], insetsSize=Insets{left=0, top=0, right=0, bottom=84}}
+            InsetsFrameProvider: {id=#49450004, index=0, type=systemGestures, source=DISPLAY, flags=[], insetsSize=Insets{left=78, top=0, right=0, bottom=0}, mMinimalInsetsSizeInDisplayCutoutSafe=Insets{left=78, top=0, right=0, bottom=0}}
+            InsetsFrameProvider: {id=#49450024, index=1, type=systemGestures, source=DISPLAY, flags=[], insetsSize=Insets{left=0, top=0, right=78, bottom=0}, mMinimalInsetsSizeInDisplayCutoutSafe=Insets{left=0, top=0, right=78, bottom=0}}}
         ROTATION_180={(0,0)(fillx126) gr=BOTTOM CENTER_VERTICAL layoutInDisplayCutoutMode=always ty=NAVIGATION_BAR fmt=TRANSLUCENT
           fl=NOT_FOCUSABLE NOT_TOUCH_MODAL WATCH_OUTSIDE_TOUCH SPLIT_TOUCH FLAG_SLIPPERY
           pfl=LAYOUT_SIZE_EXTENDED_BY_CUTOUT COLOR_SPACE_AGNOSTIC FIT_INSETS_CONTROLLED TRUSTED_OVERLAY
           bhv=DEFAULT
           providedInsets:
-            InsetsFrameProvider: {id=#d9030001, index=0, type=navigationBars, source=FRAME, flags=[SUPPRESS_SCRIM], insetsSize=Insets{left=0, top=0, right=0, bottom=63}, insetsSizeOverrides=[TypedInsetsSize: {windowType=INPUT_METHOD, insetsSize=null}]}
-            InsetsFrameProvider: {id=#d9030006, index=0, type=tappableElement, source=FRAME, flags=[], insetsSize=Insets{left=0, top=0, right=0, bottom=0}}
-            InsetsFrameProvider: {id=#d9030005, index=0, type=mandatorySystemGestures, source=FRAME, flags=[], insetsSize=Insets{left=0, top=0, right=0, bottom=84}}
-            InsetsFrameProvider: {id=#d9030004, index=0, type=systemGestures, source=DISPLAY, flags=[], insetsSize=Insets{left=78, top=0, right=0, bottom=0}, mMinimalInsetsSizeInDisplayCutoutSafe=Insets{left=78, top=0, right=0, bottom=0}}
-            InsetsFrameProvider: {id=#d9030024, index=1, type=systemGestures, source=DISPLAY, flags=[], insetsSize=Insets{left=0, top=0, right=78, bottom=0}, mMinimalInsetsSizeInDisplayCutoutSafe=Insets{left=0, top=0, right=78, bottom=0}}}
+            InsetsFrameProvider: {id=#49450001, index=0, type=navigationBars, source=FRAME, flags=[SUPPRESS_SCRIM], insetsSize=Insets{left=0, top=0, right=0, bottom=63}, insetsSizeOverrides=[TypedInsetsSize: {windowType=INPUT_METHOD, insetsSize=null}]}
+            InsetsFrameProvider: {id=#49450006, index=0, type=tappableElement, source=FRAME, flags=[], insetsSize=Insets{left=0, top=0, right=0, bottom=0}}
+            InsetsFrameProvider: {id=#49450005, index=0, type=mandatorySystemGestures, source=FRAME, flags=[], insetsSize=Insets{left=0, top=0, right=0, bottom=84}}
+            InsetsFrameProvider: {id=#49450004, index=0, type=systemGestures, source=DISPLAY, flags=[], insetsSize=Insets{left=78, top=0, right=0, bottom=0}, mMinimalInsetsSizeInDisplayCutoutSafe=Insets{left=78, top=0, right=0, bottom=0}}
+            InsetsFrameProvider: {id=#49450024, index=1, type=systemGestures, source=DISPLAY, flags=[], insetsSize=Insets{left=0, top=0, right=78, bottom=0}, mMinimalInsetsSizeInDisplayCutoutSafe=Insets{left=0, top=0, right=78, bottom=0}}}
         ROTATION_270={(0,0)(fillx126) gr=BOTTOM CENTER_VERTICAL layoutInDisplayCutoutMode=always ty=NAVIGATION_BAR fmt=TRANSLUCENT
           fl=NOT_FOCUSABLE NOT_TOUCH_MODAL WATCH_OUTSIDE_TOUCH SPLIT_TOUCH FLAG_SLIPPERY
           pfl=LAYOUT_SIZE_EXTENDED_BY_CUTOUT COLOR_SPACE_AGNOSTIC FIT_INSETS_CONTROLLED TRUSTED_OVERLAY
           bhv=DEFAULT
           providedInsets:
-            InsetsFrameProvider: {id=#d9030001, index=0, type=navigationBars, source=FRAME, flags=[SUPPRESS_SCRIM], insetsSize=Insets{left=0, top=0, right=0, bottom=63}, insetsSizeOverrides=[TypedInsetsSize: {windowType=INPUT_METHOD, insetsSize=null}]}
-            InsetsFrameProvider: {id=#d9030006, index=0, type=tappableElement, source=FRAME, flags=[], insetsSize=Insets{left=0, top=0, right=0, bottom=0}}
-            InsetsFrameProvider: {id=#d9030005, index=0, type=mandatorySystemGestures, source=FRAME, flags=[], insetsSize=Insets{left=0, top=0, right=0, bottom=84}}
-            InsetsFrameProvider: {id=#d9030004, index=0, type=systemGestures, source=DISPLAY, flags=[], insetsSize=Insets{left=78, top=0, right=0, bottom=0}, mMinimalInsetsSizeInDisplayCutoutSafe=Insets{left=78, top=0, right=0, bottom=0}}
-            InsetsFrameProvider: {id=#d9030024, index=1, type=systemGestures, source=DISPLAY, flags=[], insetsSize=Insets{left=0, top=0, right=78, bottom=0}, mMinimalInsetsSizeInDisplayCutoutSafe=Insets{left=0, top=0, right=78, bottom=0}}}}
-    Requested w=1080 h=126 mLayoutSeq=137
+            InsetsFrameProvider: {id=#49450001, index=0, type=navigationBars, source=FRAME, flags=[SUPPRESS_SCRIM], insetsSize=Insets{left=0, top=0, right=0, bottom=63}, insetsSizeOverrides=[TypedInsetsSize: {windowType=INPUT_METHOD, insetsSize=null}]}
+            InsetsFrameProvider: {id=#49450006, index=0, type=tappableElement, source=FRAME, flags=[], insetsSize=Insets{left=0, top=0, right=0, bottom=0}}
+            InsetsFrameProvider: {id=#49450005, index=0, type=mandatorySystemGestures, source=FRAME, flags=[], insetsSize=Insets{left=0, top=0, right=0, bottom=84}}
+            InsetsFrameProvider: {id=#49450004, index=0, type=systemGestures, source=DISPLAY, flags=[], insetsSize=Insets{left=78, top=0, right=0, bottom=0}, mMinimalInsetsSizeInDisplayCutoutSafe=Insets{left=78, top=0, right=0, bottom=0}}
+            InsetsFrameProvider: {id=#49450024, index=1, type=systemGestures, source=DISPLAY, flags=[], insetsSize=Insets{left=0, top=0, right=78, bottom=0}, mMinimalInsetsSizeInDisplayCutoutSafe=Insets{left=0, top=0, right=78, bottom=0}}}}
+    Requested w=1080 h=126 mLayoutSeq=148
     mHasSurface=true isReadyForDisplay()=true mWindowRemovalAllowed=false
     ContainerAnimator:
-      mLeash=Surface(name=Surface(name=b3cb9e3 NavigationBar0)/@0x16b45e - animation-leash of insets_animation)/@0xee26186 mAnimationType=insets_animation
-      Animation: com.android.server.wm.InsetsSourceProvider$ControlAdapter@b1f839d
-        ControlAdapter mCapturedLeash=Surface(name=Surface(name=b3cb9e3 NavigationBar0)/@0x16b45e - animation-leash of insets_animation)/@0xee26186
-    WindowStateAnimator{1479af1 NavigationBar0}:
+      mLeash=Surface(name=Surface(name=f90e57a NavigationBar0)/@0x7849b1b - animation-leash of insets_animation)/@0xaa20b98 mAnimationType=insets_animation
+      Animation: com.android.server.wm.InsetsSourceProvider$ControlAdapter@c221a2d
+        ControlAdapter mCapturedLeash=Surface(name=Surface(name=f90e57a NavigationBar0)/@0x7849b1b - animation-leash of insets_animation)/@0xaa20b98
+    WindowStateAnimator{7b94926 NavigationBar0}:
       Surface: shown=true layer=0 alpha=1.0 rect=(0.0,0.0)  transform=(1.0, 0.0, 0.0, 1.0)
     mForceSeamlesslyRotate=false seamlesslyRotate: pending=null    isOnScreen=true
     isVisible=true
     keepClearAreas: restricted=[], unrestricted=[]
     mPrepareSyncSeqId=0
-  Window #5 Window{91227d2 u0 NotificationShade}:
-    mDisplayId=0 rootTaskId=1 mSession=Session{b2b17a5 838:u0a10168} mClient=android.os.BinderProxy@2355521
+  Window #5 Window{74e2aa1 u0 NotificationShade}:
+    mDisplayId=0 rootTaskId=1 mSession=Session{9c90c08 830:u0a10168} mClient=android.os.BinderProxy@42f70ab
     mOwnerUid=10168 showForAllUsers=true package=com.android.systemui appop=NONE
     mAttrs={(0,0)(fillxfill) gr=TOP CENTER_VERTICAL sim={adjust=pan} layoutInDisplayCutoutMode=always ty=2040 fmt=TRANSLUCENT
       fl=NOT_FOCUSABLE TOUCHABLE_WHEN_WAKING WATCH_OUTSIDE_TOUCH SPLIT_TOUCH HARDWARE_ACCELERATED DRAWS_SYSTEM_BAR_BACKGROUNDS
       pfl=OPTIMIZE_MEASURE COLOR_SPACE_AGNOSTIC USE_BLAST BEHAVIOR_CONTROLLED FIT_INSETS_CONTROLLED
       bhv=SHOW_TRANSIENT_BARS_BY_SWIPE}
-    Requested w=1080 h=2400 mLayoutSeq=38
+    Requested w=1080 h=2400 mLayoutSeq=36
     mHasSurface=false isReadyForDisplay()=false mWindowRemovalAllowed=false
-    WindowStateAnimator{f1c0298 NotificationShade}:
+    WindowStateAnimator{f2d6481 NotificationShade}:
       mShownAlpha=0.0 mAlpha=1.0 mLastAlpha=0.0
     mForceSeamlesslyRotate=false seamlesslyRotate: pending=null    isOnScreen=false
     isVisible=false
     keepClearAreas: restricted=[], unrestricted=[]
     mPrepareSyncSeqId=0
-  Window #6 Window{34323ff u0 StatusBar}:
-    mDisplayId=0 rootTaskId=1 mSession=Session{b2b17a5 838:u0a10168} mClient=android.os.BinderProxy@7a28759
+  Window #6 Window{1508cd9 u0 StatusBar}:
+    mDisplayId=0 rootTaskId=1 mSession=Session{9c90c08 830:u0a10168} mClient=android.os.BinderProxy@2ff4a23
     mOwnerUid=10168 showForAllUsers=true package=com.android.systemui appop=NONE
     mAttrs={(0,0)(fillx128) gr=TOP CENTER_VERTICAL sim={adjust=pan} layoutInDisplayCutoutMode=always ty=STATUS_BAR fmt=TRANSLUCENT
       fl=NOT_FOCUSABLE SPLIT_TOUCH HARDWARE_ACCELERATED DRAWS_SYSTEM_BAR_BACKGROUNDS
       pfl=COLOR_SPACE_AGNOSTIC USE_BLAST FIT_INSETS_CONTROLLED
       bhv=DEFAULT
       providedInsets:
-        InsetsFrameProvider: {id=#3e410000, index=0, type=statusBars, source=FRAME, flags=[], insetsSize=Insets{left=0, top=63, right=0, bottom=0}}
-        InsetsFrameProvider: {id=#3e410006, index=0, type=tappableElement, source=FRAME, flags=[], insetsSize=Insets{left=0, top=63, right=0, bottom=0}}
-        InsetsFrameProvider: {id=#3e410005, index=0, type=mandatorySystemGestures, source=FRAME, flags=[], mMinimalInsetsSizeInDisplayCutoutSafe=Insets{left=0, top=32, right=0, bottom=0}}
+        InsetsFrameProvider: {id=#d500000, index=0, type=statusBars, source=FRAME, flags=[], insetsSize=Insets{left=0, top=63, right=0, bottom=0}}
+        InsetsFrameProvider: {id=#d500006, index=0, type=tappableElement, source=FRAME, flags=[], insetsSize=Insets{left=0, top=63, right=0, bottom=0}}
+        InsetsFrameProvider: {id=#d500005, index=0, type=mandatorySystemGestures, source=FRAME, flags=[], mMinimalInsetsSizeInDisplayCutoutSafe=Insets{left=0, top=32, right=0, bottom=0}}
       paramsForRotation:
         ROTATION_0={(0,0)(fillx128) gr=TOP CENTER_VERTICAL layoutInDisplayCutoutMode=always ty=STATUS_BAR fmt=TRANSLUCENT
           fl=NOT_FOCUSABLE SPLIT_TOUCH DRAWS_SYSTEM_BAR_BACKGROUNDS
           pfl=COLOR_SPACE_AGNOSTIC FIT_INSETS_CONTROLLED
           bhv=DEFAULT
           providedInsets:
-            InsetsFrameProvider: {id=#3e410000, index=0, type=statusBars, source=FRAME, flags=[], insetsSize=Insets{left=0, top=128, right=0, bottom=0}}
-            InsetsFrameProvider: {id=#3e410006, index=0, type=tappableElement, source=FRAME, flags=[], insetsSize=Insets{left=0, top=128, right=0, bottom=0}}
-            InsetsFrameProvider: {id=#3e410005, index=0, type=mandatorySystemGestures, source=FRAME, flags=[], insetsSize=Insets{left=0, top=128, right=0, bottom=0}, mMinimalInsetsSizeInDisplayCutoutSafe=Insets{left=0, top=32, right=0, bottom=0}}}
+            InsetsFrameProvider: {id=#d500000, index=0, type=statusBars, source=FRAME, flags=[], insetsSize=Insets{left=0, top=128, right=0, bottom=0}}
+            InsetsFrameProvider: {id=#d500006, index=0, type=tappableElement, source=FRAME, flags=[], insetsSize=Insets{left=0, top=128, right=0, bottom=0}}
+            InsetsFrameProvider: {id=#d500005, index=0, type=mandatorySystemGestures, source=FRAME, flags=[], insetsSize=Insets{left=0, top=128, right=0, bottom=0}, mMinimalInsetsSizeInDisplayCutoutSafe=Insets{left=0, top=32, right=0, bottom=0}}}
         ROTATION_90={(0,0)(fillx63) gr=TOP CENTER_VERTICAL layoutInDisplayCutoutMode=always ty=STATUS_BAR fmt=TRANSLUCENT
           fl=NOT_FOCUSABLE SPLIT_TOUCH DRAWS_SYSTEM_BAR_BACKGROUNDS
           pfl=COLOR_SPACE_AGNOSTIC FIT_INSETS_CONTROLLED
           bhv=DEFAULT
           providedInsets:
-            InsetsFrameProvider: {id=#3e410000, index=0, type=statusBars, source=FRAME, flags=[], insetsSize=Insets{left=0, top=63, right=0, bottom=0}}
-            InsetsFrameProvider: {id=#3e410006, index=0, type=tappableElement, source=FRAME, flags=[], insetsSize=Insets{left=0, top=63, right=0, bottom=0}}
-            InsetsFrameProvider: {id=#3e410005, index=0, type=mandatorySystemGestures, source=FRAME, flags=[], insetsSize=Insets{left=0, top=63, right=0, bottom=0}, mMinimalInsetsSizeInDisplayCutoutSafe=Insets{left=0, top=32, right=0, bottom=0}}}
+            InsetsFrameProvider: {id=#d500000, index=0, type=statusBars, source=FRAME, flags=[], insetsSize=Insets{left=0, top=63, right=0, bottom=0}}
+            InsetsFrameProvider: {id=#d500006, index=0, type=tappableElement, source=FRAME, flags=[], insetsSize=Insets{left=0, top=63, right=0, bottom=0}}
+            InsetsFrameProvider: {id=#d500005, index=0, type=mandatorySystemGestures, source=FRAME, flags=[], insetsSize=Insets{left=0, top=63, right=0, bottom=0}, mMinimalInsetsSizeInDisplayCutoutSafe=Insets{left=0, top=32, right=0, bottom=0}}}
         ROTATION_180={(0,0)(fillx63) gr=TOP CENTER_VERTICAL layoutInDisplayCutoutMode=always ty=STATUS_BAR fmt=TRANSLUCENT
           fl=NOT_FOCUSABLE SPLIT_TOUCH DRAWS_SYSTEM_BAR_BACKGROUNDS
           pfl=COLOR_SPACE_AGNOSTIC FIT_INSETS_CONTROLLED
           bhv=DEFAULT
           providedInsets:
-            InsetsFrameProvider: {id=#3e410000, index=0, type=statusBars, source=FRAME, flags=[], insetsSize=Insets{left=0, top=63, right=0, bottom=0}}
-            InsetsFrameProvider: {id=#3e410006, index=0, type=tappableElement, source=FRAME, flags=[], insetsSize=Insets{left=0, top=63, right=0, bottom=0}}
-            InsetsFrameProvider: {id=#3e410005, index=0, type=mandatorySystemGestures, source=FRAME, flags=[], insetsSize=Insets{left=0, top=63, right=0, bottom=0}, mMinimalInsetsSizeInDisplayCutoutSafe=Insets{left=0, top=32, right=0, bottom=0}}}
+            InsetsFrameProvider: {id=#d500000, index=0, type=statusBars, source=FRAME, flags=[], insetsSize=Insets{left=0, top=63, right=0, bottom=0}}
+            InsetsFrameProvider: {id=#d500006, index=0, type=tappableElement, source=FRAME, flags=[], insetsSize=Insets{left=0, top=63, right=0, bottom=0}}
+            InsetsFrameProvider: {id=#d500005, index=0, type=mandatorySystemGestures, source=FRAME, flags=[], insetsSize=Insets{left=0, top=63, right=0, bottom=0}, mMinimalInsetsSizeInDisplayCutoutSafe=Insets{left=0, top=32, right=0, bottom=0}}}
         ROTATION_270={(0,0)(fillx63) gr=TOP CENTER_VERTICAL layoutInDisplayCutoutMode=always ty=STATUS_BAR fmt=TRANSLUCENT
           fl=NOT_FOCUSABLE SPLIT_TOUCH DRAWS_SYSTEM_BAR_BACKGROUNDS
           pfl=COLOR_SPACE_AGNOSTIC FIT_INSETS_CONTROLLED
           bhv=DEFAULT
           providedInsets:
-            InsetsFrameProvider: {id=#3e410000, index=0, type=statusBars, source=FRAME, flags=[], insetsSize=Insets{left=0, top=63, right=0, bottom=0}}
-            InsetsFrameProvider: {id=#3e410006, index=0, type=tappableElement, source=FRAME, flags=[], insetsSize=Insets{left=0, top=63, right=0, bottom=0}}
-            InsetsFrameProvider: {id=#3e410005, index=0, type=mandatorySystemGestures, source=FRAME, flags=[], insetsSize=Insets{left=0, top=63, right=0, bottom=0}, mMinimalInsetsSizeInDisplayCutoutSafe=Insets{left=0, top=32, right=0, bottom=0}}}}
-    Requested w=1080 h=128 mLayoutSeq=137
+            InsetsFrameProvider: {id=#d500000, index=0, type=statusBars, source=FRAME, flags=[], insetsSize=Insets{left=0, top=63, right=0, bottom=0}}
+            InsetsFrameProvider: {id=#d500006, index=0, type=tappableElement, source=FRAME, flags=[], insetsSize=Insets{left=0, top=63, right=0, bottom=0}}
+            InsetsFrameProvider: {id=#d500005, index=0, type=mandatorySystemGestures, source=FRAME, flags=[], insetsSize=Insets{left=0, top=63, right=0, bottom=0}, mMinimalInsetsSizeInDisplayCutoutSafe=Insets{left=0, top=32, right=0, bottom=0}}}}
+    Requested w=1080 h=128 mLayoutSeq=148
     mHasSurface=true isReadyForDisplay()=true mWindowRemovalAllowed=false
     ContainerAnimator:
-      mLeash=Surface(name=Surface(name=34323ff StatusBar)/@0x76edf2a - animation-leash of insets_animation)/@0x96141c8 mAnimationType=insets_animation
-      Animation: com.android.server.wm.InsetsSourceProvider$ControlAdapter@ef31012
-        ControlAdapter mCapturedLeash=Surface(name=Surface(name=34323ff StatusBar)/@0x76edf2a - animation-leash of insets_animation)/@0x96141c8
-    WindowStateAnimator{8be347b StatusBar}:
+      mLeash=Surface(name=Surface(name=1508cd9 StatusBar)/@0xed77e38 - animation-leash of insets_animation)/@0x6176ff1 mAnimationType=insets_animation
+      Animation: com.android.server.wm.InsetsSourceProvider$ControlAdapter@a4d0b62
+        ControlAdapter mCapturedLeash=Surface(name=Surface(name=1508cd9 StatusBar)/@0xed77e38 - animation-leash of insets_animation)/@0x6176ff1
+    WindowStateAnimator{3dbb868 StatusBar}:
       Surface: shown=true layer=0 alpha=1.0 rect=(0.0,0.0)  transform=(1.0, 0.0, 0.0, 1.0)
     mForceSeamlesslyRotate=false seamlesslyRotate: pending=null    isOnScreen=true
     isVisible=true
     keepClearAreas: restricted=[], unrestricted=[]
     mPrepareSyncSeqId=0
-  Window #7 Window{22a00da u0 ShellDropTarget}:
-    mDisplayId=0 rootTaskId=1 mSession=Session{b2b17a5 838:u0a10168} mClient=android.os.BinderProxy@2b750a6
+  Window #7 Window{643294f u0 ShellDropTarget}:
+    mDisplayId=0 rootTaskId=1 mSession=Session{9c90c08 830:u0a10168} mClient=android.os.BinderProxy@e3f8de5
     mOwnerUid=10168 showForAllUsers=true package=com.android.systemui appop=SYSTEM_ALERT_WINDOW
     mAttrs={(0,0)(fillxfill) sim={adjust=pan} layoutInDisplayCutoutMode=always ty=APPLICATION_OVERLAY fmt=TRANSLUCENT
       fl=NOT_FOCUSABLE HARDWARE_ACCELERATED
@@ -591,36 +587,36 @@ WINDOW MANAGER WINDOWS (dumpsys window windows)
       bhv=DEFAULT}
     Requested w=1080 h=2400 mLayoutSeq=5
     mHasSurface=false isReadyForDisplay()=false mWindowRemovalAllowed=false
-    WindowStateAnimator{92440a ShellDropTarget}:
+    WindowStateAnimator{796df8b ShellDropTarget}:
       mShownAlpha=0.0 mAlpha=1.0 mLastAlpha=0.0
     mForceSeamlesslyRotate=false seamlesslyRotate: pending=null    isOnScreen=false
     isVisible=false
     keepClearAreas: restricted=[], unrestricted=[]
     mPrepareSyncSeqId=0
-  Window #8 Window{de6931f u0 InputMethod}:
-    mDisplayId=0 rootTaskId=1 mSession=Session{8f617e0 1547:u0a10144} mClient=android.os.BinderProxy@4e426be
-    mOwnerUid=10144 showForAllUsers=false package=com.google.android.inputmethod.latin appop=NONE
+  Window #8 Window{10bcf8b u0 InputMethod}:
+    mDisplayId=0 rootTaskId=1 mSession=Session{69a1dfa 1575:u0a10147} mClient=android.os.BinderProxy@318215a
+    mOwnerUid=10147 showForAllUsers=false package=com.google.android.inputmethod.latin appop=NONE
     mAttrs={(0,0)(fillxfill) gr=BOTTOM CENTER_VERTICAL sim={adjust=pan} ty=INPUT_METHOD fmt=TRANSPARENT wanim=0x1030056 receive insets ignoring z-order
       fl=NOT_FOCUSABLE LAYOUT_IN_SCREEN SPLIT_TOUCH HARDWARE_ACCELERATED DRAWS_SYSTEM_BAR_BACKGROUNDS
       pfl=USE_BLAST FIT_INSETS_CONTROLLED
       bhv=DEFAULT
       fitTypes=STATUS_BARS NAVIGATION_BARS
       fitSides=LEFT TOP RIGHT}
-    Requested w=1080 h=2400 mLayoutSeq=53
+    Requested w=1080 h=2400 mLayoutSeq=51
     mIsImWindow=true mIsWallpaper=false mIsFloatingLayer=true
     mHasSurface=false isReadyForDisplay()=false mWindowRemovalAllowed=false
     ContainerAnimator:
-      mLeash=Surface(name=Surface(name=de6931f InputMethod)/@0xf07beb1 - animation-leash of insets_animation)/@0x9242261 mAnimationType=insets_animation
-      Animation: com.android.server.wm.InsetsSourceProvider$ControlAdapter@c4f83e3
-        ControlAdapter mCapturedLeash=Surface(name=Surface(name=de6931f InputMethod)/@0xf07beb1 - animation-leash of insets_animation)/@0x9242261
-    WindowStateAnimator{1dbac75 InputMethod}:
+      mLeash=Surface(name=Surface(name=10bcf8b InputMethod)/@0x73a175 - animation-leash of insets_animation)/@0x17c47d6 mAnimationType=insets_animation
+      Animation: com.android.server.wm.InsetsSourceProvider$ControlAdapter@c11e4f3
+        ControlAdapter mCapturedLeash=Surface(name=Surface(name=10bcf8b InputMethod)/@0x73a175 - animation-leash of insets_animation)/@0x17c47d6
+    WindowStateAnimator{fa5715a InputMethod}:
       mShownAlpha=0.0 mAlpha=1.0 mLastAlpha=0.0
     mForceSeamlesslyRotate=false seamlesslyRotate: pending=null    isOnScreen=false
     isVisible=false
     keepClearAreas: restricted=[], unrestricted=[]
     mPrepareSyncSeqId=0
-  Window #9 Window{76f2c7d u0 dev.togo.rider.offlinemap/dev.togo.rider.offlinemap.MainActivity}:
-    mDisplayId=0 rootTaskId=8 mSession=Session{eac89c5 2934:u0a10192} mClient=android.os.BinderProxy@57ff2d4
+  Window #9 Window{e74c13b u0 dev.togo.rider.offlinemap/dev.togo.rider.offlinemap.MainActivity}:
+    mDisplayId=0 rootTaskId=8 mSession=Session{939b527 2972:u0a10192} mClient=android.os.BinderProxy@b8c0bca
     mOwnerUid=10192 showForAllUsers=false package=dev.togo.rider.offlinemap appop=NONE
     mAttrs={(0,0)(fillxfill) sim={adjust=resize} ty=BASE_APPLICATION fmt=TRANSLUCENT wanim=0x10302fe
       fl=LAYOUT_IN_SCREEN LAYOUT_INSET_DECOR SPLIT_TOUCH DRAWS_SYSTEM_BAR_BACKGROUNDS
@@ -628,33 +624,16 @@ WINDOW MANAGER WINDOWS (dumpsys window windows)
       vsysui=LAYOUT_STABLE LAYOUT_HIDE_NAVIGATION LAYOUT_FULLSCREEN
       bhv=DEFAULT
       fitSides=}
-    Requested w=1080 h=2400 mLayoutSeq=137
+    Requested w=1080 h=2400 mLayoutSeq=148
     mHasSurface=true isReadyForDisplay()=true mWindowRemovalAllowed=false
-    WindowStateAnimator{5ff17ac dev.togo.rider.offlinemap/dev.togo.rider.offlinemap.MainActivity}:
+    WindowStateAnimator{dd4fd05 dev.togo.rider.offlinemap/dev.togo.rider.offlinemap.MainActivity}:
       Surface: shown=true layer=0 alpha=1.0 rect=(0.0,0.0)  transform=(1.0, 0.0, 0.0, 1.0)
     mForceSeamlesslyRotate=false seamlesslyRotate: pending=null    isOnScreen=true
     isVisible=true
     keepClearAreas: restricted=[], unrestricted=[]
     mPrepareSyncSeqId=0
-  Window #10 Window{efe7acf u0 com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}:
-    mDisplayId=0 rootTaskId=1 mSession=Session{1502121 1711:u0a10131} mClient=android.os.BinderProxy@3311f2e
-    mOwnerUid=10131 showForAllUsers=false package=com.google.android.apps.nexuslauncher appop=NONE
-    mAttrs={(0,0)(fillxfill) gr=LEFT CENTER_HORIZONTAL sim={adjust=pan} layoutInDisplayCutoutMode=always ty=DRAWN_APPLICATION fmt=TRANSPARENT wanim=0x10302f2 alpha=0.0
-      fl=NOT_FOCUSABLE NOT_TOUCHABLE LAYOUT_IN_SCREEN LAYOUT_INSET_DECOR WATCH_OUTSIDE_TOUCH SPLIT_TOUCH HARDWARE_ACCELERATED DRAWS_SYSTEM_BAR_BACKGROUNDS
-      pfl=NO_MOVE_ANIMATION OPTIMIZE_MEASURE FORCE_DRAW_STATUS_BAR_BACKGROUND USE_BLAST APPEARANCE_CONTROLLED FIT_INSETS_CONTROLLED
-      vsysui=LAYOUT_STABLE LAYOUT_HIDE_NAVIGATION LAYOUT_FULLSCREEN
-      bhv=DEFAULT
-      fitSides=}
-    Requested w=-1 h=-1 mLayoutSeq=136
-    mHasSurface=false isReadyForDisplay()=false mWindowRemovalAllowed=false
-    WindowStateAnimator{822e15f com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}:
-      mShownAlpha=0.0 mAlpha=0.0 mLastAlpha=0.0
-    mForceSeamlesslyRotate=false seamlesslyRotate: pending=null    isOnScreen=false
-    isVisible=false
-    keepClearAreas: restricted=[], unrestricted=[]
-    mPrepareSyncSeqId=0
-  Window #11 Window{741a691 u0 com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}:
-    mDisplayId=0 rootTaskId=1 mSession=Session{18c176a 1094:u0a10169} mClient=android.os.BinderProxy@a0e78b8
+  Window #10 Window{e61a0f3 u0 com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}:
+    mDisplayId=0 rootTaskId=1 mSession=Session{dc71f3 1084:u0a10169} mClient=android.os.BinderProxy@1563762
     mOwnerUid=10169 showForAllUsers=false package=com.google.android.apps.nexuslauncher appop=NONE
     mAttrs={(0,0)(fillxfill) sim={adjust=nothing} layoutInDisplayCutoutMode=always ty=BASE_APPLICATION fmt=TRANSPARENT wanim=0x10302f2
       fl=LAYOUT_IN_SCREEN LAYOUT_INSET_DECOR SHOW_WALLPAPER SPLIT_TOUCH HARDWARE_ACCELERATED DRAWS_SYSTEM_BAR_BACKGROUNDS
@@ -662,9 +641,9 @@ WINDOW MANAGER WINDOWS (dumpsys window windows)
       vsysui=LAYOUT_STABLE LAYOUT_HIDE_NAVIGATION LAYOUT_FULLSCREEN
       bhv=DEFAULT
       fitSides=}
-    Requested w=-1 h=-1 mLayoutSeq=133
+    Requested w=-1 h=-1 mLayoutSeq=148
     mHasSurface=false isReadyForDisplay()=false mWindowRemovalAllowed=false
-    WindowStateAnimator{6c3c5fe com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}:
+    WindowStateAnimator{460107c com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}:
       mShownAlpha=0.0 mAlpha=1.0 mLastAlpha=0.0
     mForceSeamlesslyRotate=false seamlesslyRotate: pending=null    mWallpaperX=0.0 mWallpaperY=0.5
     mWallpaperXStep=0.33333334 mWallpaperYStep=1.0
@@ -672,17 +651,17 @@ WINDOW MANAGER WINDOWS (dumpsys window windows)
     isVisible=false
     keepClearAreas: restricted=[], unrestricted=[]
     mPrepareSyncSeqId=0
-  Window #12 Window{8cfc293 u0 com.android.systemui.wallpapers.ImageWallpaper}:
-    mDisplayId=0 rootTaskId=1 mSession=Session{b2b17a5 838:u0a10168} mClient=android.os.BinderProxy@4475b82
+  Window #11 Window{3e5bc1 u0 com.android.systemui.wallpapers.ImageWallpaper}:
+    mDisplayId=0 rootTaskId=1 mSession=Session{9c90c08 830:u0a10168} mClient=android.os.BinderProxy@fc504a8
     mOwnerUid=10168 showForAllUsers=true package=com.android.systemui appop=NONE
     mAttrs={(0,0)(2161x2400) gr=TOP START CENTER layoutInDisplayCutoutMode=always ty=WALLPAPER fmt=RGBX_8888 wanim=0x103030e
       fl=NOT_FOCUSABLE NOT_TOUCHABLE LAYOUT_IN_SCREEN LAYOUT_NO_LIMITS SCALED LAYOUT_INSET_DECOR
       pfl=WANTS_OFFSET_NOTIFICATIONS SHOW_FOR_ALL_USERS USE_BLAST
       bhv=DEFAULT}
-    Requested w=922 h=1024 mLayoutSeq=101
+    Requested w=922 h=1024 mLayoutSeq=120
     mIsImWindow=false mIsWallpaper=true mIsFloatingLayer=true
     mHasSurface=true isReadyForDisplay()=false mWindowRemovalAllowed=false
-    WindowStateAnimator{702edb9 com.android.systemui.wallpapers.ImageWallpaper}:
+    WindowStateAnimator{71bfb6f com.android.systemui.wallpapers.ImageWallpaper}:
       Surface: shown=false layer=0 alpha=1.0 rect=(0.0,0.0)  transform=(1.0, 0.0, 0.0, 1.0)
     mForceSeamlesslyRotate=false seamlesslyRotate: pending=null    mHScale=2.3438177 mVScale=2.34375
     mWallpaperX=0.0 mWallpaperY=0.5
@@ -693,12 +672,12 @@ WINDOW MANAGER WINDOWS (dumpsys window windows)
     keepClearAreas: restricted=[], unrestricted=[]
     mPrepareSyncSeqId=0
 
-  mGlobalConfiguration={1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h842dp 420dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 128 - 1080, 2337) mMaxBounds=Rect(0, 0 - 1080, 2400) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} as.3 s.142 fontWeightAdjustment=0}
+  mGlobalConfiguration={1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h842dp 420dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 128 - 1080, 2337) mMaxBounds=Rect(0, 0 - 1080, 2400) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} as.3 s.145 fontWeightAdjustment=0}
   mHasPermanentDpad=false
   mTopFocusedDisplayId=0
-  imeLayeringTarget in display# 0 Window{76f2c7d u0 dev.togo.rider.offlinemap/dev.togo.rider.offlinemap.MainActivity}
-  imeInputTarget in display# 0 Window{76f2c7d u0 dev.togo.rider.offlinemap/dev.togo.rider.offlinemap.MainActivity}
-  imeControlTarget in display# 0 Window{76f2c7d u0 dev.togo.rider.offlinemap/dev.togo.rider.offlinemap.MainActivity}
+  imeLayeringTarget in display# 0 Window{e74c13b u0 dev.togo.rider.offlinemap/dev.togo.rider.offlinemap.MainActivity}
+  imeInputTarget in display# 0 Window{e74c13b u0 dev.togo.rider.offlinemap/dev.togo.rider.offlinemap.MainActivity}
+  imeControlTarget in display# 0 Window{e74c13b u0 dev.togo.rider.offlinemap/dev.togo.rider.offlinemap.MainActivity}
   Minimum task size of display#0 220  mBlurEnabled=true
   mLastDisplayFreezeDuration=0 due to new-config
  mHighResSnapshotScale=0.8
