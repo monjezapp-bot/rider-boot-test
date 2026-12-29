@@ -19,16 +19,56 @@ jobs:
           cp urls.txt shots/urls.txt
           BASE=$(sed -n '1p' urls.txt)
           NEW=$(sed -n '2p' urls.txt || true)
-          echo "base=$BASE"
+          PKG=$(sed -n '3p' urls.txt || true)
+          if [ -z "$PKG" ]; then PKG=dev.togo.rider.offlinemap; fi
+          echo "$PKG" > shots/pkg.txt
+          echo "base=$BASE new=$NEW pkg=$PKG"
           curl -fL --retry 3 -o base.apk "$BASE"
+          ls -l base.apk | tee shots/base.size
           sha256sum base.apk | tee shots/base.sha256
-          ls -l base.apk
           if [ -n "$NEW" ]; then
-            echo "new=$NEW"
             curl -fL --retry 3 -o new.apk "$NEW"
+            ls -l new.apk | tee shots/new.size
             sha256sum new.apk | tee shots/new.sha256
-            ls -l new.apk
           fi
+          cat > shots/run.sh <<'SH'
+          #!/usr/bin/env bash
+          cd "$GITHUB_WORKSPACE"
+          PKG=$(cat shots/pkg.txt)
+          set -x
+          adb logcat -c
+          adb shell pm list packages > shots/packages-before.txt
+          adb install -r base.apk > shots/install-base.txt 2>&1; echo "install-base rc=$?"
+          cat shots/install-base.txt
+          adb shell pm list packages > shots/packages-after-base.txt
+          adb shell dumpsys package "$PKG" > shots/pkg-base.txt
+          adb shell pm grant "$PKG" android.permission.ACCESS_FINE_LOCATION
+          adb shell pm grant "$PKG" android.permission.ACCESS_COARSE_LOCATION
+          adb shell pm grant "$PKG" android.permission.POST_NOTIFICATIONS
+          adb shell am start -W -n "$PKG"/.MainActivity > shots/launch-base.txt 2>&1
+          sleep 5
+          adb exec-out screencap -p > shots/1-base-5s.png
+          sleep 25
+          adb exec-out screencap -p > shots/2-base-30s.png
+          adb shell dumpsys window > shots/base-window.txt
+          adb logcat -d > shots/base-logcat.txt
+          if [ -f new.apk ]; then
+            adb logcat -c
+            adb install -r new.apk > shots/install-new.txt 2>&1; echo "install-new rc=$?"
+            cat shots/install-new.txt
+            adb shell pm list packages > shots/packages-after-new.txt
+            adb shell dumpsys package "$PKG" > shots/pkg-new.txt
+            adb shell am start -W -n "$PKG"/.MainActivity > shots/launch-new.txt 2>&1
+            sleep 5
+            adb exec-out screencap -p > shots/3-new-5s.png
+            sleep 25
+            adb exec-out screencap -p > shots/4-new-30s.png
+            adb shell dumpsys window > shots/new-window.txt
+            adb logcat -d > shots/new-logcat.txt
+          fi
+          adb logcat -d > shots/logcat-all.txt
+          SH
+          chmod +x shots/run.sh
       - name: Enable KVM
         run: |
           echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
@@ -41,27 +81,10 @@ jobs:
           target: google_apis
           arch: x86_64
           profile: pixel_6
+          ram-size: 4096M
           disable-animations: true
           emulator-options: -no-snapshot -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none
-          script: |
-            adb logcat -c || true
-            adb install -r base.apk || true
-            adb shell pm grant dev.togo.rider.offlinemap android.permission.ACCESS_FINE_LOCATION || true
-            adb shell pm grant dev.togo.rider.offlinemap android.permission.ACCESS_COARSE_LOCATION || true
-            adb shell pm grant dev.togo.rider.offlinemap android.permission.POST_NOTIFICATIONS || true
-            adb shell input keyevent 82 || true
-            adb shell am start -W -n dev.togo.rider.offlinemap/dev.togo.rider.offlinemap.MainActivity || true
-            sleep 5
-            adb exec-out screencap -p > shots/0-base-5s.png || true
-            sleep 85
-            adb exec-out screencap -p > shots/1-base-90s.png || true
-            adb shell dumpsys window > shots/base-window-90s.txt || true
-            sleep 60
-            adb exec-out screencap -p > shots/2-base-150s.png || true
-            adb logcat -d > shots/base-logcat.txt || true
-            adb shell dumpsys activity activities > shots/base-activities.txt || true
-            [ -f new.apk ] && sh -c 'adb logcat -c; adb install -r new.apk; adb shell am start -W -n dev.togo.rider.offlinemap/dev.togo.rider.offlinemap.MainActivity; sleep 5; adb exec-out screencap -p > shots/3-new-5s.png; sleep 85; adb exec-out screencap -p > shots/4-new-90s.png; adb shell dumpsys window > shots/new-window-90s.txt; sleep 60; adb exec-out screencap -p > shots/5-new-150s.png; adb logcat -d > shots/new-logcat.txt; adb shell dumpsys activity activities > shots/new-activities.txt' || true
-            adb logcat -d > shots/logcat-all.txt || true
+          script: bash shots/run.sh
       - name: Commit results
         if: always()
         run: |
