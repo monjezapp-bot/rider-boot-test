@@ -1,0 +1,26 @@
+{
+  "sha256": "72f0c157a10fc85d4cecbc3210df5c84310f2acd3cd8ddba929b7bc8444c3e52",
+  "versionCode": 18376,
+  "tool": "pierridotite/mobile-agent-testers, map=robot (no model, no key)",
+  "repo": "monjezapp-bot/rider-agent-testers",
+  "run_id": "52639152005",
+  "run_url": "https://github.com/monjezapp-bot/rider-agent-testers/actions/runs/52639152005",
+  "persona": "layla (Pixel 6, Android 13, ar-EG)",
+  "result": "success",
+  "screens_found": 6,
+  "crashes": 0,
+  "not_responding": 0,
+  "issues": 0,
+  "screens": [
+    "تنزيل الخريطة: 17%",
+    "تنزيل الخريطة: 35%",
+    "تنزيل الخريطة: 52%",
+    "تنزيل الخريطة: 70%",
+    "تنزيل الخريطة: 82%",
+    "سجّل دخولك وابدأ عملك."
+  ],
+  "taps": 10,
+  "boot_run_id": "52639430548",
+  "boot_new_sha256": "72f0c157a10fc85d4cecbc3210df5c84310f2acd3cd8ddba929b7bc8444c3e52",
+  "recorded_at": "2026-12-30T01:53:00Z"
+}
