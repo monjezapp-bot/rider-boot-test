@@ -1,0 +1,29 @@
+name: auto-test
+# Gate: every new build on our route gets the behaviour test automatically.
+# Runs hourly; does nothing when a proof already exists for the current sha256.
+on:
+  schedule:
+    - cron: '17 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: write
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Dispatch chat-mock when the current build has no proof
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -u
+          W=$(curl -fsSL "https://togo-rider-dl.pages.dev/apk/watch.json?cb=$(date +%s)") || { echo "no watch.json — nothing to test"; exit 0; }
+          SHA=$(echo "$W" | python3 -c "import sys,json;print(json.load(sys.stdin)['sha256'])")
+          VC=$(echo "$W" | python3 -c "import sys,json;print(json.load(sys.stdin).get('versionCode'))")
+          echo "watch: vc=$VC sha=$SHA"
+          if curl -fsSL "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/main/proof/agents-$SHA.json" -o /tmp/p.json; then
+            echo "proof already exists for $SHA:"; cat /tmp/p.json; exit 0
+          fi
+          gh workflow run chat-mock.yml --repo "$GITHUB_REPOSITORY"
+          echo "dispatched chat-mock for vc=$VC sha=$SHA"
