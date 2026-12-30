@@ -1,3 +1,7 @@
 Starting: Intent { cmp=dev.togo.rider.offlinemap/.MainActivity }
-Error type 3
-Error: Activity class {dev.togo.rider.offlinemap/dev.togo.rider.offlinemap.MainActivity} does not exist.
+Status: ok
+LaunchState: COLD
+Activity: dev.togo.rider.offlinemap/.MainActivity
+TotalTime: 1682
+WaitTime: 1729
+Complete
