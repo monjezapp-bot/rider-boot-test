@@ -428,3 +428,15 @@ dismiss dialog: 726 1424
 dismiss dialog: 726 1424
 overview control: 980 1733 try=1
 NOTFOUND: bell
+tap phone 540 914
+tap pass 540 1063
+login button: 540 1139
+capsule: 613 223
+shift-start button gone (try 1)
+pill@10s: content-desc="الطلبات: 0 من 1 — افتح قائمة الطلبات"
+gps feeder pid=3948
+nav fab: 828 1919 try=1
+nav fab gone (try 2)
+dismiss dialog: 726 1424
+overview control: 980 1825 try=1
+NOTFOUND: bell
