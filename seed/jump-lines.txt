@@ -1,8 +1,14 @@
-12-30 00:57:59.906  1408  3467 E dlpn    : java.lang.NullPointerException: Attempt to get length of null array
-12-30 00:58:28.033  5265  5293 W GmsPipelineLogger: java.lang.NullPointerException
-12-30 00:58:35.620  5265  5396 E dlpn    : java.lang.NullPointerException: Attempt to get length of null array
-12-30 00:58:36.672  5265  5404 W TapAndPay: java.lang.NullPointerException: NfcAdapter is null
-12-30 00:59:07.851  5265  5656 W TapAndPay: java.lang.NullPointerException: NfcAdapter is null
-12-30 00:59:07.976  1659  5843 E d       : java.lang.NullPointerException: Attempt to read from field 'java.lang.String com.google.android.libraries.mdi.download.ae.b' on a null object reference in method 'void com.google.android.libraries.mdi.download.h.bq.gH(java.lang.Object)'
-12-30 00:59:08.031  1659  2690 E d       : java.lang.NullPointerException: Attempt to read from field 'java.lang.String com.google.android.libraries.mdi.download.ae.b' on a null object reference in method 'void com.google.android.libraries.mdi.download.h.bq.gH(java.lang.Object)'
-12-30 00:59:08.061  1659  5850 E d       : java.lang.NullPointerException: Attempt to read from field 'java.lang.String com.google.android.libraries.mdi.download.ae.b' on a null object reference in method 'void com.google.android.libraries.mdi.download.h.bq.gH(java.lang.Object)'
+12-30 01:07:38.594   522  2087 W BinderNative: java.lang.NullPointerException: connectionToken must not be null
+12-30 01:07:38.594   522  2019 W BinderNative: java.lang.NullPointerException: connectionToken must not be null
+12-30 01:07:44.876  1395  3894 E dlpn    : java.lang.NullPointerException: Attempt to get length of null array
+12-30 01:08:17.233  1438  3244 W GmsPipelineLogger: java.lang.NullPointerException
+12-30 01:08:25.537  5707  5739 W GmsPipelineLogger: java.lang.NullPointerException
+12-30 01:08:29.789  5707  5759 E dlpn    : java.lang.NullPointerException: Attempt to get length of null array
+12-30 01:08:43.048  1736  2903 E d       : java.lang.NullPointerException: Attempt to read from field 'java.lang.String com.google.android.libraries.mdi.download.ae.b' on a null object reference in method 'void com.google.android.libraries.mdi.download.h.bq.gH(java.lang.Object)'
+12-30 01:08:43.056  1736  2908 E d       : java.lang.NullPointerException: Attempt to read from field 'java.lang.String com.google.android.libraries.mdi.download.ae.b' on a null object reference in method 'void com.google.android.libraries.mdi.download.h.bq.gH(java.lang.Object)'
+12-30 01:08:43.082  1736  6488 E d       : java.lang.NullPointerException: Attempt to read from field 'java.lang.String com.google.android.libraries.mdi.download.ae.b' on a null object reference in method 'void com.google.android.libraries.mdi.download.h.bq.gH(java.lang.Object)'
+12-30 01:08:52.624  5707  6588 W TapAndPay: java.lang.NullPointerException: NfcAdapter is null
+12-30 01:09:25.188  1736  3131 E d       : java.lang.NullPointerException: Attempt to read from field 'java.lang.String com.google.android.libraries.mdi.download.ae.b' on a null object reference in method 'void com.google.android.libraries.mdi.download.h.bq.gH(java.lang.Object)'
+12-30 01:09:25.257  1736  3131 E d       : java.lang.NullPointerException: Attempt to read from field 'java.lang.String com.google.android.libraries.mdi.download.ae.b' on a null object reference in method 'void com.google.android.libraries.mdi.download.h.bq.gH(java.lang.Object)'
+12-30 01:09:26.352  5707  7062 W TapAndPay: java.lang.NullPointerException: NfcAdapter is null
+12-30 01:09:26.918  5788  5830 W GmsPipelineLogger: java.lang.NullPointerException
