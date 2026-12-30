@@ -1,0 +1,1 @@
+12-30 18:47:21.600  3564  3564 I RiderNav: nav-camera-mode follow=true bearing=0.0 tilt=40.0 zoom=17.00 at=0 step=0 entry=true

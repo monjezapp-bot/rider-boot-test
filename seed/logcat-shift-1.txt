@@ -1,470 +1,76 @@
 --------- beginning of main
-12-30 18:25:04.404  4136  4136 W View    : requestLayout() improperly called by dev.togo.rider.offlinemap.HomeOverlay{e3f988c V.ED..... ........ 0,0-1080,2400} during second layout pass: posting in next frame
-12-30 18:25:04.404  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{e2c364a VFED..C.. ........ 922,1417-1038,1533 aid=1073741840} during second layout pass: posting in next frame
-12-30 18:25:04.405  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{899d9bb VFED..C.. ........ 770,1417-886,1533 aid=1073741839} during second layout pass: posting in next frame
+12-30 18:46:34.379  3564  3564 I RiderOverlay: locate-visible=true sheet=true
+12-30 18:46:34.379  3564  3564 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=509 margin=867 vis=0
+12-30 18:46:34.379  3564  3564 W View    : requestLayout() improperly called by android.widget.TextView{cb3ceea VFED..C.. ......I. 922,1417-1038,1533 aid=1073741839} during layout: running second layout pass
+12-30 18:46:34.379  3564  3564 W View    : requestLayout() improperly called by android.widget.TextView{49695db VFED..C.. ......I. 770,1417-886,1533 aid=1073741838} during layout: running second layout pass
+12-30 18:46:34.379  3564  3564 I RiderOverlay: locate-visible=true sheet=true
+12-30 18:46:34.379  3564  3564 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=509 margin=867 vis=0
+12-30 18:46:34.440  3564  3622 D EGL_emulation: app_time_stats: avg=52.40ms min=29.33ms max=80.20ms count=19
+12-30 18:46:34.444  3564  3564 W View    : requestLayout() improperly called by dev.togo.rider.offlinemap.HomeOverlay{fed7efb V.ED..... ........ 0,0-1080,2400} during second layout pass: posting in next frame
+12-30 18:46:34.444  3564  3564 W View    : requestLayout() improperly called by android.widget.TextView{cb3ceea VFED..C.. ........ 922,1417-1038,1533 aid=1073741839} during second layout pass: posting in next frame
+12-30 18:46:34.444  3564  3564 W View    : requestLayout() improperly called by android.widget.TextView{49695db VFED..C.. ........ 770,1417-886,1533 aid=1073741838} during second layout pass: posting in next frame
+12-30 18:46:34.446  3564  3564 I RiderOverlay: locate-visible=true sheet=true
+12-30 18:46:34.446  3564  3564 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=509 margin=867 vis=0
+12-30 18:46:34.446  3564  3564 W View    : requestLayout() improperly called by android.widget.TextView{cb3ceea VFED..C.. ......I. 922,1417-1038,1533 aid=1073741839} during layout: running second layout pass
+12-30 18:46:34.446  3564  3564 W View    : requestLayout() improperly called by android.widget.TextView{49695db VFED..C.. ......I. 770,1417-886,1533 aid=1073741838} during layout: running second layout pass
+12-30 18:46:34.446  3564  3564 I RiderOverlay: locate-visible=true sheet=true
+12-30 18:46:34.446  3564  3564 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=509 margin=867 vis=0
+12-30 18:46:34.505  3564  3564 W View    : requestLayout() improperly called by dev.togo.rider.offlinemap.HomeOverlay{fed7efb V.ED..... ........ 0,0-1080,2400} during second layout pass: posting in next frame
+12-30 18:46:34.505  3564  3564 W View    : requestLayout() improperly called by android.widget.TextView{cb3ceea VFED..C.. ........ 922,1417-1038,1533 aid=1073741839} during second layout pass: posting in next frame
+12-30 18:46:34.505  3564  3564 W View    : requestLayout() improperly called by android.widget.TextView{49695db VFED..C.. ........ 770,1417-886,1533 aid=1073741838} during second layout pass: posting in next frame
+12-30 18:46:34.515  3564  3564 I RiderOverlay: locate-visible=true sheet=true
+12-30 18:46:34.517  3564  3564 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=509 margin=867 vis=0
+12-30 18:46:34.519  3564  3564 W View    : requestLayout() improperly called by android.widget.TextView{cb3ceea VFED..C.. ......I. 922,1417-1038,1533 aid=1073741839} during layout: running second layout pass
+12-30 18:46:34.525  3564  3564 W View    : requestLayout() improperly called by android.widget.TextView{49695db VFED..C.. ......I. 770,1417-886,1533 aid=1073741838} during layout: running second layout pass
+12-30 18:46:34.525  3564  3564 I RiderOverlay: locate-visible=true sheet=true
+12-30 18:46:34.525  3564  3564 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=509 margin=867 vis=0
+12-30 18:46:34.560  1179  1179 D TaplEvents: TIS / TouchInteractionService.onInputEvent: MotionEvent { action=ACTION_DOWN, actionButton=0, id[0]=0, x[0]=540.0, y[0]=2203.0, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=196900, downTime=196900, deviceId=-1, source=0x1002, displayId=0, eventId=-483027067 }
+12-30 18:46:34.570  3564  3564 I RiderDropdown: dropdown-close
+12-30 18:46:34.570  3564  3564 I RiderOrdersPeek: peek-close
+12-30 18:46:34.570  3564  3564 I RiderOrdersPeek: pill-arrow open=false
+12-30 18:46:34.570  3564  3564 I RiderOverlay: locate-visible=true sheet=true
+12-30 18:46:34.570  3564  3564 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
+12-30 18:46:34.570  3564  3564 I RiderHome: peek-close source=outside
+12-30 18:46:34.570  3564  3564 I RiderOfflineMap: orders-close source=outside
+12-30 18:46:34.570  3564  3564 W View    : requestLayout() improperly called by dev.togo.rider.offlinemap.HomeOverlay{fed7efb V.ED..... ......ID 0,0-1080,2400} during second layout pass: posting in next frame
+12-30 18:46:34.570  3564  3564 W View    : requestLayout() improperly called by android.widget.TextView{cb3ceea VFED..C.. ......I. 922,1417-1038,1533 aid=1073741839} during second layout pass: posting in next frame
+12-30 18:46:34.570  3564  3564 W View    : requestLayout() improperly called by android.widget.TextView{49695db VFED..C.. ......I. 770,1417-886,1533 aid=1073741838} during second layout pass: posting in next frame
+12-30 18:46:34.575  1179  1179 D TaplEvents: TIS / TouchInteractionService.onInputEvent: MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=540.0, y[0]=2203.0, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=196900, downTime=196900, deviceId=-1, source=0x1002, displayId=0, eventId=-261245845 }
+12-30 18:46:34.582  3564  3564 I RiderOverlay: locate-visible=true sheet=true
+12-30 18:46:34.582  3564  3564 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
+12-30 18:46:34.582  3564  3564 W View    : requestLayout() improperly called by android.widget.TextView{cb3ceea VFED..C.. ......I. 922,1417-1038,1533 aid=1073741839} during layout: running second layout pass
+12-30 18:46:34.582  3564  3564 W View    : requestLayout() improperly called by android.widget.TextView{49695db VFED..C.. ......I. 770,1417-886,1533 aid=1073741838} during layout: running second layout pass
+12-30 18:46:34.582  3564  3564 I RiderOverlay: locate-visible=true sheet=true
+12-30 18:46:34.582  3564  3564 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
+12-30 18:46:34.597  3564  3564 I RiderOverlay: ns-l7
+12-30 18:46:34.597  3564  3564 I RiderOverlay: ns-sm3
+12-30 18:46:34.599   396  4616 D audioserver: FGS Logger Transaction failed
+12-30 18:46:34.599   396  4616 D audioserver: -129
+12-30 18:46:34.605  3564  3564 I RiderSheet: start-busy busy=true
+12-30 18:46:34.768   396   505 D audioserver: FGS Logger Transaction failed
+12-30 18:46:34.768   396   505 D audioserver: -129
 --------- beginning of system
-12-30 18:25:04.436   519   608 D ActivityManager: freezing 2835 com.google.android.gms.unstable
-12-30 18:25:04.470  4136  4136 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:25:04.470  4136  4136 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=509 margin=867 vis=0
-12-30 18:25:04.470  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{e2c364a VFED..C.. ......I. 922,1417-1038,1533 aid=1073741840} during layout: running second layout pass
-12-30 18:25:04.470  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{899d9bb VFED..C.. ......I. 770,1417-886,1533 aid=1073741839} during layout: running second layout pass
-12-30 18:25:04.470  4136  4136 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:25:04.470  4136  4136 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=509 margin=867 vis=0
-12-30 18:25:04.475  4136  4136 W View    : requestLayout() improperly called by dev.togo.rider.offlinemap.HomeOverlay{e3f988c V.ED..... ........ 0,0-1080,2400} during second layout pass: posting in next frame
-12-30 18:25:04.475  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{e2c364a VFED..C.. ........ 922,1417-1038,1533 aid=1073741840} during second layout pass: posting in next frame
-12-30 18:25:04.475  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{899d9bb VFED..C.. ........ 770,1417-886,1533 aid=1073741839} during second layout pass: posting in next frame
-12-30 18:25:04.482   973  5059 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
-12-30 18:25:04.490   973  5059 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=62
-12-30 18:25:04.490   973  5059 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
-12-30 18:25:04.490   973  5059 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:333
-12-30 18:25:04.498  4136  4136 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:25:04.498  4136  4136 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=509 margin=867 vis=0
-12-30 18:25:04.498  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{e2c364a VFED..C.. ......I. 922,1417-1038,1533 aid=1073741840} during layout: running second layout pass
-12-30 18:25:04.498  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{899d9bb VFED..C.. ......I. 770,1417-886,1533 aid=1073741839} during layout: running second layout pass
-12-30 18:25:04.498  4136  4136 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:25:04.498  4136  4136 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=509 margin=867 vis=0
-12-30 18:25:04.524  4136  4136 W View    : requestLayout() improperly called by dev.togo.rider.offlinemap.HomeOverlay{e3f988c V.ED..... ........ 0,0-1080,2400} during second layout pass: posting in next frame
-12-30 18:25:04.524  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{e2c364a VFED..C.. ........ 922,1417-1038,1533 aid=1073741840} during second layout pass: posting in next frame
-12-30 18:25:04.524  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{899d9bb VFED..C.. ........ 770,1417-886,1533 aid=1073741839} during second layout pass: posting in next frame
-12-30 18:25:04.533   519   528 I system_server: Background young concurrent copying GC freed 1088048(21MB) AllocSpace objects, 0(0B) LOS objects, 44% free, 28MB/50MB, paused 57us,58us total 231.984ms
-12-30 18:25:04.542  4136  4136 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:25:04.542  4136  4136 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=509 margin=867 vis=0
-12-30 18:25:04.542  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{e2c364a VFED..C.. ......I. 922,1417-1038,1533 aid=1073741840} during layout: running second layout pass
-12-30 18:25:04.542  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{899d9bb VFED..C.. ......I. 770,1417-886,1533 aid=1073741839} during layout: running second layout pass
-12-30 18:25:04.542  4136  4136 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:25:04.542  4136  4136 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=509 margin=867 vis=0
-12-30 18:25:04.605  4136  4136 W View    : requestLayout() improperly called by dev.togo.rider.offlinemap.HomeOverlay{e3f988c V.ED..... ........ 0,0-1080,2400} during second layout pass: posting in next frame
-12-30 18:25:04.605  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{e2c364a VFED..C.. ........ 922,1417-1038,1533 aid=1073741840} during second layout pass: posting in next frame
-12-30 18:25:04.605  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{899d9bb VFED..C.. ........ 770,1417-886,1533 aid=1073741839} during second layout pass: posting in next frame
-12-30 18:25:04.617  4136  4136 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:25:04.617  4136  4136 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=509 margin=867 vis=0
-12-30 18:25:04.617  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{e2c364a VFED..C.. ......I. 922,1417-1038,1533 aid=1073741840} during layout: running second layout pass
-12-30 18:25:04.617  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{899d9bb VFED..C.. ......I. 770,1417-886,1533 aid=1073741839} during layout: running second layout pass
-12-30 18:25:04.617  4136  4136 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:25:04.617  4136  4136 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=509 margin=867 vis=0
-12-30 18:25:04.673  4136  4136 W View    : requestLayout() improperly called by dev.togo.rider.offlinemap.HomeOverlay{e3f988c V.ED..... ........ 0,0-1080,2400} during second layout pass: posting in next frame
-12-30 18:25:04.675  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{e2c364a VFED..C.. ........ 922,1417-1038,1533 aid=1073741840} during second layout pass: posting in next frame
-12-30 18:25:04.676  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{899d9bb VFED..C.. ........ 770,1417-886,1533 aid=1073741839} during second layout pass: posting in next frame
-12-30 18:25:04.718  4136  4136 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:25:04.718  4136  4136 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=509 margin=867 vis=0
-12-30 18:25:04.718  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{e2c364a VFED..C.. ......I. 922,1417-1038,1533 aid=1073741840} during layout: running second layout pass
-12-30 18:25:04.718  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{899d9bb VFED..C.. ......I. 770,1417-886,1533 aid=1073741839} during layout: running second layout pass
-12-30 18:25:04.718  4136  4136 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:25:04.718  4136  4136 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=509 margin=867 vis=0
-12-30 18:25:04.749  4136  4136 W View    : requestLayout() improperly called by dev.togo.rider.offlinemap.HomeOverlay{e3f988c V.ED..... ........ 0,0-1080,2400} during second layout pass: posting in next frame
-12-30 18:25:04.749  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{e2c364a VFED..C.. ........ 922,1417-1038,1533 aid=1073741840} during second layout pass: posting in next frame
-12-30 18:25:04.749  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{899d9bb VFED..C.. ........ 770,1417-886,1533 aid=1073741839} during second layout pass: posting in next frame
-12-30 18:25:04.762  4136  4136 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:25:04.762  4136  4136 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=509 margin=867 vis=0
-12-30 18:25:04.762  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{e2c364a VFED..C.. ......I. 922,1417-1038,1533 aid=1073741840} during layout: running second layout pass
-12-30 18:25:04.762  3679  3679 D TaplEvents: TIS / TouchInteractionService.onInputEvent: MotionEvent { action=ACTION_DOWN, actionButton=0, id[0]=0, x[0]=540.0, y[0]=2203.0, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=244977, downTime=244977, deviceId=-1, source=0x1002, displayId=0, eventId=-713110350 }
-12-30 18:25:04.762  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{899d9bb VFED..C.. ......I. 770,1417-886,1533 aid=1073741839} during layout: running second layout pass
-12-30 18:25:04.762  4136  4136 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:25:04.762  4136  4136 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=509 margin=867 vis=0
-12-30 18:25:04.785  4136  4136 I RiderDropdown: dropdown-close
-12-30 18:25:04.785  4136  4136 I RiderOrdersPeek: peek-close
-12-30 18:25:04.785  4136  4136 I RiderOrdersPeek: pill-arrow open=false
-12-30 18:25:04.785  4136  4136 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:25:04.785  4136  4136 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:25:04.786  4136  4136 I RiderHome: peek-close source=outside
-12-30 18:25:04.786  4136  4136 I RiderOfflineMap: orders-close source=outside
-12-30 18:25:04.786  4136  4136 W View    : requestLayout() improperly called by dev.togo.rider.offlinemap.HomeOverlay{e3f988c V.ED..... ......ID 0,0-1080,2400} during second layout pass: posting in next frame
-12-30 18:25:04.786  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{e2c364a VFED..C.. ......I. 922,1417-1038,1533 aid=1073741840} during second layout pass: posting in next frame
-12-30 18:25:04.786  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{899d9bb VFED..C.. ......I. 770,1417-886,1533 aid=1073741839} during second layout pass: posting in next frame
-12-30 18:25:04.796  3679  3679 D TaplEvents: TIS / TouchInteractionService.onInputEvent: MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=540.0, y[0]=2203.0, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=244977, downTime=244977, deviceId=-1, source=0x1002, displayId=0, eventId=-775436522 }
-12-30 18:25:04.799  4136  4136 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:25:04.799  4136  4136 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:25:04.800  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{e2c364a VFED..C.. ......I. 922,1417-1038,1533 aid=1073741840} during layout: running second layout pass
-12-30 18:25:04.800  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{899d9bb VFED..C.. ......I. 770,1417-886,1533 aid=1073741839} during layout: running second layout pass
-12-30 18:25:04.800  4136  4136 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:25:04.800  4136  4136 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:25:04.855  4136  4136 I RiderOverlay: ns-l7
-12-30 18:25:04.855  4136  4136 I RiderOverlay: ns-sm3
-12-30 18:25:04.855  4136  4136 I RiderSheet: start-busy busy=true
-12-30 18:25:04.863   395   395 D audioserver: FGS Logger Transaction failed
-12-30 18:25:04.864   395   395 D audioserver: -129
-12-30 18:25:04.875   519  2338 D CompatibilityChangeReporter: Compat change id reported: 171306433; UID 1000; state: ENABLED
-12-30 18:25:04.897   395   499 D AudioFlinger: mixer(0x7e8714eca930) throttle end: throttle time(12)
-12-30 18:25:05.056   395   499 D audioserver: FGS Logger Transaction failed
-12-30 18:25:05.056   395   499 D audioserver: -129
-12-30 18:25:05.274  5911  5911 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.pay.service.BIND dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsApiService }
-12-30 18:25:05.354  5870  6405 E PhenotypeFlagCommitter: Retrieving snapshot for com.google.android.gms.playlog.uploader failed
-12-30 18:25:05.354  5870  6405 E PhenotypeFlagCommitter: java.util.concurrent.TimeoutException: Timed out waiting for Task
-12-30 18:25:05.354  5870  6405 E PhenotypeFlagCommitter: 	at cfsz.o(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
-12-30 18:25:05.354  5870  6405 E PhenotypeFlagCommitter: 	at bwch.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-30 18:25:05.354  5870  6405 E PhenotypeFlagCommitter: 	at bwch.j(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-30 18:25:05.354  5870  6405 E PhenotypeFlagCommitter: 	at bwch.h(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
-12-30 18:25:05.354  5870  6405 E PhenotypeFlagCommitter: 	at com.google.android.gms.clearcut.uploader.QosUploaderChimeraService.g(:com.google.android.gms@231818047@23.18.18 (190800-535401451):19)
-12-30 18:25:05.354  5870  6405 E PhenotypeFlagCommitter: 	at com.google.android.gms.clearcut.uploader.QosUploaderChimeraService.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-30 18:25:05.354  5870  6405 E PhenotypeFlagCommitter: 	at avzs.call(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
-12-30 18:25:05.354  5870  6405 E PhenotypeFlagCommitter: 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
-12-30 18:25:05.354  5870  6405 E PhenotypeFlagCommitter: 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
-12-30 18:25:05.354  5870  6405 E PhenotypeFlagCommitter: 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):7)
-12-30 18:25:05.354  5870  6405 E PhenotypeFlagCommitter: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
-12-30 18:25:05.354  5870  6405 E PhenotypeFlagCommitter: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
-12-30 18:25:05.354  5870  6405 E PhenotypeFlagCommitter: 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
-12-30 18:25:05.354  5870  6405 E PhenotypeFlagCommitter: 	at java.lang.Thread.run(Thread.java:1012)
-12-30 18:25:05.372  5870  6405 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.clearcut.uploader.QosUploaderService finished executing. cause:5 result: 1 elapsed_millis: 2080 uptime_millis: 2080 exec_start_elapsed_seconds: 243 [CONTEXT service_id=218 ]
-12-30 18:25:05.387  5870  6324 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.clearcut.uploader.QosUploaderService started execution. cause:5 exec_start_elapsed_seconds: 245 [CONTEXT service_id=218 ]
-12-30 18:25:05.436   973  5059 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
-12-30 18:25:05.437   973  5059 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=62
-12-30 18:25:05.437   973  5059 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
-12-30 18:25:05.437   973  5059 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
-12-30 18:25:05.663  5870  6069 W .gms.persistent: Long monitor contention with owner [com.google.android.gms.chimera.container.intentoperation.PersistentIntentOperationChimeraService-Executor] processing com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener for action com.google.android.gms.phenotype.COMMITTED (6067) at void hjm.run()(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3) waiters=0 in void hjm.run() for 70.214s
-12-30 18:25:05.663  5870  6358 W .gms.persistent: Long monitor contention with owner [com.google.android.gms.chimera.container.intentoperation.PersistentIntentOperationChimeraService-Executor] processing com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener for action com.google.android.gms.phenotype.COMMITTED (6067) at void hjm.run()(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3) waiters=1 in void hjm.run() for 28.586s
-12-30 18:25:05.935  6619  6619 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
-12-30 18:25:05.935  6619  6619 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
-12-30 18:25:05.953   135   135 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
-12-30 18:25:05.954  6619  6620 I Gralloc4: mapper 4.x is not supported
+12-30 18:46:34.908   519  2698 D OomAdjuster: Not killing cached processes
+12-30 18:46:35.324   519  2698 W ProcessStats: Tracking association SourceState{6da2c59 com.google.android.gms.persistent/10131 BFgs #12233} whose proc state 4 is better than process ProcessState{80ad6de com.google.android.gms.unstable/10131 pkg=com.google.android.gms} proc state 14 (568 skipped)
+12-30 18:46:35.344  1067  5021 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=59
+12-30 18:46:35.344  1067  5021 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=1
+12-30 18:46:35.345  1067  5021 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-30 18:46:35.345  1067  5021 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=2
+12-30 18:46:35.345  1067  5021 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-30 18:46:35.345  1067  5021 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
+12-30 18:46:35.637  6597  6597 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-30 18:46:35.637  6597  6597 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-30 18:46:35.648   134   134 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-30 18:46:35.649  6597  6598 I Gralloc4: mapper 4.x is not supported
 --------- beginning of kernel
-12-30 18:25:06.163     0     0 I servicemanager: Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest.
-12-30 18:25:06.437   973  5059 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
-12-30 18:25:06.439   973  5059 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=62
-12-30 18:25:06.439   973  5059 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
-12-30 18:25:06.439   973  5059 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:333
-12-30 18:25:07.091  5870  5870 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.tapandpay.service.BIND dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentApiService }
-12-30 18:25:07.389  5870  6041 E PhenotypeFlagCommitter: Retrieving snapshot for com.google.android.gms.playlog.uploader failed
-12-30 18:25:07.389  5870  6041 E PhenotypeFlagCommitter: java.util.concurrent.TimeoutException: Timed out waiting for Task
-12-30 18:25:07.389  5870  6041 E PhenotypeFlagCommitter: 	at cfsz.o(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
-12-30 18:25:07.389  5870  6041 E PhenotypeFlagCommitter: 	at bwch.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-30 18:25:07.389  5870  6041 E PhenotypeFlagCommitter: 	at bwch.j(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-30 18:25:07.389  5870  6041 E PhenotypeFlagCommitter: 	at bwch.h(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
-12-30 18:25:07.389  5870  6041 E PhenotypeFlagCommitter: 	at com.google.android.gms.clearcut.uploader.QosUploaderChimeraService.g(:com.google.android.gms@231818047@23.18.18 (190800-535401451):19)
-12-30 18:25:07.389  5870  6041 E PhenotypeFlagCommitter: 	at com.google.android.gms.clearcut.uploader.QosUploaderChimeraService.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-30 18:25:07.389  5870  6041 E PhenotypeFlagCommitter: 	at avzs.call(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
-12-30 18:25:07.389  5870  6041 E PhenotypeFlagCommitter: 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
-12-30 18:25:07.389  5870  6041 E PhenotypeFlagCommitter: 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
-12-30 18:25:07.389  5870  6041 E PhenotypeFlagCommitter: 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):7)
-12-30 18:25:07.389  5870  6041 E PhenotypeFlagCommitter: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
-12-30 18:25:07.389  5870  6041 E PhenotypeFlagCommitter: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
-12-30 18:25:07.389  5870  6041 E PhenotypeFlagCommitter: 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
-12-30 18:25:07.389  5870  6041 E PhenotypeFlagCommitter: 	at java.lang.Thread.run(Thread.java:1012)
-12-30 18:25:07.399  5870  6405 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.clearcut.uploader.QosUploaderService finished executing. cause:5 result: 1 elapsed_millis: 2016 uptime_millis: 2016 exec_start_elapsed_seconds: 245 [CONTEXT service_id=218 ]
-12-30 18:25:07.410   519  2345 W ProcessStats: Tracking association SourceState{30e6fb2 com.google.android.gms.persistent/10131 ImpBg #12503} whose proc state 6 is better than process ProcessState{90aebd3 com.google.android.gms/10131 pkg=com.google.android.gms} proc state 8 (71 skipped)
-12-30 18:25:07.412  5870  6041 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.chimera.container.ConfigService started execution. cause:5 exec_start_elapsed_seconds: 247 [CONTEXT service_id=218 ]
-12-30 18:25:07.414  5911  5960 I ChimeraConfigurator: Starting update, reason: 1 urgentFeatures: 
-12-30 18:25:07.437   973  5059 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
-12-30 18:25:07.437   973  5059 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=62
-12-30 18:25:07.437   973  5059 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
-12-30 18:25:07.437   973  5059 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
-12-30 18:25:07.882   840   840 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
-12-30 18:25:07.896   840   908 D EGL_emulation: app_time_stats: avg=7717.88ms min=7717.88ms max=7717.88ms count=1
-12-30 18:25:07.937   340  5428 D android.hardware.audio@7.1-impl.ranchu: threadLoop: entering standby, frames: 430848
-12-30 18:25:08.120  5870  6049 E bwfc    : Phenotype API error. Event # edax@f0e1aa28, EventCode: 5 [CONTEXT service_id=51 ]
-12-30 18:25:08.120  5870  6049 E bwfc    : bwdx: 29501: Stale snapshot for com.google.android.gms.auth.easyunlock(change count changed - expected 1  but was 0)
-12-30 18:25:08.120  5870  6049 E bwfc    : 	at bwfg.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):16)
-12-30 18:25:08.120  5870  6049 E bwfc    : 	at bwff.g(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
-12-30 18:25:08.120  5870  6049 E bwfc    : 	at bwfc.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
-12-30 18:25:08.120  5870  6049 E bwfc    : 	at bwfc.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-30 18:25:08.120  5870  6049 E bwfc    : 	at avsy.eo(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
-12-30 18:25:08.120  5870  6049 E bwfc    : 	at avtf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
-12-30 18:25:08.120  5870  6049 E bwfc    : 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-30 18:25:08.120  5870  6049 E bwfc    : 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
-12-30 18:25:08.120  5870  6049 E bwfc    : 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
-12-30 18:25:08.120  5870  6049 E bwfc    : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
-12-30 18:25:08.120  5870  6049 E bwfc    : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
-12-30 18:25:08.120  5870  6049 E bwfc    : 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
-12-30 18:25:08.120  5870  6049 E bwfc    : 	at java.lang.Thread.run(Thread.java:1012)
-12-30 18:25:08.125  5870  6049 W AsyncOperation: operation=CommitToConfigurationOperationCall, opStatusCode=29501 [CONTEXT service_id=51 ]
-12-30 18:25:08.125  5870  6049 W AsyncOperation: OperationException[Status{statusCode=Stale snapshot for com.google.android.gms.auth.easyunlock(change count changed - expected 1  but was 0), resolution=null}]
-12-30 18:25:08.125  5870  6049 W AsyncOperation: 	at bwfc.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
-12-30 18:25:08.125  5870  6049 W AsyncOperation: 	at bwfc.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-30 18:25:08.125  5870  6049 W AsyncOperation: 	at avsy.eo(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
-12-30 18:25:08.125  5870  6049 W AsyncOperation: 	at avtf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
-12-30 18:25:08.125  5870  6049 W AsyncOperation: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-30 18:25:08.125  5870  6049 W AsyncOperation: 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
-12-30 18:25:08.125  5870  6049 W AsyncOperation: 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
-12-30 18:25:08.125  5870  6049 W AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
-12-30 18:25:08.125  5870  6049 W AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
-12-30 18:25:08.125  5870  6049 W AsyncOperation: 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
-12-30 18:25:08.125  5870  6049 W AsyncOperation: 	at java.lang.Thread.run(Thread.java:1012)
-12-30 18:25:08.126  5870  6059 W MobStoreFlagStore: Failed to commit due to stale snapshot for com.google.android.gms.auth.easyunlock, triggering flag update. Experiments may be delayed til next app start.
-12-30 18:25:08.187  5870  6049 E bwfc    : Phenotype API error. Event # edax@81c2bb9, EventCode: 5 [CONTEXT service_id=51 ]
-12-30 18:25:08.187  5870  6049 E bwfc    : bwdx: 29501: Stale snapshot for com.google.android.gms.dtdi#com.google.android.gms(change count changed - expected 1  but was 0)
-12-30 18:25:08.187  5870  6049 E bwfc    : 	at bwfg.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):16)
-12-30 18:25:08.187  5870  6049 E bwfc    : 	at bwff.g(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
-12-30 18:25:08.187  5870  6049 E bwfc    : 	at bwfc.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
-12-30 18:25:08.187  5870  6049 E bwfc    : 	at bwfc.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-30 18:25:08.187  5870  6049 E bwfc    : 	at avsy.eo(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
-12-30 18:25:08.187  5870  6049 E bwfc    : 	at avtf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
-12-30 18:25:08.187  5870  6049 E bwfc    : 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-30 18:25:08.187  5870  6049 E bwfc    : 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
-12-30 18:25:08.187  5870  6049 E bwfc    : 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
-12-30 18:25:08.187  5870  6049 E bwfc    : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
-12-30 18:25:08.187  5870  6049 E bwfc    : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
-12-30 18:25:08.187  5870  6049 E bwfc    : 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
-12-30 18:25:08.187  5870  6049 E bwfc    : 	at java.lang.Thread.run(Thread.java:1012)
-12-30 18:25:08.189  5870  5905 E bwfc    : Phenotype API error. Event # edax@fd87aad0, EventCode: 5 [CONTEXT service_id=51 ]
-12-30 18:25:08.189  5870  5905 E bwfc    : bwdx: 29501: Stale snapshot for com.google.android.gms.magictether(change count changed - expected 1  but was 0)
-12-30 18:25:08.189  5870  5905 E bwfc    : 	at bwfg.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):16)
-12-30 18:25:08.189  5870  5905 E bwfc    : 	at bwff.g(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
-12-30 18:25:08.189  5870  5905 E bwfc    : 	at bwfc.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
-12-30 18:25:08.189  5870  5905 E bwfc    : 	at bwfc.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-30 18:25:08.189  5870  5905 E bwfc    : 	at avsy.eo(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
-12-30 18:25:08.189  5870  5905 E bwfc    : 	at avtf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
-12-30 18:25:08.189  5870  5905 E bwfc    : 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-30 18:25:08.189  5870  5905 E bwfc    : 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
-12-30 18:25:08.189  5870  5905 E bwfc    : 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
-12-30 18:25:08.189  5870  5905 E bwfc    : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
-12-30 18:25:08.189  5870  5905 E bwfc    : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
-12-30 18:25:08.189  5870  5905 E bwfc    : 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
-12-30 18:25:08.189  5870  5905 E bwfc    : 	at java.lang.Thread.run(Thread.java:1012)
-12-30 18:25:08.189  5870  6049 W AsyncOperation: operation=CommitToConfigurationOperationCall, opStatusCode=29501 [CONTEXT service_id=51 ]
-12-30 18:25:08.189  5870  6049 W AsyncOperation: OperationException[Status{statusCode=Stale snapshot for com.google.android.gms.dtdi#com.google.android.gms(change count changed - expected 1  but was 0), resolution=null}]
-12-30 18:25:08.189  5870  6049 W AsyncOperation: 	at bwfc.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
-12-30 18:25:08.189  5870  6049 W AsyncOperation: 	at bwfc.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-30 18:25:08.189  5870  6049 W AsyncOperation: 	at avsy.eo(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
-12-30 18:25:08.189  5870  6049 W AsyncOperation: 	at avtf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
-12-30 18:25:08.189  5870  6049 W AsyncOperation: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-30 18:25:08.189  5870  6049 W AsyncOperation: 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
-12-30 18:25:08.189  5870  6049 W AsyncOperation: 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
-12-30 18:25:08.189  5870  6049 W AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
-12-30 18:25:08.189  5870  6049 W AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
-12-30 18:25:08.189  5870  6049 W AsyncOperation: 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
-12-30 18:25:08.189  5870  6049 W AsyncOperation: 	at java.lang.Thread.run(Thread.java:1012)
-12-30 18:25:08.189  5870  5905 W AsyncOperation: operation=CommitToConfigurationOperationCall, opStatusCode=29501 [CONTEXT service_id=51 ]
-12-30 18:25:08.189  5870  5905 W AsyncOperation: OperationException[Status{statusCode=Stale snapshot for com.google.android.gms.magictether(change count changed - expected 1  but was 0), resolution=null}]
-12-30 18:25:08.189  5870  5905 W AsyncOperation: 	at bwfc.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
-12-30 18:25:08.189  5870  5905 W AsyncOperation: 	at bwfc.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-30 18:25:08.189  5870  5905 W AsyncOperation: 	at avsy.eo(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
-12-30 18:25:08.189  5870  5905 W AsyncOperation: 	at avtf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
-12-30 18:25:08.189  5870  5905 W AsyncOperation: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-30 18:25:08.189  5870  5905 W AsyncOperation: 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
-12-30 18:25:08.189  5870  5905 W AsyncOperation: 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
-12-30 18:25:08.189  5870  5905 W AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
-12-30 18:25:08.189  5870  5905 W AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
-12-30 18:25:08.189  5870  5905 W AsyncOperation: 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
-12-30 18:25:08.189  5870  5905 W AsyncOperation: 	at java.lang.Thread.run(Thread.java:1012)
-12-30 18:25:08.190  5911  6013 W MobStoreFlagStore: Failed to commit due to stale snapshot for com.google.android.gms.dtdi#com.google.android.gms, triggering flag update. Experiments may be delayed til next app start.
-12-30 18:25:08.191  5870  6059 W MobStoreFlagStore: Failed to commit due to stale snapshot for com.google.android.gms.magictether, triggering flag update. Experiments may be delayed til next app start.
-12-30 18:25:08.200  5870  5905 E bwfc    : Phenotype API error. Event # edax@cb10d8b4, EventCode: 5 [CONTEXT service_id=51 ]
-12-30 18:25:08.200  5870  5905 E bwfc    : bwdx: 29501: Stale snapshot for com.google.android.gms.magictether(change count changed - expected 1  but was 0)
-12-30 18:25:08.200  5870  5905 E bwfc    : 	at bwfg.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):16)
-12-30 18:25:08.200  5870  5905 E bwfc    : 	at bwff.g(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
-12-30 18:25:08.200  5870  5905 E bwfc    : 	at bwfc.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
-12-30 18:25:08.200  5870  5905 E bwfc    : 	at bwfc.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-30 18:25:08.200  5870  5905 E bwfc    : 	at avsy.eo(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
-12-30 18:25:08.200  5870  5905 E bwfc    : 	at avtf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
-12-30 18:25:08.200  5870  5905 E bwfc    : 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-30 18:25:08.200  5870  5905 E bwfc    : 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
-12-30 18:25:08.200  5870  5905 E bwfc    : 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
-12-30 18:25:08.200  5870  5905 E bwfc    : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
-12-30 18:25:08.200  5870  5905 E bwfc    : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
-12-30 18:25:08.200  5870  5905 E bwfc    : 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
-12-30 18:25:08.200  5870  5905 E bwfc    : 	at java.lang.Thread.run(Thread.java:1012)
-12-30 18:25:08.201  5870  5905 W AsyncOperation: operation=CommitToConfigurationOperationCall, opStatusCode=29501 [CONTEXT service_id=51 ]
-12-30 18:25:08.201  5870  5905 W AsyncOperation: OperationException[Status{statusCode=Stale snapshot for com.google.android.gms.magictether(change count changed - expected 1  but was 0), resolution=null}]
-12-30 18:25:08.201  5870  5905 W AsyncOperation: 	at bwfc.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
-12-30 18:25:08.201  5870  5905 W AsyncOperation: 	at bwfc.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-30 18:25:08.201  5870  5905 W AsyncOperation: 	at avsy.eo(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
-12-30 18:25:08.201  5870  5905 W AsyncOperation: 	at avtf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
-12-30 18:25:08.201  5870  5905 W AsyncOperation: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-30 18:25:08.201  5870  5905 W AsyncOperation: 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
-12-30 18:25:08.201  5870  5905 W AsyncOperation: 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
-12-30 18:25:08.201  5870  5905 W AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
-12-30 18:25:08.201  5870  5905 W AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
-12-30 18:25:08.201  5870  5905 W AsyncOperation: 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
-12-30 18:25:08.201  5870  5905 W AsyncOperation: 	at java.lang.Thread.run(Thread.java:1012)
-12-30 18:25:08.202  5911  6013 W MobStoreFlagStore: Failed to commit due to stale snapshot for com.google.android.gms.magictether, triggering flag update. Experiments may be delayed til next app start.
-12-30 18:25:08.213  5911  6056 V Backup  : [CustomDownloadSchedulingIO] Received Action: com.google.android.gms.phenotype.com.google.android.gms.backup.COMMITTED
-12-30 18:25:08.213  5911  6056 V Backup  : [CustomDownloadSchedulingIO] listenToSetupWizardFinishedBroadcast or customBackupDownloadEnableSuwTriggerWithGmsUpdateCheck flag on
-12-30 18:25:08.213  5911  6622 V Backup  : [G1ModuleInitIntentOperation] Flags updated
-12-30 18:25:08.213  5911  6622 V Backup  : [G1ModuleInitIntentOperation] Running restore operation is disabled by flag
-12-30 18:25:08.213  5911  6622 W ChimeraUtils: Module com.google.android.gms.backup_g1 missing resource null(0)
-12-30 18:25:08.214  5870  6049 E bwfc    : Phenotype API error. Event # edax@dc07eb57, EventCode: 5 [CONTEXT service_id=51 ]
-12-30 18:25:08.214  5870  6049 E bwfc    : bwdx: 29501: Stale snapshot for com.google.android.gms.maps#com.google.android.gms(change count changed - expected 3  but was 0)
-12-30 18:25:08.214  5870  6049 E bwfc    : 	at bwfg.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):16)
-12-30 18:25:08.214  5870  6049 E bwfc    : 	at bwff.g(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
-12-30 18:25:08.214  5870  6049 E bwfc    : 	at bwfc.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
-12-30 18:25:08.214  5870  6049 E bwfc    : 	at bwfc.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-30 18:25:08.214  5870  6049 E bwfc    : 	at avsy.eo(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
-12-30 18:25:08.214  5870  6049 E bwfc    : 	at avtf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
-12-30 18:25:08.214  5870  6049 E bwfc    : 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-30 18:25:08.214  5870  6049 E bwfc    : 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
-12-30 18:25:08.214  5870  6049 E bwfc    : 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
-12-30 18:25:08.214  5870  6049 E bwfc    : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
-12-30 18:25:08.214  5870  6049 E bwfc    : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
-12-30 18:25:08.214  5870  6049 E bwfc    : 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
-12-30 18:25:08.214  5870  6049 E bwfc    : 	at java.lang.Thread.run(Thread.java:1012)
-12-30 18:25:08.215  5911  6622 W ChimeraUtils: Module com.google.android.gms.backup_g1 missing resource null(0)
-12-30 18:25:08.215  5911  6622 W ChimeraUtils: Module com.google.android.gms.backup_g1 missing resource null(0)
-12-30 18:25:08.216  5911  6622 V Backup  : [ShowPhotosNotifIO] Flag not enabled; returning.
-12-30 18:25:08.217  5870  6049 W AsyncOperation: operation=CommitToConfigurationOperationCall, opStatusCode=29501 [CONTEXT service_id=51 ]
-12-30 18:25:08.217  5870  6049 W AsyncOperation: OperationException[Status{statusCode=Stale snapshot for com.google.android.gms.maps#com.google.android.gms(change count changed - expected 3  but was 0), resolution=null}]
-12-30 18:25:08.217  5870  6049 W AsyncOperation: 	at bwfc.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
-12-30 18:25:08.217  5870  6049 W AsyncOperation: 	at bwfc.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-30 18:25:08.217  5870  6049 W AsyncOperation: 	at avsy.eo(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
-12-30 18:25:08.217  5870  6049 W AsyncOperation: 	at avtf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
-12-30 18:25:08.217  5870  6049 W AsyncOperation: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-30 18:25:08.217  5870  6049 W AsyncOperation: 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
-12-30 18:25:08.217  5870  6049 W AsyncOperation: 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
-12-30 18:25:08.217  5870  6049 W AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
-12-30 18:25:08.217  5870  6049 W AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
-12-30 18:25:08.217  5870  6049 W AsyncOperation: 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
-12-30 18:25:08.217  5870  6049 W AsyncOperation: 	at java.lang.Thread.run(Thread.java:1012)
-12-30 18:25:08.217  5911  6013 W MobStoreFlagStore: Failed to commit due to stale snapshot for com.google.android.gms.maps#com.google.android.gms, triggering flag update. Experiments may be delayed til next app start.
-12-30 18:25:08.217  5870  5905 I HeterodyneSyncScheduler: Scheduling Phenotype for a PhenotypeSyncImmediately(16, com.google.android.gms.icing.mdd) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
-12-30 18:25:08.218  5870  5905 E bwfc    : Phenotype API error. Event # edax@cf54758e, EventCode: 5 [CONTEXT service_id=51 ]
-12-30 18:25:08.218  5870  5905 E bwfc    : bwdx: 29501: Stale snapshot for com.google.android.gms.personalsafety(change count changed - expected 1  but was 0)
-12-30 18:25:08.218  5870  5905 E bwfc    : 	at bwfg.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):16)
-12-30 18:25:08.218  5870  5905 E bwfc    : 	at bwff.g(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
-12-30 18:25:08.218  5870  5905 E bwfc    : 	at bwfc.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
-12-30 18:25:08.218  5870  5905 E bwfc    : 	at bwfc.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-30 18:25:08.218  5870  5905 E bwfc    : 	at avsy.eo(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
-12-30 18:25:08.218  5870  5905 E bwfc    : 	at avtf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
-12-30 18:25:08.218  5870  5905 E bwfc    : 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-30 18:25:08.218  5870  5905 E bwfc    : 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
-12-30 18:25:08.218  5870  5905 E bwfc    : 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
-12-30 18:25:08.218  5870  5905 E bwfc    : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
-12-30 18:25:08.218  5870  5905 E bwfc    : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
-12-30 18:25:08.218  5870  5905 E bwfc    : 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
-12-30 18:25:08.218  5870  5905 E bwfc    : 	at java.lang.Thread.run(Thread.java:1012)
-12-30 18:25:08.218  5870  6049 E bwfc    : Phenotype API error. Event # edax@ebbd33a9, EventCode: 5 [CONTEXT service_id=51 ]
-12-30 18:25:08.218  5870  6049 E bwfc    : bwdx: 29501: Stale snapshot for com.google.android.gms.phonesky_recovery(change count changed - expected 1  but was 0)
-12-30 18:25:08.218  5870  6049 E bwfc    : 	at bwfg.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):16)
-12-30 18:25:08.218  5870  6049 E bwfc    : 	at bwff.g(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
-12-30 18:25:08.218  5870  6049 E bwfc    : 	at bwfc.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
-12-30 18:25:08.218  5870  6049 E bwfc    : 	at bwfc.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-30 18:25:08.218  5870  6049 E bwfc    : 	at avsy.eo(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
-12-30 18:25:08.218  5870  6049 E bwfc    : 	at avtf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
-12-30 18:25:08.218  5870  6049 E bwfc    : 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-30 18:25:08.218  5870  6049 E bwfc    : 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
-12-30 18:25:08.218  5870  6049 E bwfc    : 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
-12-30 18:25:08.218  5870  6049 E bwfc    : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
-12-30 18:25:08.218  5870  6049 E bwfc    : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
-12-30 18:25:08.218  5870  6049 E bwfc    : 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
-12-30 18:25:08.218  5870  6049 E bwfc    : 	at java.lang.Thread.run(Thread.java:1012)
-12-30 18:25:08.218  5870  5905 W AsyncOperation: operation=CommitToConfigurationOperationCall, opStatusCode=29501 [CONTEXT service_id=51 ]
-12-30 18:25:08.218  5870  5905 W AsyncOperation: OperationException[Status{statusCode=Stale snapshot for com.google.android.gms.personalsafety(change count changed - expected 1  but was 0), resolution=null}]
-12-30 18:25:08.218  5870  5905 W AsyncOperation: 	at bwfc.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
-12-30 18:25:08.218  5870  5905 W AsyncOperation: 	at bwfc.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-30 18:25:08.218  5870  5905 W AsyncOperation: 	at avsy.eo(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
-12-30 18:25:08.218  5870  5905 W AsyncOperation: 	at avtf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
-12-30 18:25:08.218  5870  5905 W AsyncOperation: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-30 18:25:08.218  5870  5905 W AsyncOperation: 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
-12-30 18:25:08.218  5870  5905 W AsyncOperation: 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
-12-30 18:25:08.218  5870  5905 W AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
-12-30 18:25:08.218  5870  5905 W AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
-12-30 18:25:08.218  5870  5905 W AsyncOperation: 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
-12-30 18:25:08.218  5870  5905 W AsyncOperation: 	at java.lang.Thread.run(Thread.java:1012)
-12-30 18:25:08.219  5911  6013 W MobStoreFlagStore: Failed to commit due to stale snapshot for com.google.android.gms.personalsafety, triggering flag update. Experiments may be delayed til next app start.
-12-30 18:25:08.219  5870  6049 W AsyncOperation: operation=CommitToConfigurationOperationCall, opStatusCode=29501 [CONTEXT service_id=51 ]
-12-30 18:25:08.219  5870  6049 W AsyncOperation: OperationException[Status{statusCode=Stale snapshot for com.google.android.gms.phonesky_recovery(change count changed - expected 1  but was 0), resolution=null}]
-12-30 18:25:08.219  5870  6049 W AsyncOperation: 	at bwfc.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
-12-30 18:25:08.219  5870  6049 W AsyncOperation: 	at bwfc.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-30 18:25:08.219  5870  6049 W AsyncOperation: 	at avsy.eo(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
-12-30 18:25:08.219  5870  6049 W AsyncOperation: 	at avtf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
-12-30 18:25:08.219  5870  6049 W AsyncOperation: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-30 18:25:08.219  5870  6049 W AsyncOperation: 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
-12-30 18:25:08.219  5870  6049 W AsyncOperation: 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
-12-30 18:25:08.219  5870  6049 W AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
-12-30 18:25:08.219  5870  6049 W AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
-12-30 18:25:08.219  5870  6049 W AsyncOperation: 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
-12-30 18:25:08.219  5870  6049 W AsyncOperation: 	at java.lang.Thread.run(Thread.java:1012)
-12-30 18:25:08.219  5911  6013 W MobStoreFlagStore: Failed to commit due to stale snapshot for com.google.android.gms.phonesky_recovery, triggering flag update. Experiments may be delayed til next app start.
-12-30 18:25:08.219  5870  6049 E bwfc    : Phenotype API error. Event # edax@164ce0cc, EventCode: 5 [CONTEXT service_id=51 ]
-12-30 18:25:08.219  5870  6049 E bwfc    : bwdx: 29501: Stale snapshot for com.google.android.gms.vision(change count changed - expected 1  but was 0)
-12-30 18:25:08.219  5870  6049 E bwfc    : 	at bwfg.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):16)
-12-30 18:25:08.219  5870  6049 E bwfc    : 	at bwff.g(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
-12-30 18:25:08.219  5870  6049 E bwfc    : 	at bwfc.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
-12-30 18:25:08.219  5870  6049 E bwfc    : 	at bwfc.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-30 18:25:08.219  5870  6049 E bwfc    : 	at avsy.eo(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
-12-30 18:25:08.219  5870  6049 E bwfc    : 	at avtf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
-12-30 18:25:08.219  5870  6049 E bwfc    : 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-30 18:25:08.219  5870  6049 E bwfc    : 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
-12-30 18:25:08.219  5870  6049 E bwfc    : 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
-12-30 18:25:08.219  5870  6049 E bwfc    : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
-12-30 18:25:08.219  5870  6049 E bwfc    : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
-12-30 18:25:08.219  5870  6049 E bwfc    : 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
-12-30 18:25:08.219  5870  6049 E bwfc    : 	at java.lang.Thread.run(Thread.java:1012)
-12-30 18:25:08.220  5870  6049 W AsyncOperation: operation=CommitToConfigurationOperationCall, opStatusCode=29501 [CONTEXT service_id=51 ]
-12-30 18:25:08.220  5870  6049 W AsyncOperation: OperationException[Status{statusCode=Stale snapshot for com.google.android.gms.vision(change count changed - expected 1  but was 0), resolution=null}]
-12-30 18:25:08.220  5870  6049 W AsyncOperation: 	at bwfc.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
-12-30 18:25:08.220  5870  6049 W AsyncOperation: 	at bwfc.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-30 18:25:08.220  5870  6049 W AsyncOperation: 	at avsy.eo(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
-12-30 18:25:08.220  5870  6049 W AsyncOperation: 	at avtf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
-12-30 18:25:08.220  5870  6049 W AsyncOperation: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-30 18:25:08.220  5870  6049 W AsyncOperation: 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
-12-30 18:25:08.220  5870  6049 W AsyncOperation: 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
-12-30 18:25:08.220  5870  6049 W AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
-12-30 18:25:08.220  5870  6049 W AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
-12-30 18:25:08.220  5870  6049 W AsyncOperation: 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
-12-30 18:25:08.220  5870  6049 W AsyncOperation: 	at java.lang.Thread.run(Thread.java:1012)
-12-30 18:25:08.220  5911  6013 W MobStoreFlagStore: Failed to commit due to stale snapshot for com.google.android.gms.vision, triggering flag update. Experiments may be delayed til next app start.
-12-30 18:25:08.220  5870  5905 E bwfc    : Phenotype API error. Event # edax@c2573a32, EventCode: 5 [CONTEXT service_id=51 ]
-12-30 18:25:08.220  5870  5905 E bwfc    : bwdx: 29501: Stale snapshot for com.google.android.libraries.consentverifier#com.google.android.gms(change count changed - expected 2  but was 0)
-12-30 18:25:08.220  5870  5905 E bwfc    : 	at bwfg.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):16)
-12-30 18:25:08.220  5870  5905 E bwfc    : 	at bwff.g(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
-12-30 18:25:08.220  5870  5905 E bwfc    : 	at bwfc.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
-12-30 18:25:08.220  5870  5905 E bwfc    : 	at bwfc.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-30 18:25:08.220  5870  5905 E bwfc    : 	at avsy.eo(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
-12-30 18:25:08.220  5870  5905 E bwfc    : 	at avtf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
-12-30 18:25:08.220  5870  5905 E bwfc    : 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-30 18:25:08.220  5870  5905 E bwfc    : 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
-12-30 18:25:08.220  5870  5905 E bwfc    : 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
-12-30 18:25:08.220  5870  5905 E bwfc    : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
-12-30 18:25:08.220  5870  5905 E bwfc    : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
-12-30 18:25:08.220  5870  5905 E bwfc    : 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
-12-30 18:25:08.220  5870  5905 E bwfc    : 	at java.lang.Thread.run(Thread.java:1012)
-12-30 18:25:08.221  5870  5905 W AsyncOperation: operation=CommitToConfigurationOperationCall, opStatusCode=29501 [CONTEXT service_id=51 ]
-12-30 18:25:08.221  5870  5905 W AsyncOperation: OperationException[Status{statusCode=Stale snapshot for com.google.android.libraries.consentverifier#com.google.android.gms(change count changed - expected 2  but was 0), resolution=null}]
-12-30 18:25:08.221  5870  5905 W AsyncOperation: 	at bwfc.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
-12-30 18:25:08.221  5870  5905 W AsyncOperation: 	at bwfc.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-30 18:25:08.221  5870  5905 W AsyncOperation: 	at avsy.eo(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
-12-30 18:25:08.221  5870  5905 W AsyncOperation: 	at avtf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
-12-30 18:25:08.221  5870  5905 W AsyncOperation: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-30 18:25:08.221  5870  5905 W AsyncOperation: 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
-12-30 18:25:08.221  5870  5905 W AsyncOperation: 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
-12-30 18:25:08.221  5870  5905 W AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
-12-30 18:25:08.221  5870  5905 W AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
-12-30 18:25:08.221  5870  5905 W AsyncOperation: 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
-12-30 18:25:08.221  5870  5905 W AsyncOperation: 	at java.lang.Thread.run(Thread.java:1012)
-12-30 18:25:08.221  5870  5905 E bwfc    : Phenotype API error. Event # edax@84e9ef5e, EventCode: 5 [CONTEXT service_id=51 ]
-12-30 18:25:08.221  5870  5905 E bwfc    : bwdx: 29501: Stale snapshot for com.google.android.gms.trustagent.activeunlock.primary#com.google.android.gms(change count changed - expected 1  but was 0)
-12-30 18:25:08.221  5870  5905 E bwfc    : 	at bwfg.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):16)
-12-30 18:25:08.221  5870  5905 E bwfc    : 	at bwff.g(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
-12-30 18:25:08.221  5870  5905 E bwfc    : 	at bwfc.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
-12-30 18:25:08.221  5870  5905 E bwfc    : 	at bwfc.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-30 18:25:08.221  5870  5905 E bwfc    : 	at avsy.eo(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
-12-30 18:25:08.221  5870  5905 E bwfc    : 	at avtf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
-12-30 18:25:08.221  5870  5905 E bwfc    : 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-30 18:25:08.221  5870  5905 E bwfc    : 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
-12-30 18:25:08.221  5870  5905 E bwfc    : 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
-12-30 18:25:08.221  5870  5905 E bwfc    : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
-12-30 18:25:08.221  5870  5905 E bwfc    : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
-12-30 18:25:08.221  5870  5905 E bwfc    : 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
-12-30 18:25:08.221  5870  5905 E bwfc    : 	at java.lang.Thread.run(Thread.java:1012)
-12-30 18:25:08.221  5870  5905 W AsyncOperation: operation=CommitToConfigurationOperationCall, opStatusCode=29501 [CONTEXT service_id=51 ]
-12-30 18:25:08.221  5870  5905 W AsyncOperation: OperationException[Status{statusCode=Stale snapshot for com.google.android.gms.trustagent.activeunlock.primary#com.google.android.gms(change count changed - expected 1  but was 0), resolution=null}]
-12-30 18:25:08.221  5870  5905 W AsyncOperation: 	at bwfc.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
-12-30 18:25:08.221  5870  5905 W AsyncOperation: 	at bwfc.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-30 18:25:08.221  5870  5905 W AsyncOperation: 	at avsy.eo(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
-12-30 18:25:08.221  5870  5905 W AsyncOperation: 	at avtf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
-12-30 18:25:08.221  5870  5905 W AsyncOperation: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-30 18:25:08.221  5870  5905 W AsyncOperation: 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
-12-30 18:25:08.221  5870  5905 W AsyncOperation: 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
-12-30 18:25:08.221  5870  5905 W AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
-12-30 18:25:08.221  5870  5905 W AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
-12-30 18:25:08.221  5870  5905 W AsyncOperation: 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
-12-30 18:25:08.221  5870  5905 W AsyncOperation: 	at java.lang.Thread.run(Thread.java:1012)
-12-30 18:25:08.222  5911  6013 W MobStoreFlagStore: Failed to commit due to stale snapshot for com.google.android.libraries.consentverifier#com.google.android.gms, triggering flag update. Experiments may be delayed til next app start.
-12-30 18:25:08.222  5911  6013 W MobStoreFlagStore: Failed to commit due to stale snapshot for com.google.android.gms.trustagent.activeunlock.primary#com.google.android.gms, triggering flag update. Experiments may be delayed til next app start.
-12-30 18:25:08.229  5870  6040 I HeterodyneSyncScheduler: Scheduling a periodic sync task every 14400 seconds, with flex of 1800 seconds [CONTEXT service_id=51 ]
-12-30 18:25:08.230  5870  6040 I HeterodyneSyncScheduler: Scheduling adaptive one off task with window [14400, 604800] in seconds [CONTEXT service_id=51 ]
-12-30 18:25:08.245  5870  6067 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
-12-30 18:25:08.246  5870  6067 I NamespaceManager: Package com.google.oslo name not found! Using module version.
-12-30 18:25:08.246  5870  6067 I NamespaceManager: Package com.android.media name not found! Using module version.
-12-30 18:25:08.246  5870  6067 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-30 18:25:08.246  5870  6067 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
-12-30 18:25:08.246  5870  6067 I NamespaceManager: Package com.android.media name not found! Using module version.
-12-30 18:25:08.247  5870  6067 I NamespaceManager: Package 1 name not found! Using module version.
-12-30 18:25:08.247  5870  6067 I NamespaceManager: Package rkpd name not found! Using module version.
-12-30 18:25:08.248  5870  6067 I NamespaceManager: Package android.companion name not found! Using module version.
-12-30 18:25:08.248  5870  6067 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
-12-30 18:25:08.248  5870  6067 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
-12-30 18:25:08.248  5870  6067 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
-12-30 18:25:08.248  5870  6067 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
-12-30 18:25:08.248  5870  6067 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
-12-30 18:25:08.248  5870  6067 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
-12-30 18:25:08.249  5870  6067 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
-12-30 18:25:08.249  5870  6067 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
+12-30 18:46:35.848     0     0 I servicemanager: Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest.
+12-30 18:46:35.784   911   911 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-30 18:46:36.344  1067  5021 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-30 18:46:36.345  1067  5021 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=62
+12-30 18:46:36.345  1067  5021 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-30 18:46:36.345  1067  5021 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:333
+12-30 18:46:37.344  1067  5021 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-30 18:46:37.345  1067  5021 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=62
+12-30 18:46:37.345  1067  5021 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-30 18:46:37.345  1067  5021 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
+12-30 18:46:37.658   340  1739 D android.hardware.audio@7.1-impl.ranchu: threadLoop: entering standby, frames: 583168
