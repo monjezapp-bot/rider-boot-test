@@ -157,23 +157,27 @@ dump 02
 adb exec-out screencap -p > seed/02-chat-bottom.png || true
 adb shell pidof $PKG | tee seed/pid-02.txt || true
 
-# item 1: scroll up before the first arrival (arrival at t+70s)
+# item 4: stay at the bottom and let the TEXT arrival (t+70s) come in
+sleep 45
+dismiss_anr || true
+dump 03
+adb exec-out screencap -p > seed/03-at-bottom-arrival.png || true
+adb shell pidof $PKG | tee seed/pid-03.txt || true
+sleep 8
+dismiss_anr || true
+dump 03b
+adb exec-out screencap -p > seed/03b-at-bottom-later.png || true
+
+# item 1: scroll up one message before the image arrival (t+130s)
 adb shell input swipe 360 900 360 1250 500 || true
 sleep 2
 dismiss_anr || true
-dump 03
-adb exec-out screencap -p > seed/03-scrolled-up.png || true
-adb shell pidof $PKG | tee seed/pid-03.txt || true
-
-# wait for the text arrival (t+70s) and see what the screen does
-sleep 12
-dismiss_anr || true
 dump 04
-adb exec-out screencap -p > seed/04-after-text-arrival.png || true
-sleep 8
+adb exec-out screencap -p > seed/04-scrolled-up.png || true
+sleep 45
 dismiss_anr || true
 dump 05
-adb exec-out screencap -p > seed/05-later.png || true
+adb exec-out screencap -p > seed/05-after-image-arrival.png || true
 adb shell pidof $PKG | tee seed/pid-05.txt || true
 sleep 8
 dismiss_anr || true
@@ -187,29 +191,18 @@ dismiss_anr || true
 dump 06
 adb exec-out screencap -p > seed/06-after-jump.png || true
 
-# item 4: stay at the bottom and let the image arrival (t+130s) come in
-sleep 40
-dismiss_anr || true
-dump 07
-adb exec-out screencap -p > seed/07-at-bottom-arrival.png || true
-adb shell pidof $PKG | tee seed/pid-07.txt || true
-sleep 12
-dismiss_anr || true
-dump 07b
-adb exec-out screencap -p > seed/07b-at-bottom-later.png || true
-
-# item 5: scroll up and wait for the voice arrival (t+190s)
+# item 5: scroll up again and wait for the voice arrival (t+190s)
 adb shell input swipe 360 400 360 1450 600 || true
 sleep 1
 adb shell input swipe 360 400 360 1450 600 || true
 sleep 3
 dismiss_anr || true
-dump 08
-adb exec-out screencap -p > seed/08-before-voice.png || true
-sleep 40
+dump 07
+adb exec-out screencap -p > seed/07-before-voice.png || true
+sleep 30
 dismiss_anr || true
-dump 08b
-adb exec-out screencap -p > seed/08b-after-voice.png || true
+dump 08
+adb exec-out screencap -p > seed/08-after-voice.png || true
 adb shell pidof $PKG | tee seed/pid-08.txt || true
 
 # item 6: close and reopen twice
