@@ -1,0 +1,7 @@
+versionCode | sha256 | size | versionCode(installed) | boot | map | verifier | verdict
+builds in list: 1
+
+--- 18387 ---
+18387 | sha=yes (ok) | installed=18387 | boot=no | map=yes | fatal=0 | verifier_rejected=0 | مكسورة
+
+== done
