@@ -1,2 +1,0 @@
-24788:12-30 07:19:36.037  3502  3502 I RiderOfflineMap: nav-stations count=6 current=ad826f04-c943-44a9-ae54-dea73abbe048
-51237:12-30 07:21:25.828  3502  3502 I RiderOfflineMap: nav-start ok steps=20 named=20 meters=36949 source=render-next alternatives=1
