@@ -1,200 +1,200 @@
-12-29 23:47:50.783  5062  5062 I PhenotypeBackgroundRecv: Skipping com.google.android.apps.podcasts_android.user#com.google.android.googlequicksearchbox which doesn't use ProcessStable flags.
-12-29 23:47:50.786  4468  4584 I BugleTransport: onBuglePhenotypeFlagChanged: kicking off updateActiveTransport
-12-29 23:47:50.786  4468  4578 W BugleRcsEngine: [50] bpxc.w: Unable to send diagnostic log
-12-29 23:47:50.786  4468  4572 I BugleRcsEngine: [46] brnl.h: RCS Configuration storage in Bugle is disabled by p/h flag, using ProvisioningEngineStateCacheUtil.getProvisioningConfigurationForGivenSimIfExist()
-12-29 23:47:50.786  4468  4602 I BugleTransport: isChatAvailable: RcsAvailability is DISABLED_VIA_GSERVICES (RCS is disabled for this carrier by Google)
-12-29 23:47:50.787  4468  4571 W BugleAction: Null config in BugleSharedPrefs
-12-29 23:47:50.787  4468  4571 W BugleAction: Failed to get msisdn from Bugle
-12-29 23:47:50.787  4468  4571 W BugleAction: Failed to get msisdn from RcsProfileService
-12-29 23:47:50.787  4468  4571 W BugleAction: cksi: Jibe SDK Service not available. Is the Jibe SDK service running? Did you call connect() and wait for the notification before calling an API function?
-12-29 23:47:50.787  4468  4571 W BugleAction: 	at cksa.b(PG:2)
-12-29 23:47:50.787  4468  4571 W BugleAction: 	at com.google.android.rcs.client.profile.RcsProfileService.g(PG:1)
-12-29 23:47:50.787  4468  4571 W BugleAction: 	at com.google.android.rcs.client.profile.RcsProfileService.getMsisdn(PG:3)
-12-29 23:47:50.787  4468  4571 W BugleAction: 	at awsw.aj(PG:17)
-12-29 23:47:50.787  4468  4571 W BugleAction: 	at awsw.z(PG:2)
-12-29 23:47:50.787  4468  4571 W BugleAction: 	at aule.k(PG:1)
-12-29 23:47:50.787  4468  4571 W BugleAction: 	at aulc.call(Unknown Source:2)
-12-29 23:47:50.787  4468  4571 W BugleAction: 	at cnsg.a(PG:1)
-12-29 23:47:50.787  4468  4571 W BugleAction: 	at cnpm.a(PG:3)
-12-29 23:47:50.787  4468  4571 W BugleAction: 	at ctfv.a(PG:1)
-12-29 23:47:50.787  4468  4571 W BugleAction: 	at ctet.run(PG:4)
-12-29 23:47:50.787  4468  4571 W BugleAction: 	at ctfx.run(PG:1)
-12-29 23:47:50.787  4468  4571 W BugleAction: 	at bxfd.run(PG:1)
-12-29 23:47:50.787  4468  4571 W BugleAction: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
-12-29 23:47:50.787  4468  4571 W BugleAction: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
-12-29 23:47:50.787  4468  4571 W BugleAction: 	at bxef.run(PG:2)
-12-29 23:47:50.787  4468  4571 W BugleAction: 	at java.lang.Thread.run(Thread.java:1012)
-12-29 23:47:50.787  4468  4571 W BugleAction: 	at bxfj.run(PG:5)
-12-29 23:47:50.790  4468  4571 W BugleAction: No default number, returning empty msisdn
-12-29 23:47:50.791  4468  4602 I BugleTransport: updateActiveTransport: refreshing chat transport
-12-29 23:47:50.791  4468  4602 I BugleRcsEngine: [60] brnl.h: RCS Configuration storage in Bugle is disabled by p/h flag, using ProvisioningEngineStateCacheUtil.getProvisioningConfigurationForGivenSimIfExist()
-12-29 23:47:50.791  4468  4602 I BugleTransport: refreshChatTransport: isChatAvailable: false, enabledTransport: 1, configuration: <empty>
-12-29 23:47:50.793  4468  4584 I RcsClientLib: Connecting RcsEngineLifecycleService
-12-29 23:47:50.793  4468  4568 I BugleRcsEngine: [42] bptz.run: SystemBindingManager: SystemBinding enabled: true
-12-29 23:47:50.793  4468  4568 I BugleRcsEngine: [42] bpua.b: System Binding updated
-12-29 23:47:50.793  4468  4584 W RcsClientLib: No CS.apk RCS service found. Is RCS running in Bugle?
-12-29 23:47:50.794  4468  4584 I RcsClientLib: shouldUseCarrierServicesJibeService: false, CarrierServices rcs service found: false
-12-29 23:47:50.794  4468  4602 W BugleRcsEngine: [60] bpxc.w: Unable to send diagnostic log
-12-29 23:47:50.799  4468  4571 I RcsClientLib: com.google.android.rcs.client.lifecycle.RcsEngineLifecycleService connected
-12-29 23:47:50.803  4890  4905 I BugleRcsEngine: [38] RcsEngineImpl.triggerStopRcsStack: RcsEngineImpl[DUAL_REG]:[5a8f6f69-9645]: triggerStopRcsStack for msisdn:redacted-pii:phone_number[chars:0,last2:]
-12-29 23:47:50.804  4890  5260 I BugleRcsEngine: [78] brqh.handleMessage: RcsEngineImpl[DUAL_REG]:[5a8f6f69-9645]>Handler: handleMessage processing message:[STOP_RCS_STACK] with [non-null]:RcsEngineImpl reference
-12-29 23:47:50.804  4890  5260 I BugleRcsEngine: [78] brqh.handleMessage: RcsEngineImpl[DUAL_REG]:[5a8f6f69-9645]>Handler: RCS engine STOP RCS stack
-12-29 23:47:50.804  4890  5260 W BugleRcsEngine: [78] RcsEngineImpl.e: RcsEngineImpl[DUAL_REG]:[5a8f6f69-9645]: imsModule is null, shutdown not required
-12-29 23:47:50.804  4890  5260 I BugleRcsEngine: [78] RcsEngineImpl.stopRcsStackInternal: RcsEngineImpl[DUAL_REG]:[5a8f6f69-9645]: skipping imsModule.stop
-12-29 23:47:50.804  4890  5260 I BugleRcsEngine: [78] brqh.handleMessage: RcsEngineImpl[DUAL_REG]:[5a8f6f69-9645]>Handler: handleMessage processing message:[NOTIFY_UPTIME_IGNORE_STATE_CHANGED] with [non-null]:RcsEngineImpl reference
-12-29 23:47:50.804  4468  4579 I RcsClientLib: Disconnecting RcsEngineLifecycleService
-12-29 23:47:50.804  4890  5260 I BugleRcsEngine: [78] brnl.h: RCS Configuration storage in Bugle is disabled by p/h flag, using ProvisioningEngineStateCacheUtil.getProvisioningConfigurationForGivenSimIfExist()
-12-29 23:47:50.809  1745  2671 I ProviderInstaller: Installed default security provider GmsCore_OpenSSL
-12-29 23:47:50.866  1745  1745 I BgTaskExecutorImpl: Starting NONEXCLUSIVE background task ZIP_DOWNLOAD_PROCESSOR.
-12-29 23:47:50.869  1745  2208 W LanguagePackUpdateContr: Querying download manager failed for ID : 2
-12-29 23:47:50.872  1745  2364 W SearchServiceCore: Abort, client detached.
-12-29 23:47:50.872  1745  2364 W SearchServiceCore: Abort, client detached.
-12-29 23:47:50.872  1745  2364 W SearchServiceCore: Abort, client detached.
-12-29 23:47:50.872  1745  2364 W SearchServiceCore: Abort, client detached.
-12-29 23:47:50.878   517  1608 W JobScheduler: Job didn't exist in JobStore: bc2bc07 #u0a132/-1000004 com.google.android.googlequicksearchbox/com.google.android.apps.gsa.tasks.BackgroundTasksJobService
-12-29 23:47:50.945  4712  4712 I RiderOfflineMap: first-full-frame sinceProcessStartMs=33526
-12-29 23:47:50.949  4712  4712 I RiderOfflineMap: startup-progress percent=100 reason=first-render-complete sinceProcessStartMs=33529
-12-29 23:47:50.951  4712  5262 I RiderMap: map-manifest start url=https://rider-updates.togo-rider-test.pages.dev/map.json attempt=1
-12-29 23:47:50.962   335  5263 I resolv  : GetAddrInfoHandler::run: {101 101 101 983141 10192 0}
-12-29 23:47:50.992  4712  4712 I RiderUpdate: update-card-attach reason=start state=HIDDEN running=false done=0 total=0 visible=false
-12-29 23:47:50.992  4712  4712 I RiderUpdate: update-check-start url=https://rider-updates.togo-rider-test.pages.dev/release.json
-12-29 23:47:50.998   335  5267 I resolv  : res_nmkquery: (QUERY, IN, A)
-12-29 23:47:50.998   335  5267 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x79a9d82e4770
-12-29 23:47:50.998   335  5267 I resolv  : doQuery: rcode=0, ancount=2, return value=89
-12-29 23:47:50.998   335  5266 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
-12-29 23:47:50.998   335  5266 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x79a9d82e2b50
-12-29 23:47:50.998   335  5266 I resolv  : doQuery: rcode=0, ancount=2, return value=113
-12-29 23:47:51.021  4712  4735 D EGL_emulation: app_time_stats: avg=301.35ms min=5.69ms max=1926.55ms count=8
-12-29 23:47:51.038  4712  5262 D TrafficStats: tagSocket(109) with statsTag=0xffffffff, statsUid=-1
-12-29 23:47:51.046   517  1608 W JobScheduler: Job didn't exist in JobStore: 8e2a599 #u0a132/-151 com.google.android.googlequicksearchbox/com.google.android.apps.gsa.tasks.BackgroundTasksJobService
-12-29 23:47:51.060  4712  5265 D TrafficStats: tagSocket(110) with statsTag=0xffffffff, statsUid=-1
-12-29 23:47:51.138  4890  4905 I BugleRcsEngine: [38] RcsEngineImpl.triggerStopRcsStack: RcsEngineImpl[DUAL_REG]:[5a8f6f69-9645]: triggerStopRcsStack for msisdn:redacted-pii:phone_number[chars:0,last2:]
-12-29 23:47:51.138  4890  5260 I BugleRcsEngine: [78] brqh.handleMessage: RcsEngineImpl[DUAL_REG]:[5a8f6f69-9645]>Handler: handleMessage processing message:[STOP_RCS_STACK] with [non-null]:RcsEngineImpl reference
-12-29 23:47:51.138  4890  5260 I BugleRcsEngine: [78] brqh.handleMessage: RcsEngineImpl[DUAL_REG]:[5a8f6f69-9645]>Handler: RCS engine STOP RCS stack
-12-29 23:47:51.138  4890  5260 W BugleRcsEngine: [78] RcsEngineImpl.e: RcsEngineImpl[DUAL_REG]:[5a8f6f69-9645]: imsModule is null, shutdown not required
-12-29 23:47:51.138  4890  5260 I BugleRcsEngine: [78] RcsEngineImpl.stopRcsStackInternal: RcsEngineImpl[DUAL_REG]:[5a8f6f69-9645]: skipping imsModule.stop
-12-29 23:47:51.138  4890  5260 I BugleRcsEngine: [78] brqh.handleMessage: RcsEngineImpl[DUAL_REG]:[5a8f6f69-9645]>Handler: handleMessage processing message:[NOTIFY_UPTIME_IGNORE_STATE_CHANGED] with [non-null]:RcsEngineImpl reference
-12-29 23:47:51.138  4468  4579 I RcsClientLib: Disconnecting RcsEngineLifecycleService
-12-29 23:47:51.143  1442  1483 W BpBinder: Large outgoing transaction of 323644 bytes, interface descriptor , code 4
-12-29 23:47:51.152  4890  5260 I BugleRcsEngine: [78] brnl.h: RCS Configuration storage in Bugle is disabled by p/h flag, using ProvisioningEngineStateCacheUtil.getProvisioningConfigurationForGivenSimIfExist()
-12-29 23:47:51.162  4712  5264 D MediaCodecList: codecHandlesFormat: no format, so no extra checks
-12-29 23:47:51.165  4890  4890 I BugleRcsEngine: [2] JibeService.onDestroy: JibeService: onDestroy: stopping service
-12-29 23:47:51.165  4890  4890 I BugleRcsEngine: [2] RcsEngineProxyImpl.destroyRcsEngine: RcsEngineProxyImpl:[0bd77323-45dc]: Destroy RCS Engine.
-12-29 23:47:51.168  4712  5273 D CCodec  : allocate(c2.android.raw.decoder)
-12-29 23:47:51.169  4890  4890 I BugleRcsEngine: [2] EventHubProxy.unsubscribe: Removing event listener 112958182 for category 8 for hub ENGINE
-12-29 23:47:51.171  4890  4890 W BugleRcsEngine: [2] RcsEngineProxyImpl.f: RcsEngineProxyImpl:[0bd77323-45dc]: setting active RCS engine to null
-12-29 23:47:51.171  4890  4890 E BugleRcsEngine: [2] JibeService.onDestroy: JibeService: onDestroy() unregister factory exception: java.lang.IllegalArgumentException: Receiver not registered: com.google.android.ims.receiver.sip.DebugOptionsReceiver@f8ae3d2
-12-29 23:47:51.171  4890  4890 E BugleRcsEngine: 	at android.app.LoadedApk.forgetReceiverDispatcher(LoadedApk.java:1662)
-12-29 23:47:51.171  4890  4890 E BugleRcsEngine: 	at android.app.ContextImpl.unregisterReceiver(ContextImpl.java:1872)
-12-29 23:47:51.171  4890  4890 E BugleRcsEngine: 	at android.content.ContextWrapper.unregisterReceiver(ContextWrapper.java:820)
-12-29 23:47:51.171  4890  4890 E BugleRcsEngine: 	at com.google.android.ims.receiver.sip.DebugOptionsReceiver.b(PG:1)
-12-29 23:47:51.171  4890  4890 E BugleRcsEngine: 	at com.google.android.ims.service.JibeService.onDestroy(PG:10)
-12-29 23:47:51.171  4890  4890 E BugleRcsEngine: 	at android.app.ActivityThread.handleStopService(ActivityThread.java:4851)
-12-29 23:47:51.171  4890  4890 E BugleRcsEngine: 	at android.app.ActivityThread.-$$Nest$mhandleStopService(Unknown Source:0)
-12-29 23:47:51.171  4890  4890 E BugleRcsEngine: 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2297)
-12-29 23:47:51.171  4890  4890 E BugleRcsEngine: 	at android.os.Handler.dispatchMessage(Handler.java:106)
-12-29 23:47:51.171  4890  4890 E BugleRcsEngine: 	at android.os.Looper.loopOnce(Looper.java:205)
-12-29 23:47:51.171  4890  4890 E BugleRcsEngine: 	at android.os.Looper.loop(Looper.java:294)
-12-29 23:47:51.171  4890  4890 E BugleRcsEngine: 	at android.app.ActivityThread.main(ActivityThread.java:8177)
-12-29 23:47:51.171  4890  4890 E BugleRcsEngine: 	at java.lang.reflect.Method.invoke(Native Method)
-12-29 23:47:51.171  4890  4890 E BugleRcsEngine: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:552)
-12-29 23:47:51.171  4890  4890 E BugleRcsEngine: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:971)
-12-29 23:47:51.171  4890  4890 I BugleRcsEngine: [2] bscl.b: Destroying JibeServiceComponent
-12-29 23:47:51.177  4712  5273 I Codec2Client: Available Codec2 services: "default" "software"
-12-29 23:47:51.179  4712  5273 I CCodec  : setting up 'default' as default (vendor) store
-12-29 23:47:51.182  4712  5273 I CCodec  : Created component [c2.android.raw.decoder]
-12-29 23:47:51.182  4712  5273 D CCodecConfig: read media type: audio/raw
-12-29 23:47:51.184  4712  5273 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.max-count.values
-12-29 23:47:51.184  4712  5273 D ReflectedParamUpdater: extent() != 1 for single value type: output.subscribed-indices.values
-12-29 23:47:51.184  4712  5273 D ReflectedParamUpdater: extent() != 1 for single value type: input.buffers.allocator-ids.values
-12-29 23:47:51.184  4712  5273 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.allocator-ids.values
-12-29 23:47:51.184  4712  5273 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.allocator-ids.values
-12-29 23:47:51.184  4712  5273 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.pool-ids.values
-12-29 23:47:51.184  4712  5273 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.pool-ids.values
-12-29 23:47:51.184  4712  5273 I CCodecConfig: query failed after returning 8 values (BAD_INDEX)
-12-29 23:47:51.184  4712  5273 D CCodecConfig: c2 config diff is Dict {
-12-29 23:47:51.184  4712  5273 D CCodecConfig:   c2::u32 coded.bitrate.value = 64000
-12-29 23:47:51.184  4712  5273 D CCodecConfig:   c2::u32 input.buffers.max-size.value = 65536
-12-29 23:47:51.184  4712  5273 D CCodecConfig:   c2::u32 input.delay.value = 0
-12-29 23:47:51.184  4712  5273 D CCodecConfig:   string input.media-type.value = "audio/raw"
-12-29 23:47:51.184  4712  5273 D CCodecConfig:   string output.media-type.value = "audio/raw"
-12-29 23:47:51.184  4712  5273 D CCodecConfig:   c2::u32 raw.channel-count.value = 2
-12-29 23:47:51.184  4712  5273 D CCodecConfig:   c2::u32 raw.pcm-encoding.value = 0
-12-29 23:47:51.184  4712  5273 D CCodecConfig:   c2::u32 raw.sample-rate.value = 44100
-12-29 23:47:51.184  4712  5273 D CCodecConfig: }
-12-29 23:47:51.185  4712  5273 D MediaCodec: flushMediametrics
-12-29 23:47:51.185  4712  5273 D CCodec  : [c2.android.raw.decoder] buffers are bound to CCodec for this session
-12-29 23:47:51.185  4712  5273 D CCodecConfig: no c2 equivalents for durationUs
-12-29 23:47:51.185  4712  5273 D CCodecConfig: no c2 equivalents for track-id
-12-29 23:47:51.185  4712  5273 D CCodecConfig: no c2 equivalents for bits-per-sample
-12-29 23:47:51.185  4712  5273 D CCodecConfig: no c2 equivalents for flags
-12-29 23:47:51.185  4712  5273 D CCodecConfig: c2 config diff is   c2::u32 raw.channel-count.value = 1
-12-29 23:47:51.186  4712  5273 W Codec2Client: query -- param skipped: index = 1107298332.
-12-29 23:47:51.186  4712  5273 D CCodec  : encoding statistics level = 0
-12-29 23:47:51.186  4712  5273 D CCodec  : setup formats input: AMessage(what = 0x00000000) = {
-12-29 23:47:51.186  4712  5273 D CCodec  :   int32_t android._codec-pcm-encoding = 2
-12-29 23:47:51.186  4712  5273 D CCodec  :   int32_t bitrate = 64000
-12-29 23:47:51.186  4712  5273 D CCodec  :   int32_t channel-count = 1
-12-29 23:47:51.186  4712  5273 D CCodec  :   int32_t max-input-size = 65536
-12-29 23:47:51.186  4712  5273 D CCodec  :   string mime = "audio/raw"
-12-29 23:47:51.186  4712  5273 D CCodec  :   int32_t pcm-encoding = 2
-12-29 23:47:51.186  4712  5273 D CCodec  :   int32_t sample-rate = 44100
-12-29 23:47:51.186  4712  5273 D CCodec  : }
-12-29 23:47:51.186  4712  5273 D CCodec  : setup formats output: AMessage(what = 0x00000000) = {
-12-29 23:47:51.186  4712  5273 D CCodec  :   int32_t android._codec-pcm-encoding = 2
-12-29 23:47:51.186  4712  5273 D CCodec  :   int32_t channel-count = 1
-12-29 23:47:51.186  4712  5273 D CCodec  :   string mime = "audio/raw"
-12-29 23:47:51.186  4712  5273 D CCodec  :   int32_t pcm-encoding = 2
-12-29 23:47:51.186  4712  5273 D CCodec  :   int32_t sample-rate = 44100
-12-29 23:47:51.186  4712  5273 D CCodec  :   int32_t channel-mask = 0
-12-29 23:47:51.186  4712  5273 D CCodec  :   int32_t android._config-pcm-encoding = 2
-12-29 23:47:51.186  4712  5273 D CCodec  : }
-12-29 23:47:51.186  4712  5273 I CCodecConfig: query failed after returning 8 values (BAD_INDEX)
-12-29 23:47:51.192  1745  2209 W A       : Can't format flag AndroidGsaVelourJars__velour_birthdaydoodle_jar__name to integer.
-12-29 23:47:51.216  4712  5273 W Codec2Client: query -- param skipped: index = 1342179345.
-12-29 23:47:51.216  4712  5273 W Codec2Client: query -- param skipped: index = 2415921170.
-12-29 23:47:51.218  4712  5273 D C2Store : Using DMABUF Heaps
-12-29 23:47:51.218  4712  5273 D CCodecBufferChannel: [c2.android.raw.decoder#121] Created input block pool with allocatorID 16 => poolID 17 - OK (0)
-12-29 23:47:51.219  4712  5273 I CCodecBufferChannel: [c2.android.raw.decoder#121] Created output block pool with allocatorID 16 => poolID 27 - OK
-12-29 23:47:51.219   471  5133 D BufferPoolAccessor2.0: bufferpool2 0x7c63ae496068 : 0(0 size) total buffers - 0(0 size) used buffers - 0/5 (recycle/alloc) - 2/4 (fetch/transfer)
-12-29 23:47:51.219   471  5133 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x7c63ae496068 cached: 0/0M, 0/0% in use; allocs: 5, 0% recycled; transfers: 4, 50% unfetched
-12-29 23:47:51.219  4712  5273 D CCodecBufferChannel: [c2.android.raw.decoder#121] Configured output block pool ids 27 => OK
-12-29 23:47:51.219  4712  5273 I DMABUFHEAPS: Using DMA-BUF heap named: system
-12-29 23:47:51.220   467   929 D MediaBufferGroup: creating MemoryDealer
-12-29 23:47:51.221   477  5278 D SimpleC2Component: Using output block pool with poolID 27 => got 27 - 0
-12-29 23:47:51.225  4712  5273 D CCodecBufferChannel: [c2.android.raw.decoder#121] MediaCodec discarded an unknown buffer
-12-29 23:47:51.225  4712  5273 D CCodecBufferChannel: [c2.android.raw.decoder#121] MediaCodec discarded an unknown buffer
-12-29 23:47:51.229  4712  5273 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
-12-29 23:47:51.231   477   477 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
-12-29 23:47:51.232   477   862 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x7e9532b19a98 cached: 0/0M, 0/0% in use; allocs: 0, 0% recycled; transfers: 0, 0% unfetched
-12-29 23:47:51.232  4712  5264 D MediaCodec: flushMediametrics
-12-29 23:47:51.407  4712  4712 D RiderOfflineMap: startup-bar-complete at=99476
-12-29 23:47:51.408  1745  2209 W A       : Can't format flag AndroidGsaVelourJars__velour_call_jar__name to integer.
-12-29 23:47:51.408  1745  2209 W A       : Can't format flag AndroidGsaVelourJars__velour_canvas_jar__name to integer.
-12-29 23:47:51.408  1745  2209 W A       : Can't format flag AndroidGsaVelourJars__velour_chkpkg_jar__name to integer.
-12-29 23:47:51.408  1745  2209 W A       : Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
-12-29 23:47:51.408  1745  2209 W A       : Can't format flag AndroidGsaVelourJars__velour_dining_jar__name to integer.
-12-29 23:47:51.408  1745  2209 W A       : Can't format flag AndroidGsaVelourJars__velour_doodle_notifications_jar__name to integer.
-12-29 23:47:51.408  1745  2209 W A       : Can't format flag AndroidGsaVelourJars__velour_imageviewer_jar__name to integer.
-12-29 23:47:51.408  1745  2209 W A       : Can't format flag AndroidGsaVelourJars__velour_ipa_jar__name to integer.
-12-29 23:47:51.408  1745  2209 W A       : Can't format flag AndroidGsaVelourJars__velour_jslocation_jar__name to integer.
-12-29 23:47:51.408  1745  2209 W A       : Can't format flag AndroidGsaVelourJars__velour_localintent_jar__name to integer.
-12-29 23:47:51.408  1745  2209 W A       : Can't format flag AndroidGsaVelourJars__velour_messaging_jar__name to integer.
-12-29 23:47:51.408  1745  2209 W A       : Can't format flag AndroidGsaVelourJars__velour_nativesrp_activity_jar__name to integer.
-12-29 23:47:51.408  1745  2209 W A       : Can't format flag AndroidGsaVelourJars__velour_nativesrp_presenter_jar__name to integer.
-12-29 23:47:51.408  1745  2209 W A       : Can't format flag AndroidGsaVelourJars__velour_nowcontent_jar__name to integer.
-12-29 23:47:51.408  1745  2209 W A       : Can't format flag AndroidGsaVelourJars__velour_recents_activity_jar__name to integer.
-12-29 23:47:51.408  1745  2209 W A       : Can't format flag AndroidGsaVelourJars__velour_save_jar__name to integer.
-12-29 23:47:51.409  1745  2209 W A       : Can't format flag AndroidGsaVelourJars__velour_searchresults_activity_jar__name to integer.
-12-29 23:47:51.409  1745  2209 W A       : Can't format flag AndroidGsaVelourJars__velour_test_jar__name to integer.
-12-29 23:47:51.409  1745  2209 W A       : Can't format flag AndroidGsaVelourJars__velour_weather_jar__name to integer.
-12-29 23:47:51.409  1745  2209 W A       : Can't format flag bindle_flags__bloblobber_blob to integer.
-12-29 23:47:51.409  1745  2209 W A       : Can't format flag bindle_flags__velour_jar to integer.
-12-29 23:47:51.620     0     0 I logd    : logdr: UID=2000 GID=2000 PID=5281 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
-12-29 23:47:51.424  1470  3385 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
-12-29 23:47:51.487  4712  4712 I RiderOfflineMap: home-visible=false
-12-29 23:47:51.598  1745  2189 I A       : Refusing EXCLUSIVE task 24, it is already pending. Try again in 313 seconds.
-12-29 23:47:51.614  1745  2210 I FedAssExpListener: Fed-ass not supported for signed out users.
-12-29 23:47:51.615  1745  2210 I FedAssExpListener: Successfully processed experiments changed.
-12-29 23:47:51.616  1745  2208 I A       : NGA enabled in interactor.
-12-29 23:47:51.619  1745  2189 I OpaEligibilityChecker: send OpaEligibilityChange broadcast to CommonBroadcastReceiver
+12-30 04:02:27.634  1694  2620 W ModernMediaScanner: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-30 04:02:27.634  1694  2620 W ModernMediaScanner: 	at java.lang.Thread.run(Thread.java:1012)
+12-30 04:02:27.726  1823  4243 W A       : [Download] response code: 400
+12-30 04:02:27.763   523   523 D FlashNotifController: requestStartFlashNotification
+12-30 04:02:27.766   523   523 I FlashNotifController: startFlashNotification: type=1, tag=android
+12-30 04:02:27.766   523   523 D FlashNotifController: Flash notification is disabled
+12-30 04:02:27.770   523   523 W NotificationHistory: Attempted to add notif for locked/gone/disabled user 0
+12-30 04:02:27.772  1644  2075 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-30 04:02:27.773  1644  2075 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-30 04:02:27.798   846   928 D EGL_emulation: app_time_stats: avg=5458.74ms min=5458.74ms max=5458.74ms count=1
+12-30 04:02:27.836   523  2237 E ActivityManager: Cannot find package for uid: 1013
+12-30 04:02:27.842   474  3573 E MediaPlayerService: Couldn't open fd for content://settings/system/notification_sound
+12-30 04:02:27.842   846  5192 E MediaPlayerNative: Unable to create media player
+12-30 04:02:27.842   846  5192 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+12-30 04:02:27.842   846  5192 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+12-30 04:02:27.847   846  5192 W RingtonePlayer: error loading sound for content://settings/system/notification_sound
+12-30 04:02:27.847   846  5192 W RingtonePlayer: java.io.IOException: setDataSource failed.: status=0x80000000
+12-30 04:02:27.847   846  5192 W RingtonePlayer: 	at android.media.MediaPlayer.nativeSetDataSource(Native Method)
+12-30 04:02:27.847   846  5192 W RingtonePlayer: 	at android.media.MediaPlayer.setDataSource(MediaPlayer.java:1226)
+12-30 04:02:27.847   846  5192 W RingtonePlayer: 	at android.media.MediaPlayer.setDataSource(MediaPlayer.java:1213)
+12-30 04:02:27.847   846  5192 W RingtonePlayer: 	at android.media.MediaPlayer.setDataSource(MediaPlayer.java:1117)
+12-30 04:02:27.847   846  5192 W RingtonePlayer: 	at android.media.MediaPlayer.setDataSource(MediaPlayer.java:1049)
+12-30 04:02:27.847   846  5192 W RingtonePlayer: 	at com.android.systemui.media.NotificationPlayer$CreationAndCompletionThread.run(go/retraceme 19693c2b0a8439b7183751b64d60893829dbf56dc1e08e0669fc0cfc55754948:71)
+12-30 04:02:27.881   846   927 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-30 04:02:27.899   846   927 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-30 04:02:27.924  2249  5182 D DownloadManager: [1] Finished with status SUCCESS
+12-30 04:02:27.948  2249  2362 D CompatibilityChangeReporter: Compat change id reported: 150939131; UID 10086; state: ENABLED
+12-30 04:02:27.962   335   363 I netd    : tetherGetStats() -> {[]} <0.42ms>
+12-30 04:02:27.995  1823  2727 I A       : Using proto config with mendel
+12-30 04:02:27.995  1823  2727 I A       : Using proto config with mendel
+12-30 04:02:27.995  1823  2727 I A       : Using proto config with mendel
+12-30 04:02:27.998   335   363 I netd    : bandwidthSetGlobalAlert(2097152) <0.06ms>
+12-30 04:02:28.002   335   363 I netd    : bandwidthRemoveInterfaceQuota(eth0) <0.43ms>
+12-30 04:02:28.004   335   363 I netd    : bandwidthSetInterfaceQuota(eth0, 9223372036854775807) <0.42ms>
+12-30 04:02:28.006  1823  2727 I A       : Using proto config with mendel
+12-30 04:02:28.009  1040  1344 D BtGatt.ScanManager: uid 10131 isForeground true scanMode -1
+12-30 04:02:28.009  1040  1344 D BtGatt.ScanManager: uid 10131 isForeground true scanMode -1
+12-30 04:02:28.022  1823  2727 I A       : Using proto config with mendel
+12-30 04:02:28.023  1494  3907 D TrafficStats: tagSocket(104) with statsTag=0x30001803, statsUid=-1
+12-30 04:02:28.025  1823  2727 I A       : Using proto config with mendel
+12-30 04:02:28.025  1823  2727 I A       : Merging legacy hotword config map with new proto.
+12-30 04:02:28.026  1823  2727 I A       : Skipping. Expected model: 1 Found: 2
+12-30 04:02:28.036  1644  1644 I SP.AiAi : ====> Starting job {W:b:u:l, bg}
+12-30 04:02:28.047   846  5195 W RingtonePlayer: STOP command without a player
+12-30 04:02:28.069  1823  2727 I A       : Skipping. Expected model: 1 Found: 2
+12-30 04:02:28.071  1823  2727 I A       : Skipping. Expected model: 1 Found: 2
+12-30 04:02:28.072  1823  2727 I A       : Adding from config to map. Locale: ro-RO modelPrefix: okgoogle Location:b051c93dce7bb4dcb5d9ddcbbb2ca760Test isSpeakerIdSupported: false
+12-30 04:02:28.072  1823  2727 I A       : Skipping. Expected model: 1 Found: 2
+12-30 04:02:28.075  1823  2727 I A       : Using proto config with mendel
+12-30 04:02:28.077  1823  3196 I MicroDetectionWorker: Initializing MicroDataManager InitializeType-2, isForced-true, isActivePhoneEnrollment-false isActiveGoogleHomeEnrollment-false
+12-30 04:02:28.078  1823  3196 I A       : Using proto config with mendel
+12-30 04:02:28.078  1823  3196 I A       : Using proto config with mendel
+12-30 04:02:28.079  1823  2715 I A       : Using proto config with mendel
+12-30 04:02:28.080   523   523 I NotificationService: Cannot find enqueued record for key: 0|com.google.android.googlequicksearchbox|-307962363|null|10132
+12-30 04:02:28.080  1823  2715 I A       : Merging legacy hotword config map with new proto.
+12-30 04:02:28.080  1823  2715 I A       : Adding from config to map. Locale: cmn-Hant-TW modelPrefix: x_google Location:4e7cae00daee30ec565c34e3aa67a51f isSpeakerIdSupported: true
+12-30 04:02:28.080  1823  2715 I A       : Adding from config to map. Locale: id-ID modelPrefix: x_google Location:cfffcc1a4c1c084c003c8eb27f73d770 isSpeakerIdSupported: true
+12-30 04:02:28.080  1823  2715 I A       : Adding from config to map. Locale: ko-KR modelPrefix: x_google Location:0b132163a2eb2c1194b202067475724b isSpeakerIdSupported: true
+12-30 04:02:28.080  1823  2715 I A       : Skipping. Expected model: 2 Found: 1
+12-30 04:02:28.081  1644  2101 I SP.AiAi : Scheduling job with delay of 0s for {m:b:u:l, bg}, 1 candidates
+12-30 04:02:28.081  1823  2715 I A       : Adding from config to map. Locale: zh-TW modelPrefix: x_google Location:4e7cae00daee30ec565c34e3aa67a51f isSpeakerIdSupported: true
+12-30 04:02:28.081  1823  2715 I MicroDataManager: Location for model with model type: 2 and locale: en-US, is : https://www.gstatic.com/android-search/hotword/x_google/975058821313279e27b2c3f04de0beef/hotword.data
+12-30 04:02:28.081  1823  2715 I MicroModelsUtil: #getHotwordModel [locale: en-US, modelType: 2]
+12-30 04:02:28.082  1823  2727 I ModelDownloadController: Hotword model update tasks finished.
+12-30 04:02:28.164  1644  2101 I SP.AiAi : Scheduling job with delay of 0s for {W:b:I:l, bg}, 1 candidates
+12-30 04:02:28.183  1823  3196 W SearchServiceCore: Abort, client detached.
+12-30 04:02:28.183  1823  3196 W SearchServiceCore: Abort, client detached.
+12-30 04:02:28.184  1823  3196 W SearchServiceCore: Abort, client detached.
+12-30 04:02:28.184  1823  3196 W SearchServiceCore: Abort, client detached.
+12-30 04:02:28.184  1823  2715 I MicroModelsUtil: #getHotwordModelFromMobstore [mobstoreUri: android://com.google.android.googlequicksearchbox/files/datadownload/shared/public/datadownloadfile_1798603347407]
+12-30 04:02:28.192  1823  2760 I MicroDataManager: MicroDataManager InitializationTask. googleHotwordData is null: true, hotwordModel is null: false , sourceLocationOfCurrentHotwordModel https://www.gstatic.com/android-search/hotword/x_google/975058821313279e27b2c3f04de0beef/hotword.data
+12-30 04:02:28.193  1823  3196 I A       : Using proto config with mendel
+12-30 04:02:28.193  1823  3196 I A       : Using proto config with mendel
+12-30 04:02:28.196  1823  3196 I A       : Using proto config with mendel
+12-30 04:02:28.197  1823  3196 I A       : Merging legacy hotword config map with new proto.
+12-30 04:02:28.197   523  2237 W JobScheduler: Job didn't exist in JobStore: b50cf9b #u0a132/-183 com.google.android.googlequicksearchbox/com.google.android.apps.gsa.tasks.BackgroundTasksJobService
+12-30 04:02:28.197  1823  3196 I A       : Adding from config to map. Locale: cmn-Hant-TW modelPrefix: x_google Location:4e7cae00daee30ec565c34e3aa67a51f isSpeakerIdSupported: true
+12-30 04:02:28.198  1823  3196 I A       : Adding from config to map. Locale: id-ID modelPrefix: x_google Location:cfffcc1a4c1c084c003c8eb27f73d770 isSpeakerIdSupported: true
+12-30 04:02:28.199  1823  3196 I A       : Adding from config to map. Locale: ko-KR modelPrefix: x_google Location:0b132163a2eb2c1194b202067475724b isSpeakerIdSupported: true
+12-30 04:02:28.199  1823  3196 I A       : Skipping. Expected model: 2 Found: 1
+12-30 04:02:28.200  1823  3196 I A       : Adding from config to map. Locale: zh-TW modelPrefix: x_google Location:4e7cae00daee30ec565c34e3aa67a51f isSpeakerIdSupported: true
+12-30 04:02:28.200  1823  3196 I MicroDetectionState: Should stop hotword detection immediately - true
+12-30 04:02:28.201  1823  3196 I A       : Using proto config with mendel
+12-30 04:02:28.202  1644  1644 I SP.AiAi : ====> Starting job {m:b:u:l, bg}
+12-30 04:02:28.203  1823  3196 I A       : Using proto config with mendel
+12-30 04:02:28.212   523   523 I NotificationService: Cannot find enqueued record for key: 0|com.google.android.googlequicksearchbox|-307962363|null|10132
+12-30 04:02:28.305  1644  2101 I SP.AiAi : Scheduling: job start ({W:b:u:l, bg}), 3 started, 0 paused, 2 scheduled, 5 pending: manifests:webref-2-en-us-19071200 * {m:b:u:l, bg}, manifests:spelling_correction-22110320 * {W:b:I:l, bg}, manifests:text-classifier-annotator-272525175 @ * {W:b:u:l, bg}, manifests:text-classifier-actions-1140547708 @ * {W:b:u:l, bg}, manifests:text-classifier-langid-1941001461 @ * {W:b:u:l, bg}
+12-30 04:02:28.318  1644  2101 I SP.AiAi : Requesting download of URL https://gstatic.com/matchmaker/tclib_models/annotator/v803/en/superpacks_manifest.zip to text-classifier-annotator-272525175.zip.fetched (constraints: W:b:u:l)
+12-30 04:02:28.329  1823  1868 I earchbox:search: Background concurrent copying GC freed 95783(4070KB) AllocSpace objects, 43(5128KB) LOS objects, 49% free, 15MB/30MB, paused 37us,35us total 135.597ms
+12-30 04:02:28.336  1644  2101 I SP.AiAi : Requesting download of URL https://gstatic.com/matchmaker/tclib_models/actions/v104/en-us/superpacks_manifest.zip to text-classifier-actions-1140547708.zip.fetched (constraints: W:b:u:l)
+12-30 04:02:28.346  2148  2455 I HttpGrpcBindableService: Downloading requested for URL 'https://gstatic.com/matchmaker/tclib_models/annotator/v803/en/superpacks_manifest.zip'
+12-30 04:02:28.352  1644  2101 I SP.AiAi : Requesting download of URL https://gstatic.com/matchmaker/tclib_models/langid/v1/superpacks_manifest.zip to text-classifier-langid-1941001461.zip.fetched (constraints: W:b:u:l)
+12-30 04:02:28.363  1644  2101 I SP.AiAi : Scheduling job with delay of 0s for {W:b:I:l, bg}, 1 candidates
+12-30 04:02:28.377  2148  2455 I HttpGrpcBindableService: Responding with header information for URL 'https://gstatic.com/matchmaker/tclib_models/annotator/v803/en/superpacks_manifest.zip'
+12-30 04:02:28.379  1644  2393 I AstreaHttpConnection: Started download from url='https://gstatic.com/matchmaker/tclib_models/annotator/v803/en/superpacks_manifest.zip'
+12-30 04:02:28.379  2148  3383 I HttpGrpcBindableService: [pfd-write] DOWNLOAD COMPLETE: Downloaded 404 bytes from URL [https://gstatic.com/matchmaker/tclib_models/annotator/v803/en/superpacks_manifest.zip].
+12-30 04:02:28.381  1644  2393 I AstreaHttpConnection: Download completed for url [https://gstatic.com/matchmaker/tclib_models/annotator/v803/en/superpacks_manifest.zip].
+12-30 04:02:28.420  1644  2101 I SP.AiAi : Scheduling: job start ({m:b:u:l, bg}), 1 started, 0 paused, 1 scheduled, 5 pending: manifests:webref-2-en-us-19071200 @ * {m:b:u:l, bg}, manifests:spelling_correction-22110320 * {W:b:I:l, bg}, manifests:text-classifier-annotator-272525175 @ {W:b:u:l, bg}, manifests:text-classifier-actions-1140547708 @ {W:b:u:l, bg}, manifests:text-classifier-langid-1941001461 @ {W:b:u:l, bg}
+12-30 04:02:28.421  1644  2101 I SP.AiAi : Requesting download of URL https://gstatic.com/webref-ondevice/aiai/19071200_pir/2/en-us/superpacks_manifest.zip to webref-2-en-us-19071200.zip.fetched (constraints: m:b:u:l)
+12-30 04:02:28.435  1644  2101 I SP.AiAi : Download stopped: manifests:text-classifier-annotator-272525175, succeeded, size: 404
+12-30 04:02:28.440  1644  2101 I SP.AiAi : Scheduling job with delay of 0s for {W:b:I:l, bg}, 1 candidates
+12-30 04:02:28.453  1644  2101 I SP.AiAi : Scheduling: download stopped, 0 started, 0 paused, 1 scheduled, 4 pending: manifests:webref-2-en-us-19071200 @ {m:b:u:l, bg}, manifests:spelling_correction-22110320 * {W:b:I:l, bg}, manifests:text-classifier-actions-1140547708 @ {W:b:u:l, bg}, manifests:text-classifier-langid-1941001461 @ {W:b:u:l, bg}
+12-30 04:02:28.493  2148  2455 I HttpGrpcBindableService: Downloading requested for URL 'https://gstatic.com/matchmaker/tclib_models/actions/v104/en-us/superpacks_manifest.zip'
+12-30 04:02:28.498  5199  5199 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-30 04:02:28.502  5199  5199 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-30 04:02:28.522   134   134 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-30 04:02:28.523  5199  5201 I Gralloc4: mapper 4.x is not supported
+12-30 04:02:29.020     0     0 I servicemanager: Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest.
+12-30 04:02:28.546  2148  2455 I HttpGrpcBindableService: Responding with header information for URL 'https://gstatic.com/matchmaker/tclib_models/actions/v104/en-us/superpacks_manifest.zip'
+12-30 04:02:28.547  2148  3383 I HttpGrpcBindableService: [pfd-write] DOWNLOAD COMPLETE: Downloaded 408 bytes from URL [https://gstatic.com/matchmaker/tclib_models/actions/v104/en-us/superpacks_manifest.zip].
+12-30 04:02:28.560  1644  2393 I AstreaHttpConnection: Started download from url='https://gstatic.com/matchmaker/tclib_models/actions/v104/en-us/superpacks_manifest.zip'
+12-30 04:02:28.577  1644  2393 I AstreaHttpConnection: Download completed for url [https://gstatic.com/matchmaker/tclib_models/actions/v104/en-us/superpacks_manifest.zip].
+12-30 04:02:28.597  1644  2101 I SP.AiAi : Download stopped: manifests:text-classifier-actions-1140547708, succeeded, size: 408
+12-30 04:02:28.661  1644  2101 I SP.AiAi : Scheduling job with delay of 0s for {W:b:I:l, bg}, 1 candidates
+12-30 04:02:28.669  2148  2455 I HttpGrpcBindableService: Downloading requested for URL 'https://gstatic.com/matchmaker/tclib_models/langid/v1/superpacks_manifest.zip'
+12-30 04:02:28.692  1644  2101 I SP.AiAi : Scheduling: download stopped, 0 started, 0 paused, 1 scheduled, 3 pending: manifests:webref-2-en-us-19071200 @ {m:b:u:l, bg}, manifests:spelling_correction-22110320 * {W:b:I:l, bg}, manifests:text-classifier-langid-1941001461 @ {W:b:u:l, bg}
+12-30 04:02:28.703  2148  2455 I HttpGrpcBindableService: Responding with header information for URL 'https://gstatic.com/matchmaker/tclib_models/langid/v1/superpacks_manifest.zip'
+12-30 04:02:28.704  2148  3383 I HttpGrpcBindableService: [pfd-write] DOWNLOAD COMPLETE: Downloaded 399 bytes from URL [https://gstatic.com/matchmaker/tclib_models/langid/v1/superpacks_manifest.zip].
+12-30 04:02:28.705  1644  2393 I AstreaHttpConnection: Started download from url='https://gstatic.com/matchmaker/tclib_models/langid/v1/superpacks_manifest.zip'
+12-30 04:02:28.706  1644  2101 I SP.AiAi : <==== Finishing job {W:b:u:l, bg}, 504 ms. elapsed since start
+12-30 04:02:28.711  1644  2393 I AstreaHttpConnection: Download completed for url [https://gstatic.com/matchmaker/tclib_models/langid/v1/superpacks_manifest.zip].
+12-30 04:02:28.714  1644  2101 I SP.AiAi : Download stopped: manifests:text-classifier-langid-1941001461, succeeded, size: 399
+12-30 04:02:28.718  2148  2455 I HttpGrpcBindableService: Downloading requested for URL 'https://gstatic.com/webref-ondevice/aiai/19071200_pir/2/en-us/superpacks_manifest.zip'
+12-30 04:02:28.733  1644  2101 I SP.AiAi : Scheduling job with delay of 0s for {W:b:I:l, bg}, 1 candidates
+12-30 04:02:28.750  2148  2455 I HttpGrpcBindableService: Responding with header information for URL 'https://gstatic.com/webref-ondevice/aiai/19071200_pir/2/en-us/superpacks_manifest.zip'
+12-30 04:02:28.751  2148  3383 I HttpGrpcBindableService: [pfd-write] DOWNLOAD COMPLETE: Downloaded 1626 bytes from URL [https://gstatic.com/webref-ondevice/aiai/19071200_pir/2/en-us/superpacks_manifest.zip].
+12-30 04:02:28.751  1644  2393 I AstreaHttpConnection: Started download from url='https://gstatic.com/webref-ondevice/aiai/19071200_pir/2/en-us/superpacks_manifest.zip'
+12-30 04:02:28.751  1644  3197 E kuk     : Non-success http response code 404 for: https://gstatic.com/webref-ondevice/aiai/19071200_pir/2/en-us/superpacks_manifest.zip
+12-30 04:02:28.752  1644  2393 E AstreaHttpConnection: Service error while downloading from url='https://gstatic.com/webref-ondevice/aiai/19071200_pir/2/en-us/superpacks_manifest.zip'
+12-30 04:02:28.752  1644  2393 E AstreaHttpConnection: qhi: CANCELLED: Client cancelled.
+12-30 04:02:28.752  1644  2393 E AstreaHttpConnection: 	at qhg.i(Unknown Source:2)
+12-30 04:02:28.752  1644  2393 E AstreaHttpConnection: 	at qur.Q(PG:2)
+12-30 04:02:28.752  1644  2393 E AstreaHttpConnection: 	at qkv.a(PG:3)
+12-30 04:02:28.752  1644  2393 E AstreaHttpConnection: 	at qlo.run(PG:2)
+12-30 04:02:28.752  1644  2393 E AstreaHttpConnection: 	at qqt.run(PG:2)
+12-30 04:02:28.752  1644  2393 E AstreaHttpConnection: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-30 04:02:28.752  1644  2393 E AstreaHttpConnection: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-30 04:02:28.752  1644  2393 E AstreaHttpConnection: 	at java.lang.Thread.run(Thread.java:1012)
+12-30 04:02:28.797  1644  2101 I SP.AiAi : Scheduling: download stopped, 0 started, 0 paused, 1 scheduled, 2 pending: manifests:webref-2-en-us-19071200 @ {m:b:u:l, bg}, manifests:spelling_correction-22110320 * {W:b:I:l, bg}
+12-30 04:02:28.798  1644  2101 W SP.AiAi : Error downloading: manifests:webref-2-en-us-19071200
+12-30 04:02:28.798  1644  2101 W SP.AiAi : koy: HTTP_ERROR 404, url: https://gstatic.com/webref-ondevice/aiai/19071200_pir/2/en-us/superpacks_manifest.zip
+12-30 04:02:28.798  1644  2101 W SP.AiAi : 	at kow.b(Unknown Source:4)
+12-30 04:02:28.798  1644  2101 W SP.AiAi : 	at kuk.o(PG:7)
+12-30 04:02:28.798  1644  2101 W SP.AiAi : 	at kug.run(PG:9)
+12-30 04:02:28.798  1644  2101 W SP.AiAi : 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:487)
+12-30 04:02:28.798  1644  2101 W SP.AiAi : 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-30 04:02:28.798  1644  2101 W SP.AiAi : 	at java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:307)
+12-30 04:02:28.798  1644  2101 W SP.AiAi : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-30 04:02:28.798  1644  2101 W SP.AiAi : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-30 04:02:28.798  1644  2101 W SP.AiAi : 	at dgq.run(PG:67)
+12-30 04:02:28.798  1644  2101 W SP.AiAi : 	at java.lang.Thread.run(Thread.java:1012)
+12-30 04:02:28.798  1644  2101 I SP.AiAi : <==== Finishing job {m:b:u:l, bg}, 595 ms. elapsed since start
+12-30 04:02:28.803  1644  2101 I SP.AiAi : Download stopped: manifests:webref-2-en-us-19071200, failed (permanent), size: 0
+12-30 04:02:28.819  1644  2101 I SP.AiAi : Scheduling job with delay of 0s for {W:b:I:l, bg}, 1 candidates
+12-30 04:02:28.890  1644  2101 I SP.AiAi : Scheduling: download stopped, 0 started, 0 paused, 1 scheduled, 1 pending: manifests:spelling_correction-22110320 * {W:b:I:l, bg}
+12-30 04:02:28.894  1644  2101 W AiAiTextClassifier: Model sync failed.
+12-30 04:02:28.894  1644  2101 W AiAiTextClassifier: kit: Request of 1 packs for webref-2-en-us-manifest failed
+12-30 04:02:28.894  1644  2101 W AiAiTextClassifier: 	at cjq.call(PG:126)
+12-30 04:02:28.894  1644  2101 W AiAiTextClassifier: 	at oeh.a(Unknown Source:2)
+12-30 04:02:28.894  1644  2101 W AiAiTextClassifier: 	at ofj.run(PG:3)
+12-30 04:02:28.894  1644  2101 W AiAiTextClassifier: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:487)
+12-30 04:02:28.894  1644  2101 W AiAiTextClassifier: 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-30 04:02:28.894  1644  2101 W AiAiTextClassifier: 	at java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:307)
+12-30 04:02:28.894  1644  2101 W AiAiTextClassifier: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-30 04:02:28.894  1644  2101 W AiAiTextClassifier: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-30 04:02:28.894  1644  2101 W AiAiTextClassifier: 	at java.lang.Thread.run(Thread.java:1012)
+12-30 04:02:28.894  1644  2101 W AiAiTextClassifier: Caused by: koy: HTTP_ERROR 404, url: https://gstatic.com/webref-ondevice/aiai/19071200_pir/2/en-us/superpacks_manifest.zip
+12-30 04:02:28.894  1644  2101 W AiAiTextClassifier: 	at kow.b(Unknown Source:4)
+12-30 04:02:28.894  1644  2101 W AiAiTextClassifier: 	at kuk.o(PG:7)
+12-30 04:02:28.894  1644  2101 W AiAiTextClassifier: 	at kug.run(PG:9)
+12-30 04:02:28.894  1644  2101 W AiAiTextClassifier: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:487)
+12-30 04:02:28.894  1644  2101 W AiAiTextClassifier: 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-30 04:02:28.894  1644  2101 W AiAiTextClassifier: 	at java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:307)
+12-30 04:02:28.894  1644  2101 W AiAiTextClassifier: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-30 04:02:28.894  1644  2101 W AiAiTextClassifier: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-30 04:02:28.894  1644  2101 W AiAiTextClassifier: 	at dgq.run(PG:67)
+12-30 04:02:28.894  1644  2101 W AiAiTextClassifier: 	... 1 more
+12-30 04:02:28.901  1644  2101 W AiAiTextClassifier: [TextClassifierLibProviderImpl]: TcLib packs sync failed.
+12-30 04:02:28.901  1644  2101 W AiAiTextClassifier: kit: Request of 1 packs for webref-2-en-us-manifest failed
+12-30 04:02:28.901  1644  2101 W AiAiTextClassifier: 	at cjq.call(PG:126)
+12-30 04:02:28.901  1644  2101 W AiAiTextClassifier: 	at oeh.a(Unknown Source:2)
+12-30 04:02:28.901  1644  2101 W AiAiTextClassifier: 	at ofj.run(PG:3)
+12-30 04:02:28.901  1644  2101 W AiAiTextClassifier: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:487)
+12-30 04:02:28.901  1644  2101 W AiAiTextClassifier: 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-30 04:02:28.901  1644  2101 W AiAiTextClassifier: 	at java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:307)
+12-30 04:02:28.901  1644  2101 W AiAiTextClassifier: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-30 04:02:28.901  1644  2101 W AiAiTextClassifier: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-30 04:02:28.901  1644  2101 W AiAiTextClassifier: 	at java.lang.Thread.run(Thread.java:1012)
+12-30 04:02:28.901  1644  2101 W AiAiTextClassifier: Caused by: koy: HTTP_ERROR 404, url: https://gstatic.com/webref-ondevice/aiai/19071200_pir/2/en-us/superpacks_manifest.zip
+12-30 04:02:28.901  1644  2101 W AiAiTextClassifier: 	at kow.b(Unknown Source:4)
+12-30 04:02:28.901  1644  2101 W AiAiTextClassifier: 	at kuk.o(PG:7)
+12-30 04:02:28.901  1644  2101 W AiAiTextClassifier: 	at kug.run(PG:9)
+12-30 04:02:28.901  1644  2101 W AiAiTextClassifier: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:487)
+12-30 04:02:28.901  1644  2101 W AiAiTextClassifier: 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-30 04:02:28.901  1644  2101 W AiAiTextClassifier: 	at java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:307)
+12-30 04:02:28.901  1644  2101 W AiAiTextClassifier: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-30 04:02:28.901  1644  2101 W AiAiTextClassifier: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-30 04:02:28.901  1644  2101 W AiAiTextClassifier: 	at dgq.run(PG:67)
+12-30 04:02:28.901  1644  2101 W AiAiTextClassifier: 	... 1 more
+12-30 04:02:29.496     0     0 I logd    : logdr: UID=2000 GID=2000 PID=5207 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns

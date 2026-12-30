@@ -1,67 +1,67 @@
 Activity Resolver Table:
   Non-Data Actions:
       android.intent.action.MAIN:
-        c3d7c8f dev.togo.rider.offlinemap/.MainActivity filter 7bbcb1c
+        113c2be dev.togo.rider.offlinemap/.MainActivity filter 7b3ff1f
           Action: "android.intent.action.MAIN"
           Category: "android.intent.category.LAUNCHER"
 
 Receiver Resolver Table:
   Non-Data Actions:
       androidx.profileinstaller.action.SAVE_PROFILE:
-        49f52ab dev.togo.rider.offlinemap/androidx.profileinstaller.ProfileInstallReceiver filter 9de2ec6
+        ac54cca dev.togo.rider.offlinemap/androidx.profileinstaller.ProfileInstallReceiver filter 789cab1
           Action: "androidx.profileinstaller.action.SAVE_PROFILE"
       androidx.profileinstaller.action.INSTALL_PROFILE:
-        49f52ab dev.togo.rider.offlinemap/androidx.profileinstaller.ProfileInstallReceiver filter e487d08
+        ac54cca dev.togo.rider.offlinemap/androidx.profileinstaller.ProfileInstallReceiver filter 1a36e3b
           Action: "androidx.profileinstaller.action.INSTALL_PROFILE"
       androidx.profileinstaller.action.SKIP_FILE:
-        49f52ab dev.togo.rider.offlinemap/androidx.profileinstaller.ProfileInstallReceiver filter 725dca1
+        ac54cca dev.togo.rider.offlinemap/androidx.profileinstaller.ProfileInstallReceiver filter ace1958
           Action: "androidx.profileinstaller.action.SKIP_FILE"
       androidx.profileinstaller.action.BENCHMARK_OPERATION:
-        49f52ab dev.togo.rider.offlinemap/androidx.profileinstaller.ProfileInstallReceiver filter 8fe6e87
+        ac54cca dev.togo.rider.offlinemap/androidx.profileinstaller.ProfileInstallReceiver filter 7536b96
           Action: "androidx.profileinstaller.action.BENCHMARK_OPERATION"
       dev.togo.rider.offlinemap.SHIFT_ALARM:
-        6803325 dev.togo.rider.offlinemap/.ShiftAlarmReceiver filter 7c93cfa
+        59426c dev.togo.rider.offlinemap/.ShiftAlarmReceiver filter 3c66035
           Action: "dev.togo.rider.offlinemap.SHIFT_ALARM"
 
 Domain verification status:
 
 Permissions:
-  Permission [dev.togo.rider.offlinemap.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION] (4db2e9b):
+  Permission [dev.togo.rider.offlinemap.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION] (6287d29):
     sourcePackage=dev.togo.rider.offlinemap
     uid=10192 gids=[] type=0 prot=signature
-    perm=PermissionInfo{684238 dev.togo.rider.offlinemap.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION}
+    perm=PermissionInfo{c15f8ae dev.togo.rider.offlinemap.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION}
     flags=0x0
 
 Registered ContentProviders:
   dev.togo.rider.offlinemap/androidx.startup.InitializationProvider:
-    Provider{fe17211 dev.togo.rider.offlinemap/androidx.startup.InitializationProvider}
+    Provider{3221fe0 dev.togo.rider.offlinemap/androidx.startup.InitializationProvider}
   dev.togo.rider.offlinemap/androidx.core.content.FileProvider:
-    Provider{de4ef76 dev.togo.rider.offlinemap/androidx.core.content.FileProvider}
+    Provider{27e0299 dev.togo.rider.offlinemap/androidx.core.content.FileProvider}
 
 ContentProvider Authorities:
   [dev.togo.rider.offlinemap.androidx-startup]:
-    Provider{fe17211 dev.togo.rider.offlinemap/androidx.startup.InitializationProvider}
-      applicationInfo=ApplicationInfo{6b41977 dev.togo.rider.offlinemap}
+    Provider{3221fe0 dev.togo.rider.offlinemap/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{fc7e95e dev.togo.rider.offlinemap}
   [dev.togo.rider.offlinemap.updates]:
-    Provider{de4ef76 dev.togo.rider.offlinemap/androidx.core.content.FileProvider}
-      applicationInfo=ApplicationInfo{37b49e4 dev.togo.rider.offlinemap}
+    Provider{27e0299 dev.togo.rider.offlinemap/androidx.core.content.FileProvider}
+      applicationInfo=ApplicationInfo{ded313f dev.togo.rider.offlinemap}
 
 Key Set Manager:
   [dev.togo.rider.offlinemap]
       Signing KeySets: 56
 
 Packages:
-  Package [dev.togo.rider.offlinemap] (65a1e4d):
+  Package [dev.togo.rider.offlinemap] (8b95a0c):
     appId=10192
-    pkg=Package{6288d02 dev.togo.rider.offlinemap}
-    codePath=/data/app/~~lRsX_SRb3ytl7ShlKYRl0w==/dev.togo.rider.offlinemap-E3E2mpytVfKmAPKIQ0_kOw==
-    resourcePath=/data/app/~~lRsX_SRb3ytl7ShlKYRl0w==/dev.togo.rider.offlinemap-E3E2mpytVfKmAPKIQ0_kOw==
-    legacyNativeLibraryDir=/data/app/~~lRsX_SRb3ytl7ShlKYRl0w==/dev.togo.rider.offlinemap-E3E2mpytVfKmAPKIQ0_kOw==/lib
+    pkg=Package{1a32f55 dev.togo.rider.offlinemap}
+    codePath=/data/app/~~YWBKHN_d4iHPML6Nb7f5hQ==/dev.togo.rider.offlinemap-xhoWL0snnaYZ6QGzVWAgdQ==
+    resourcePath=/data/app/~~YWBKHN_d4iHPML6Nb7f5hQ==/dev.togo.rider.offlinemap-xhoWL0snnaYZ6QGzVWAgdQ==
+    legacyNativeLibraryDir=/data/app/~~YWBKHN_d4iHPML6Nb7f5hQ==/dev.togo.rider.offlinemap-xhoWL0snnaYZ6QGzVWAgdQ==/lib
     extractNativeLibs=false
     primaryCpuAbi=x86_64
     secondaryCpuAbi=null
     cpuAbiOverride=null
-    versionCode=18376 minSdk=24 targetSdk=34
+    versionCode=18379 minSdk=24 targetSdk=34
     minExtensionVersions=[]
     versionName=1.0
     usesNonSdkApi=false
@@ -72,15 +72,15 @@ Packages:
     forceQueryable=false
     dataDir=/data/user/0/dev.togo.rider.offlinemap
     supportsScreens=[small, medium, large, xlarge, resizeable, anyDensity]
-    timeStamp=2026-12-29 23:47:12
-    lastUpdateTime=2026-12-29 23:47:14
+    timeStamp=2026-12-30 04:01:41
+    lastUpdateTime=2026-12-30 04:01:51
     installerPackageName=null
     installerPackageUid=-1
     initiatingPackageName=com.android.shell
     originatingPackageName=null
     packageSource=1
     appMetadataFilePath=null
-    signatures=PackageSignatures{bc6d613 version:3, signatures:[fd6c2561], past signatures:[]}
+    signatures=PackageSignatures{ba53d6a version:3, signatures:[fd6c2561], past signatures:[]}
     installPermissionsFixed=true
     pkgFlags=[ HAS_CODE ALLOW_CLEAR_USER_DATA ]
     privatePkgFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION ALLOW_AUDIO_PLAYBACK_CAPTURE PRIVATE_FLAG_ALLOW_NATIVE_HEAP_POINTER_TAGGING ]
@@ -116,9 +116,9 @@ Packages:
       android.permission.ACCESS_WIFI_STATE: granted=true
       android.permission.REQUEST_INSTALL_PACKAGES: granted=false
       android.permission.WAKE_LOCK: granted=true
-    User 0: ceDataInode=319995 installed=true hidden=false suspended=false distractionFlags=0 stopped=false notLaunched=false enabled=0 instant=false virtual=false
+    User 0: ceDataInode=319917 installed=true hidden=false suspended=false distractionFlags=0 stopped=false notLaunched=false enabled=0 instant=false virtual=false
       installReason=0
-      firstInstallTime=2026-12-29 23:46:54
+      firstInstallTime=2026-12-30 04:01:17
       uninstallReason=0
       overlay paths:
         /product/overlay/EmulationPixel6/EmulationPixel6Overlay.apk
@@ -145,10 +145,10 @@ Queries:
 
 Dexopt state:
   [dev.togo.rider.offlinemap]
-    path: /data/app/~~lRsX_SRb3ytl7ShlKYRl0w==/dev.togo.rider.offlinemap-E3E2mpytVfKmAPKIQ0_kOw==/base.apk
+    path: /data/app/~~YWBKHN_d4iHPML6Nb7f5hQ==/dev.togo.rider.offlinemap-xhoWL0snnaYZ6QGzVWAgdQ==/base.apk
       x86_64: [status=verify] [reason=install] [primary-abi]
-        [location is /data/app/~~lRsX_SRb3ytl7ShlKYRl0w==/dev.togo.rider.offlinemap-E3E2mpytVfKmAPKIQ0_kOw==/oat/x86_64/base.odex]
+        [location is /data/app/~~YWBKHN_d4iHPML6Nb7f5hQ==/dev.togo.rider.offlinemap-xhoWL0snnaYZ6QGzVWAgdQ==/oat/x86_64/base.odex]
 
 Compiler stats:
   [dev.togo.rider.offlinemap]
-     base.apk - 979
+     base.apk - 1462

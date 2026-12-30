@@ -4,5 +4,5 @@ Status: ok
 LaunchState: UNKNOWN (0)
 Activity: com.google.android.permissioncontroller/com.android.permissioncontroller.permission.ui.GrantPermissionsActivity
 TotalTime: 0
-WaitTime: 6
+WaitTime: 5
 Complete
