@@ -1,2 +1,2 @@
-    versionCode=18380 minSdk=24 targetSdk=34
+    versionCode=18381 minSdk=24 targetSdk=34
     versionName=1.0

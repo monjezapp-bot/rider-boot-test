@@ -1,2 +1,2 @@
-target: https://togo-rider-dl.pages.dev/apk/18380/rider-18380.apk
-want: sha=6b5e252a4a53d5df7c0428f3eee29f931ae6aa07861ba7e3feee22cf5d1662f2 size=79904619
+target: https://togo-rider-dl.pages.dev/apk/18381/rider-18381.apk
+want: sha=89cda93713ba77497c236416f90d324e94d8fbcea6cae93985f90d8e84002ba6 size=79908715
