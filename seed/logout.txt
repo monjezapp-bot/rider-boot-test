@@ -1,1 +1,1 @@
-no logout control visible
+no end/logout control visible

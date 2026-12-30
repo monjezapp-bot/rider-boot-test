@@ -96,3 +96,10 @@ tap phone 540 914
 tap pass 540 1063
 login button: 540 1139
 capsule: 613 223
+tap phone 540 914
+tap pass 540 1063
+login button: 540 1166
+capsule: 613 223
+order row: 710 389
+NOTFOUND: nav button
+NOTFOUND: bell
