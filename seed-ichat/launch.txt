@@ -12,4 +12,4 @@ args: [-p, com.instinct.chat, -c, android.intent.category.LAUNCHER, 1]
 data="com.instinct.chat"
 data="android.intent.category.LAUNCHER"
 Events injected: 1
-## Network stats: elapsed time=56ms (0ms mobile, 0ms wifi, 56ms not connected)
+## Network stats: elapsed time=344ms (0ms mobile, 0ms wifi, 344ms not connected)

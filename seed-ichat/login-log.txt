@@ -1,81 +1,81 @@
-12-30 22:45:09.700  5449  5476 W TapAndPay: 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):7)
-12-30 22:45:09.700  5449  5476 W TapAndPay: 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
-12-30 22:45:09.717  5449  5476 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.auth.account.be.legacy.AuthCronService started execution. cause:5 exec_start_elapsed_seconds: 152 [CONTEXT service_id=218 ]
-12-30 22:45:10.246  3941  3969 D EGL_emulation: app_time_stats: avg=500.11ms min=499.75ms max=500.46ms count=3
-12-30 22:45:10.460  2849  6063 W libc    : Access denied finding property "persist.adb.tls_server.enable"
-12-30 22:45:10.461  2849  6063 W libc    : Access denied finding property "service.adb.tls.port"
-12-30 22:45:10.458  2849  2849 W binder:2849_9: type=1400 audit(0.0:74): avc:  denied  { read } for  name="u:object_r:system_adbd_prop:s0" dev="tmpfs" ino=292 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:system_adbd_prop:s0 tclass=file permissive=0 app=com.google.android.gms
-12-30 22:45:10.458  2849  2849 W binder:2849_9: type=1400 audit(0.0:75): avc:  denied  { read } for  name="u:object_r:adbd_prop:s0" dev="tmpfs" ino=60 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:adbd_prop:s0 tclass=file permissive=0 app=com.google.android.gms
-12-30 22:45:10.805  5449  5725 D TrafficStats: tagSocket(122) with statsTag=0x401, statsUid=10131
-12-30 22:45:11.361  5449  5568 W GLSUser : [AppCertManager] Exception while requesting key: 
-12-30 22:45:11.361  5449  5568 W GLSUser : java.util.concurrent.ExecutionException: avvw: Parse Proto Exception.
-12-30 22:45:11.361  5449  5568 W GLSUser : 	at dlnv.s(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
-12-30 22:45:11.361  5449  5568 W GLSUser : 	at dlnv.get(:com.google.android.gms@231818047@23.18.18 (190800-535401451):7)
-12-30 22:45:11.361  5449  5568 W GLSUser : 	at oub.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):78)
-12-30 22:45:11.361  5449  5568 W GLSUser : 	at otz.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
-12-30 22:45:11.361  5449  5568 W GLSUser : 	at otu.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
-12-30 22:45:11.361  5449  5568 W GLSUser : 	at otx.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
-12-30 22:45:11.361  5449  5568 W GLSUser : 	at lzq.call(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
-12-30 22:45:11.361  5449  5568 W GLSUser : 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
-12-30 22:45:11.361  5449  5568 W GLSUser : 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):7)
-12-30 22:45:11.361  5449  5568 W GLSUser : 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
-12-30 22:45:11.361  5449  5568 W GLSUser : Caused by: avvw: Parse Proto Exception.
-12-30 22:45:11.361  5449  5568 W GLSUser : 	at avwn.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):5)
-12-30 22:45:11.361  5449  5568 W GLSUser : 	at avxk.onSucceeded(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
-12-30 22:45:11.361  5449  5568 W GLSUser : 	at dzdb.k(:com.google.android.gms@231818047@23.18.18 (190800-535401451):13)
-12-30 22:45:11.361  5449  5568 W GLSUser : 	at dzha.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):47)
-12-30 22:45:11.361  5449  5568 W GLSUser : 	at dzha.h(:com.google.android.gms@231818047@23.18.18 (190800-535401451):45)
-12-30 22:45:11.361  5449  5568 W GLSUser : 	at dzfd.A(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-30 22:45:11.361  5449  5568 W GLSUser : 	at dzex.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
-12-30 22:45:11.361  5449  5568 W GLSUser : 	at dzcx.d(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
-12-30 22:45:11.361  5449  5568 W GLSUser : 	at dzcx.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
-12-30 22:45:11.361  5449  5568 W GLSUser : 	at dzcx.n(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
-12-30 22:45:11.361  5449  5568 W GLSUser : 	at avwn.h(:com.google.android.gms@231818047@23.18.18 (190800-535401451):7)
-12-30 22:45:11.361  5449  5568 W GLSUser : 	at avwn.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
-12-30 22:45:11.366  5449  5647 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.auth.account.be.legacy.AuthCronService finished executing. cause:5 result: 3 elapsed_millis: 1653 uptime_millis: 1653 exec_start_elapsed_seconds: 152 [CONTEXT service_id=218 ]
-12-30 22:45:12.262  3941  3969 D EGL_emulation: app_time_stats: avg=500.03ms min=499.70ms max=500.36ms count=2
-12-30 22:45:13.762  3941  3969 D EGL_emulation: app_time_stats: avg=499.91ms min=499.73ms max=500.04ms count=3
-12-30 22:45:15.762  3941  3969 D EGL_emulation: app_time_stats: avg=499.88ms min=499.56ms max=500.20ms count=2
-12-30 22:45:16.762  3941  3969 D EGL_emulation: app_time_stats: avg=500.07ms min=499.89ms max=500.25ms count=2
-12-30 22:45:18.058  6073  6073 W libc    : Access denied finding property "ro.product.name_for_attestation"
-12-30 22:45:18.059  6073  6073 W libc    : Access denied finding property "ro.product.brand_for_attestation"
-12-30 22:45:18.059  6073  6073 W libc    : Access denied finding property "ro.product.model_for_attestation"
-12-30 22:45:18.058  6073  6073 W main    : type=1400 audit(0.0:76): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
-12-30 22:45:18.058  6073  6073 W main    : type=1400 audit(0.0:77): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
-12-30 22:45:18.058  6073  6073 W main    : type=1400 audit(0.0:78): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
-12-30 22:45:18.262  3941  3969 D EGL_emulation: app_time_stats: avg=499.90ms min=499.63ms max=500.05ms count=3
-12-30 22:45:19.264  3941  3969 D EGL_emulation: app_time_stats: avg=500.92ms min=499.85ms max=502.00ms count=2
-12-30 22:45:20.087  6090  6090 W libc    : Access denied finding property "ro.product.name_for_attestation"
-12-30 22:45:20.088  6090  6090 W libc    : Access denied finding property "ro.product.brand_for_attestation"
-12-30 22:45:20.088  6090  6090 W libc    : Access denied finding property "ro.product.model_for_attestation"
-12-30 22:45:20.086  6090  6090 W main    : type=1400 audit(0.0:79): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
-12-30 22:45:20.086  6090  6090 W main    : type=1400 audit(0.0:80): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
-12-30 22:45:20.086  6090  6090 W main    : type=1400 audit(0.0:81): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
-12-30 22:45:20.401  1815  2593 W A       : Batch timed out; batchId=1 taskId=-1000006
-12-30 22:45:20.404   522  1995 D OomAdjuster: Not killing cached processes
-12-30 22:45:20.425  1815  5863 D t       : Starting download: https://www.gstatic.com/assistant/appintegration/models/1/662c5aa4617258c027708e2bb9323ead.binarypb
-12-30 22:45:20.425  1815  5863 V t       : Is http uri, downloading (uri: https://www.gstatic.com/assistant/appintegration/models/1/662c5aa4617258c027708e2bb9323ead.binarypb)
-12-30 22:45:20.425  1815  5866 D t       : Starting download: https://www.gstatic.com/assistant/appintegration/models/1/05a8f7c516a3ad6c26cc4161a3dd6ac6.binarypb
-12-30 22:45:20.425  1815  5866 V t       : Is http uri, downloading (uri: https://www.gstatic.com/assistant/appintegration/models/1/05a8f7c516a3ad6c26cc4161a3dd6ac6.binarypb)
-12-30 22:45:20.762  3941  3969 D EGL_emulation: app_time_stats: avg=499.24ms min=498.28ms max=500.14ms count=3
-12-30 22:45:20.796  1815  5865 D t       : Starting download: https://dl.google.com/assistant/nga/1/17d453d07f334b7d810f8e6e05dbd6001dc45eea.mddz
-12-30 22:45:20.796  1815  5865 V t       : Is http uri, downloading (uri: https://dl.google.com/assistant/nga/1/17d453d07f334b7d810f8e6e05dbd6001dc45eea.mddz)
-12-30 22:45:20.797  1815  5864 D t       : Starting download: https://dl.google.com/assistant/nga/1/4bce3720332aff95260f75ee29bbe97bd379e868.mddz
-12-30 22:45:20.797  1815  5864 V t       : Is http uri, downloading (uri: https://dl.google.com/assistant/nga/1/4bce3720332aff95260f75ee29bbe97bd379e868.mddz)
-12-30 22:45:21.352  1815  5867 D t       : Starting download: https://dl.google.com/assistant/nga/1/c11ffd9ddd4f0c6433a5cb07a437812b735fa547.mddz
-12-30 22:45:21.352  1815  5867 V t       : Is http uri, downloading (uri: https://dl.google.com/assistant/nga/1/c11ffd9ddd4f0c6433a5cb07a437812b735fa547.mddz)
-12-30 22:45:21.491  1815  5865 D t       : Starting download: https://dl.google.com/assistant/nga/1/1658155c551c182a9c9cbdff0bc6cd4293920bc3.mddz
-12-30 22:45:21.491  1815  5865 V t       : Is http uri, downloading (uri: https://dl.google.com/assistant/nga/1/1658155c551c182a9c9cbdff0bc6cd4293920bc3.mddz)
-12-30 22:45:21.505  1815  5864 D t       : Starting download: https://www.gstatic.com/federated_assistant/policy_config_federated_hotword-v610555528.binarypb
-12-30 22:45:21.505  1815  5864 V t       : Is http uri, downloading (uri: https://www.gstatic.com/federated_assistant/policy_config_federated_hotword-v610555528.binarypb)
-12-30 22:45:21.583  1815  5863 E d       : RuntimeException while executing runnable cb{com.google.apps.tiktok.tracing.ej@c8ea771} with executor MoreExecutors.directExecutor()
-12-30 22:45:21.583  1815  5863 E d       : java.lang.NullPointerException: Attempt to read from field 'java.lang.String com.google.android.libraries.mdi.download.ae.b' on a null object reference in method 'void com.google.android.libraries.mdi.download.h.bq.gH(java.lang.Object)'
-12-30 22:45:21.594  1815  5863 E d       : RuntimeException while executing runnable cb{com.google.apps.tiktok.tracing.ej@b9549ad} with executor MoreExecutors.directExecutor()
-12-30 22:45:21.594  1815  5863 E d       : java.lang.NullPointerException: Attempt to read from field 'java.lang.String com.google.android.libraries.mdi.download.ae.b' on a null object reference in method 'void com.google.android.libraries.mdi.download.h.bq.gH(java.lang.Object)'
-12-30 22:45:21.605  1815  2325 I HotwordModelPopulator: Updated file group for locale 'hotword_model_en-US_okhey' from location: https://www.gstatic.com/android-search/hotword/x_google/975058821313279e27b2c3f04de0beef/hotword.data. Download already finished.
-12-30 22:45:21.605  1815  2325 I HotwordModelPopulator: Updated file group for locale 'hotword_model_en-US_okhey' from location: https://www.gstatic.com/android-search/hotword/x_google/975058821313279e27b2c3f04de0beef/hotword.data. Download already finished.
-12-30 22:45:21.606  1815  2325 I HotwordModelPopulator: Updated file group for locale 'hotword_model_en-US_okhey' from location: https://www.gstatic.com/android-search/hotword/x_google/975058821313279e27b2c3f04de0beef/hotword.data. Download already finished.
-12-30 22:45:21.607  1815  2324 I HotwordModelPopulator: Updated file group for locale 'hotword_model_en-US_okhey' from location: https://www.gstatic.com/android-search/hotword/x_google/975058821313279e27b2c3f04de0beef/hotword.data. Download already finished.
-12-30 22:45:21.608  1815  2284 I HotwordModelPopulator: Updated file group for locale 'hotword_model_en-US_okhey' from location: https://www.gstatic.com/android-search/hotword/x_google/975058821313279e27b2c3f04de0beef/hotword.data. Download already finished.
-12-30 22:45:21.608  1815  2263 I HotwordModelPopulator: Updated file group for locale 'hotword_model_en-US_okhey' from location: https://www.gstatic.com/android-search/hotword/x_google/975058821313279e27b2c3f04de0beef/hotword.data. Download already finished.
+12-30 22:50:40.746  5430  5511 W PeoplePU: java.lang.IllegalArgumentException: Unknown component: ComponentInfo{com.google.android.syncadapters.contacts/com.google.android.syncadapters.contacts.ProxyGalProvider}
+12-30 22:50:40.746  5430  5511 W PeoplePU: 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3061)
+12-30 22:50:40.746  5430  5511 W PeoplePU: 	at android.os.Parcel.createException(Parcel.java:3041)
+12-30 22:50:40.746  5430  5511 W PeoplePU: 	at android.os.Parcel.readException(Parcel.java:3024)
+12-30 22:50:40.746  5430  5511 W PeoplePU: 	at android.os.Parcel.readException(Parcel.java:2966)
+12-30 22:50:40.746  5430  5511 W PeoplePU: 	at bvox.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+12-30 22:50:40.746  5430  5511 W PeoplePU: 	at buru.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-30 22:50:40.746  5430  5511 W PeoplePU: 	at com.google.android.gms.people.api.init.PeopleModuleInitIntentOperation.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):10)
+12-30 22:50:40.746  5430  5511 W PeoplePU: 	at zdm.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):7)
+12-30 22:50:40.746  5430  5511 W PeoplePU: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-30 22:50:40.746  5430  5511 W PeoplePU: 	at zhv.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-30 22:50:40.746  5430  5511 W PeoplePU: 	at hjm.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+12-30 22:50:40.746  5430  5511 W PeoplePU: 	at hjl.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):11)
+12-30 22:50:40.746  5430  5511 W PeoplePU: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-30 22:50:40.800  5430  5739 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[VisionBarcode.optional:231818100800],[MapsCoreDynamite.integ:264320701100800],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800],[MlkitBarcodeUi.optional:231818100000]
+12-30 22:50:40.805  5379  6025 W NetworkScheduler: java.lang.IllegalArgumentException: Only the following extra parameter types are supported: Integer, Long, Double, String, Boolean, and nested Bundles with the same restrictions.
+12-30 22:50:40.805  5379  6025 W NetworkScheduler: 	at awaz.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):10)
+12-30 22:50:40.805  5379  6025 W NetworkScheduler: 	at byui.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):44)
+12-30 22:50:40.805  5379  6025 W NetworkScheduler: 	at bytb.n(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+12-30 22:50:40.805  5379  6025 W NetworkScheduler: 	at bytb.u(:com.google.android.gms@231818047@23.18.18 (190800-535401451):20)
+12-30 22:50:40.805  5379  6025 W NetworkScheduler: 	at bytb.h(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+12-30 22:50:40.805  5379  6025 W NetworkScheduler: 	at byot.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):9)
+12-30 22:50:40.805  5379  6025 W NetworkScheduler: 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-30 22:50:40.805  5379  6025 W NetworkScheduler: 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
+12-30 22:50:40.805  5379  6025 W NetworkScheduler: 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-30 22:50:40.815  5430  5587 W GmsPipelineLogger: java.lang.NullPointerException
+12-30 22:50:40.815  5430  5587 W GmsPipelineLogger: 	at dhat.y(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-30 22:50:40.815  5430  5587 W GmsPipelineLogger: 	at avot.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-30 22:50:40.815  5430  5587 W GmsPipelineLogger: 	at avot.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-30 22:50:40.815  5430  5587 W GmsPipelineLogger: 	at avor.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-30 22:50:40.815  5430  5587 W GmsPipelineLogger: 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-30 22:50:40.815  5430  5587 W GmsPipelineLogger: 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):7)
+12-30 22:50:40.815  5430  5587 W GmsPipelineLogger: 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-30 22:50:40.843  5430  6067 I ChimeraConfigurator: Starting update, reason: 4 urgentFeatures: mlkit.barcode.ui:0
+12-30 22:50:40.882  5430  6067 I ChimeraConfigurator: Detected pending changes for urgent request: [mlkit.barcode.ui]. Pending module sets: container:2318189190800+mlkit.barcode.ui+vision.barcode,tflite_dynamite:2640104055100800+tflite_dynamite
+12-30 22:50:40.887  5430  6067 W ZappDownloader: No successful module downloads for requested features [mlkit.barcode.ui].
+12-30 22:50:40.887  5430  6067 I GmsDebugLogger: [30] [VisionBarcode.optional:231818100800],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitBarcodeUi.optional:231818100000]
+12-30 22:50:40.888  5430  6067 I GmsDebugLogger: [83] 1 [mlkit.barcode.ui]
+12-30 22:50:40.942  4017  4051 D EGL_emulation: app_time_stats: avg=500.05ms min=497.20ms max=502.91ms count=2
+12-30 22:50:41.006  5379  6069 I SemanticLocation: java.io.FileNotFoundException: /data/user/0/com.google.android.gms/files/model_bundle_metadata.pb: open failed: ENOENT (No such file or directory)
+12-30 22:50:41.006  5379  6069 I SemanticLocation: 	at bzxt.h(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+12-30 22:50:41.006  5379  6069 I SemanticLocation: 	at bzxd.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):9)
+12-30 22:50:41.006  5379  6069 I SemanticLocation: 	at bzxd.<init>(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-30 22:50:41.006  5379  6069 I SemanticLocation: 	at cadn.j(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-30 22:50:41.006  5379  6069 I SemanticLocation: 	at cadn.h(:com.google.android.gms@231818047@23.18.18 (190800-535401451):36)
+12-30 22:50:41.006  5379  6069 I SemanticLocation: 	at cadn.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-30 22:50:41.006  5379  6069 I SemanticLocation: 	at com.google.android.gms.semanticlocation.service.SemanticLocationChimeraService.k(:com.google.android.gms@231818047@23.18.18 (190800-535401451):9)
+12-30 22:50:41.006  5379  6069 I SemanticLocation: 	at com.google.android.gms.semanticlocation.service.SemanticLocationChimeraService.h(:com.google.android.gms@231818047@23.18.18 (190800-535401451):17)
+12-30 22:50:41.006  5379  6069 I SemanticLocation: 	at cacs.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):68)
+12-30 22:50:41.006  5379  6069 I SemanticLocation: 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-30 22:50:41.006  5379  6069 I SemanticLocation: 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):7)
+12-30 22:50:41.006  5379  6069 I SemanticLocation: 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-30 22:50:41.006  5379  6069 I SemanticLocation: Caused by: android.system.ErrnoException: open failed: ENOENT (No such file or directory)
+12-30 22:50:41.028  2881  6061 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-30 22:50:41.028  2881  6061 W libc    : Access denied finding property "service.adb.tls.port"
+12-30 22:50:41.029  5379  6069 I SemanticLocation: java.io.FileNotFoundException: /data/user/0/com.google.android.gms/files/model_bundle_metadata.pb: open failed: ENOENT (No such file or directory)
+12-30 22:50:41.029  5379  6069 I SemanticLocation: 	at bzxt.h(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+12-30 22:50:41.029  5379  6069 I SemanticLocation: 	at bzxd.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):9)
+12-30 22:50:41.029  5379  6069 I SemanticLocation: 	at cadb.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-30 22:50:41.029  5379  6069 I SemanticLocation: 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-30 22:50:41.029  5379  6069 I SemanticLocation: 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
+12-30 22:50:41.029  5379  6069 I SemanticLocation: 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-30 22:50:41.029  5379  6069 I SemanticLocation: Caused by: android.system.ErrnoException: open failed: ENOENT (No such file or directory)
+12-30 22:50:41.025  2881  2881 W IntentService[D: type=1400 audit(0.0:75): avc:  denied  { read } for  name="u:object_r:system_adbd_prop:s0" dev="tmpfs" ino=292 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:system_adbd_prop:s0 tclass=file permissive=0 app=com.google.android.gms
+12-30 22:50:41.025  2881  2881 W IntentService[D: type=1400 audit(0.0:76): avc:  denied  { read } for  name="u:object_r:adbd_prop:s0" dev="tmpfs" ino=60 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:adbd_prop:s0 tclass=file permissive=0 app=com.google.android.gms
+12-30 22:50:41.144  5430  6049 I ChimeraConfigurator: Detected pending changes for urgent request: [tflite_dynamite]. Pending module sets: container:2318189190800,tflite_dynamite:2640104055100800+tflite_dynamite
+12-30 22:50:41.173  5430  6049 I GmsDebugLogger: [30] [TfliteDynamiteDynamite.integ:264010405100800]
+12-30 22:50:41.209  5430  6049 I ChimeraConfigurator: Detected pending changes for urgent request: [vision.ocr]. Pending module sets: container:2318189190800+mlkit.ocr.common,tflite_dynamite:2640104055100800+tflite_dynamite,vision_ocr:2316024025100000+vision.ocr
+12-30 22:50:41.223  5430  6049 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-30 22:50:41.490   525   551 I CredManSysServiceImpl: CredentialManagerServiceImpl constructed for: com.google.android.gms/.auth.api.credentials.credman.service.PasswordAndPasskeyService
+12-30 22:50:41.490   525   551 I CredManSysServiceImpl: newServiceInfoLocked, mInfo null, com.google.android.gms/com.google.android.gms.auth.api.credentials.credman.service.PasswordAndPasskeyService
+12-30 22:50:41.510  6111  6111 W libc    : Access denied finding property "ro.product.name_for_attestation"
+12-30 22:50:41.510  6111  6111 W libc    : Access denied finding property "ro.product.brand_for_attestation"
+12-30 22:50:41.510  6111  6111 W libc    : Access denied finding property "ro.product.model_for_attestation"
+12-30 22:50:41.509  6111  6111 W main    : type=1400 audit(0.0:77): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+12-30 22:50:41.509  6111  6111 W main    : type=1400 audit(0.0:78): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+12-30 22:50:41.509  6111  6111 W main    : type=1400 audit(0.0:79): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+12-30 22:50:41.875  5379  6066 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package: flg=0x45000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+12-30 22:50:42.441  4017  4051 D EGL_emulation: app_time_stats: avg=499.67ms min=498.30ms max=501.12ms count=3
+12-30 22:50:43.450  4017  4051 D EGL_emulation: app_time_stats: avg=504.32ms min=502.20ms max=506.44ms count=2
 device_net_ok=200
