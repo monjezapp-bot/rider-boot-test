@@ -206,3 +206,11 @@ nav fab: 828 1877
 dismiss dialog: 726 1424
 overview control: 540 234 try=1
 NOTFOUND: bell
+tap phone 540 914
+tap pass 540 1063
+login button: 540 1139
+capsule: 613 223
+nav fab: 828 1877
+dismiss dialog: 726 1424
+overview control: 980 1733 try=1
+NOTFOUND: bell

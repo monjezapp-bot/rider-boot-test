@@ -1,7 +1,7 @@
 + echo '--- ui-17 (after back, out of nav) ---'
 --- ui-17 (after back, out of nav) ---
-+ grep -o 'text="[^"]*"' seed/ui-17.xml
 + head -40
++ grep -o 'text="[^"]*"' seed/ui-17.xml
 text=""
 text=""
 text=""
