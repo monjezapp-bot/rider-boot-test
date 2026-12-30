@@ -1,0 +1,60 @@
+12-30 23:44:42.162  4295  5268 V cevx    : Is http uri, downloading (uri: https://c.tenor.com/ZtRi_xa1AP8AAAAk/tenor.gif)
+12-30 23:44:42.214  4295  5041 D cevx    : Starting download: https://c.tenor.com/b6PLDyupHEUAAAAk/tenor.gif
+12-30 23:44:42.214  4295  5041 V cevx    : Is http uri, downloading (uri: https://c.tenor.com/b6PLDyupHEUAAAAk/tenor.gif)
+12-30 23:44:42.224  4295  5268 D cevx    : Starting download: https://c.tenor.com/3uBh90FqG7oAAAAk/tenor.gif
+12-30 23:44:42.224  4295  5268 V cevx    : Is http uri, downloading (uri: https://c.tenor.com/3uBh90FqG7oAAAAk/tenor.gif)
+12-30 23:44:42.278  4295  4423 D cevx    : Starting download: https://c.tenor.com/We73MM_m-VwAAAAk/tenor.gif
+12-30 23:44:42.278  4295  4423 V cevx    : Is http uri, downloading (uri: https://c.tenor.com/We73MM_m-VwAAAAk/tenor.gif)
+12-30 23:44:42.289  4295  5268 D cevx    : Starting download: https://c.tenor.com/3t2SPYOflNkAAAAk/tenor.gif
+12-30 23:44:42.289  4295  5268 V cevx    : Is http uri, downloading (uri: https://c.tenor.com/3t2SPYOflNkAAAAk/tenor.gif)
+12-30 23:44:42.350  4295  5041 D cevx    : Starting download: https://c.tenor.com/m_-VJ2iNpsEAAAAk/tenor.gif
+12-30 23:44:42.350  4295  5041 V cevx    : Is http uri, downloading (uri: https://c.tenor.com/m_-VJ2iNpsEAAAAk/tenor.gif)
+12-30 23:44:42.350  4295  4423 D cevx    : Starting download: https://c.tenor.com/NoiUGjNEHpkAAAAk/tenor.gif
+12-30 23:44:42.350  4295  4423 V cevx    : Is http uri, downloading (uri: https://c.tenor.com/NoiUGjNEHpkAAAAk/tenor.gif)
+12-30 23:44:42.365  4295  5268 D cevx    : Starting download: https://c.tenor.com/u98K_QYTASYAAAAk/tenor.gif
+12-30 23:44:42.366  4295  5268 V cevx    : Is http uri, downloading (uri: https://c.tenor.com/u98K_QYTASYAAAAk/tenor.gif)
+12-30 23:44:42.373  5424  5448 I NearbySharing: Stopping scanning because Bluetooth is disabled. [CONTEXT service_id=194 ]
+12-30 23:44:42.373  5424  5448 I NearbySharing: Stopping Fast Init advertisement because Bluetooth is off. [CONTEXT service_id=194 ]
+12-30 23:44:42.373  5424  5448 I NearbySharing: Stopping advertising because Bluetooth is disabled. [CONTEXT service_id=194 ]
+12-30 23:44:42.376  5424  5448 I NearbySharing: Stopping FastInitiation scanning because Bluetooth is disabled. [CONTEXT service_id=194 ]
+12-30 23:44:42.376  5424  5448 I NearbySharing: Stopping scanning because Bluetooth is disabled. [CONTEXT service_id=194 ]
+12-30 23:44:42.377  5424  5448 I NearbySharing: Stopping Fast Init advertisement because Bluetooth is off. [CONTEXT service_id=194 ]
+12-30 23:44:42.377  5424  5448 I NearbySharing: Stopping advertising because Bluetooth is disabled. [CONTEXT service_id=194 ]
+12-30 23:44:42.377  5424  5448 I NearbySharing: Stopping FastInitiation scanning because Bluetooth is disabled. [CONTEXT service_id=194 ]
+12-30 23:44:42.378  5424  5448 I NearbySharing: Stopping scanning because Nearby Sharing is disabled. [CONTEXT service_id=194 ]
+12-30 23:44:42.379  5424  5448 I NearbySharing: Stopping Fast Init advertisement because we're not scanning in the foreground. [CONTEXT service_id=194 ]
+12-30 23:44:42.379  5424  5448 I NearbySharing: Stopping advertising because Nearby Sharing is disabled. [CONTEXT service_id=194 ]
+12-30 23:44:42.404  4295  5041 D cevx    : Starting download: https://c.tenor.com/7pnKXGSif10AAAAk/tenor.gif
+12-30 23:44:42.404  4295  5041 V cevx    : Is http uri, downloading (uri: https://c.tenor.com/7pnKXGSif10AAAAk/tenor.gif)
+12-30 23:44:42.417  4295  4423 D cevx    : Starting download: https://c.tenor.com/fG_pEVJsTBwAAAAk/tenor.gif
+12-30 23:44:42.417  4295  4423 V cevx    : Is http uri, downloading (uri: https://c.tenor.com/fG_pEVJsTBwAAAAk/tenor.gif)
+12-30 23:44:42.456  4295  5268 D cevx    : Starting download: https://c.tenor.com/ON2O4bCmmw0AAAAk/tenor.gif
+12-30 23:44:42.456  4295  5268 V cevx    : Is http uri, downloading (uri: https://c.tenor.com/ON2O4bCmmw0AAAAk/tenor.gif)
+12-30 23:44:42.478  4295  5041 D cevx    : Starting download: https://c.tenor.com/KwS2Nqujq24AAAAk/tenor.gif
+12-30 23:44:42.478  4295  5041 V cevx    : Is http uri, downloading (uri: https://c.tenor.com/KwS2Nqujq24AAAAk/tenor.gif)
+12-30 23:44:42.484  4295  5268 D cevx    : Starting download: https://c.tenor.com/otARhx4xzYUAAAAk/tenor.gif
+12-30 23:44:42.485  4295  5268 V cevx    : Is http uri, downloading (uri: https://c.tenor.com/otARhx4xzYUAAAAk/tenor.gif)
+12-30 23:44:42.489  5424  5448 I NearbySharing: Stopping advertising because Nearby Sharing is disabled. [CONTEXT service_id=194 ]
+12-30 23:44:42.500  4295  4423 D cevx    : Starting download: https://c.tenor.com/a9U6guWv_FgAAAAk/tenor.gif
+12-30 23:44:42.500  4295  4423 V cevx    : Is http uri, downloading (uri: https://c.tenor.com/a9U6guWv_FgAAAAk/tenor.gif)
+12-30 23:44:42.517  4295  5268 D cevx    : Starting download: https://c.tenor.com/GJAajofK7K8AAAAk/tenor.gif
+12-30 23:44:42.517  4295  5268 V cevx    : Is http uri, downloading (uri: https://c.tenor.com/GJAajofK7K8AAAAk/tenor.gif)
+12-30 23:44:42.533  4295  4423 D cevx    : Starting download: https://c.tenor.com/KUESPZXuhioAAAAk/tenor.gif
+12-30 23:44:42.533  4295  4423 V cevx    : Is http uri, downloading (uri: https://c.tenor.com/KUESPZXuhioAAAAk/tenor.gif)
+12-30 23:44:42.546  4295  5268 D cevx    : Starting download: https://c.tenor.com/q867zrAboHgAAAAk/tenor.gif
+12-30 23:44:42.546  4295  5268 V cevx    : Is http uri, downloading (uri: https://c.tenor.com/q867zrAboHgAAAAk/tenor.gif)
+12-30 23:44:42.561  4295  5041 D cevx    : Starting download: https://c.tenor.com/n5nh76V0D1YAAAAk/tenor.gif
+12-30 23:44:42.561  4295  5041 V cevx    : Is http uri, downloading (uri: https://c.tenor.com/n5nh76V0D1YAAAAk/tenor.gif)
+12-30 23:44:42.564  4295  4423 D cevx    : Starting download: https://c.tenor.com/UHf1-MPWv2MAAAAk/tenor.gif
+12-30 23:44:42.564  4295  4423 V cevx    : Is http uri, downloading (uri: https://c.tenor.com/UHf1-MPWv2MAAAAk/tenor.gif)
+12-30 23:44:42.582  4295  5268 D cevx    : Starting download: https://c.tenor.com/5UTlNjb9_vcAAAAk/tenor.gif
+12-30 23:44:42.582  4295  5268 V cevx    : Is http uri, downloading (uri: https://c.tenor.com/5UTlNjb9_vcAAAAk/tenor.gif)
+12-30 23:44:42.599  4295  4423 D cevx    : Starting download: https://c.tenor.com/Q_Tl-Y-k7wUAAAAk/tenor.gif
+12-30 23:44:42.599  4295  4423 V cevx    : Is http uri, downloading (uri: https://c.tenor.com/Q_Tl-Y-k7wUAAAAk/tenor.gif)
+12-30 23:44:42.619  5424  5448 I NearbySharing: Stopping scanning because Nearby Sharing is disabled. [CONTEXT service_id=194 ]
+12-30 23:44:42.619  4295  5268 D cevx    : Starting download: https://c.tenor.com/2g0-cIvsBdkAAAAk/tenor.gif
+12-30 23:44:42.619  4295  5268 V cevx    : Is http uri, downloading (uri: https://c.tenor.com/2g0-cIvsBdkAAAAk/tenor.gif)
+12-30 23:44:42.619  5424  5448 I NearbySharing: Stopping Fast Init advertisement because we're not scanning in the foreground. [CONTEXT service_id=194 ]
+12-30 23:44:42.620  5424  5448 I NearbySharing: Stopping advertising because Nearby Sharing is disabled. [CONTEXT service_id=194 ]
+12-30 23:44:42.630  4295  4423 D cevx    : Starting download: https://c.tenor.com/_aEbLQKkOBAAAAAk/tenor.gif
+12-30 23:44:42.630  4295  4423 V cevx    : Is http uri, downloading (uri: https://c.tenor.com/_aEbLQKkOBAAAAAk/tenor.gif)
