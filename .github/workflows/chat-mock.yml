@@ -29,13 +29,38 @@ jobs:
           emulator-boot-timeout: 900
           emulator-options: -no-snapshot -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none
           script: bash mock.sh
+      - name: Write agent-test proof
+        if: always()
+        run: |
+          SHA=$(sed -n 's/.*sha=\([0-9a-f]\{64\}\).*/\1/p' seed/apk-sha.txt 2>/dev/null | head -1)
+          VC=$(sed -n 's/.*versionCode=\([0-9]\{1,\}\).*/\1/p' seed/version.txt 2>/dev/null | head -1)
+          FATAL=$(tr -dc '0-9' < seed/fatal-count.txt 2>/dev/null | head -c 6)
+          DONE=$(tr -d '\n' < seed/DONE.txt 2>/dev/null)
+          [ -z "$SHA" ] && SHA=unknown
+          RESULT=fail
+          if [ "$SHA" != unknown ] && [ "$DONE" = "DONE" ] && [ "${FATAL:-x}" = "0" ]; then RESULT=pass; fi
+          mkdir -p proof
+          SHA="$SHA" VC="$VC" FATAL="$FATAL" RESULT="$RESULT" python3 - > "proof/agents-$SHA.json" <<'PY'
+          import json, os, datetime
+          print(json.dumps({
+            "versionCode": int(os.environ["VC"]) if os.environ.get("VC") else None,
+            "sha256": os.environ["SHA"],
+            "run_id": os.environ.get("GITHUB_RUN_ID"),
+            "workflow": "chat-mock",
+            "repo": os.environ.get("GITHUB_REPOSITORY"),
+            "result": os.environ["RESULT"],
+            "fatal_count": int(os.environ["FATAL"]) if os.environ.get("FATAL") else None,
+            "finished_at": datetime.datetime.utcnow().isoformat() + "Z",
+          }, indent=1))
+          PY
+          cat "proof/agents-$SHA.json"
       - name: Commit results
         if: always()
         run: |
           git config user.name "boot-bot"
           git config user.email "boot-bot@boot-bot.invalid"
           git pull --rebase origin main || git rebase --abort || true
-          git add -A seed
+          git add -A seed proof
           git commit -m "chat mock ${{ github.run_id }}" || echo nothing-to-commit
           for i in 1 2 3 4; do
             git push && break
