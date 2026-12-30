@@ -3,8 +3,12 @@
 mkdir -p seed
 set -x
 PKG=com.instinct.chat.test
-APK=https://togo-rider-dl.pages.dev/apk/ichat/instinct-chat-test-0.1.72.apk
-WANT_SHA=c2d5eed5b55df027d157b42ea0cd128541524f86720003db25a3e4561f4f98d9
+APK_INFO=https://togo-rider-dl.pages.dev/apk/ichat/latest-test.json
+curl -fsSL -m 30 -o /tmp/target.json "$APK_INFO?cb=$(date +%s%N)" || true
+APK=$(python3 -c "import json;print(json.load(open('/tmp/target.json'))['apk'])" 2>/dev/null)
+WANT_SHA=$(python3 -c "import json;print(json.load(open('/tmp/target.json'))['sha256'])" 2>/dev/null)
+if [ -z "$APK" ] || [ -z "$WANT_SHA" ]; then echo "TARGET JSON MISSING" | tee seed/APK-BAD.txt; exit 1; fi
+echo "target=$APK sha=$WANT_SHA" | tee seed/target.txt
 BASE=http://10.0.2.2:8787
 
 curl -fL --retry 3 -o app.apk "$APK" || true
