@@ -1,2 +1,1 @@
-  mCurrentFocus=null
-  mCurrentFocus=Window{434bd66 u0 Application Not Responding: com.google.android.apps.nexuslauncher}
+  mCurrentFocus=Window{2ae5395 u0 com.instinct.chat/com.instinct.chat.ChatActivity}
