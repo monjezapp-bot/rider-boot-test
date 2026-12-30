@@ -1,0 +1,4 @@
+{"event": "start", "port": 8787, "scenario": "scenario.json", "messages": 27, "events": 3, "ts": "2026-12-30T01:20:26"}
+{"method": "GET", "path": "/api/login", "query": "", "auth": "", "ts": "2026-12-30T01:20:28"}
+{"event": "inject", "at_s": 70, "ids": ["301"], "ts": "2026-12-30T01:21:37"}
+{"event": "inject", "at_s": 130, "ids": ["302"], "ts": "2026-12-30T01:22:37"}
