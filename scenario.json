@@ -1,0 +1,250 @@
+{
+ "conversations": [
+  {
+   "id": 1,
+   "title": "سارة",
+   "last_body": "وصلت البوابة",
+   "last_at": "2026-12-30T00:16:00Z",
+   "unread": 3
+  }
+ ],
+ "messages": [
+  {
+   "id": "101",
+   "sender": "sara",
+   "body": "أهلاً يا طارق، الطلب وصل ولا لسه؟",
+   "kind": "text",
+   "created_at": "2026-12-30T00:10:00Z",
+   "sender_label": "سارة"
+  },
+  {
+   "id": "102",
+   "sender": "tarek",
+   "body": "وصل خلاص، جاي في الطريق",
+   "kind": "text",
+   "created_at": "2026-12-30T00:11:00Z"
+  },
+  {
+   "id": "103",
+   "sender": "sara",
+   "body": "تمام، استنى عليا عند البوابة",
+   "kind": "text",
+   "created_at": "2026-12-30T00:12:00Z",
+   "sender_label": "سارة"
+  },
+  {
+   "id": "104",
+   "sender": "sara",
+   "body": "",
+   "kind": "voice",
+   "created_at": "2026-12-30T00:13:00Z",
+   "sender_label": "سارة",
+   "duration_sec": 7
+  },
+  {
+   "id": "105",
+   "sender": "tarek",
+   "body": "سمعت الرسالة، هبدأ أتحرك",
+   "kind": "text",
+   "created_at": "2026-12-30T00:14:00Z"
+  },
+  {
+   "id": "106",
+   "sender": "sara",
+   "body": "",
+   "kind": "image",
+   "created_at": "2026-12-30T00:15:00Z",
+   "sender_label": "سارة"
+  },
+  {
+   "id": "107",
+   "sender": "tarek",
+   "body": "وصلت البوابة",
+   "kind": "text",
+   "created_at": "2026-12-30T00:16:00Z"
+  },
+  {
+   "id": "200",
+   "sender": "tarek",
+   "body": "رسالة 1 في المحادثة التجريبية",
+   "kind": "text",
+   "created_at": "2026-12-30T00:30:00Z"
+  },
+  {
+   "id": "201",
+   "sender": "sara",
+   "body": "رسالة 2 في المحادثة التجريبية",
+   "kind": "text",
+   "created_at": "2026-12-30T00:31:00Z"
+  },
+  {
+   "id": "202",
+   "sender": "tarek",
+   "body": "رسالة 3 في المحادثة التجريبية",
+   "kind": "text",
+   "created_at": "2026-12-30T00:32:00Z"
+  },
+  {
+   "id": "203",
+   "sender": "sara",
+   "body": "رسالة 4 في المحادثة التجريبية",
+   "kind": "text",
+   "created_at": "2026-12-30T00:33:00Z"
+  },
+  {
+   "id": "204",
+   "sender": "tarek",
+   "body": "رسالة 5 في المحادثة التجريبية",
+   "kind": "text",
+   "created_at": "2026-12-30T00:34:00Z"
+  },
+  {
+   "id": "205",
+   "sender": "sara",
+   "body": "رسالة 6 في المحادثة التجريبية",
+   "kind": "text",
+   "created_at": "2026-12-30T00:35:00Z"
+  },
+  {
+   "id": "206",
+   "sender": "tarek",
+   "body": "رسالة 7 في المحادثة التجريبية",
+   "kind": "text",
+   "created_at": "2026-12-30T00:36:00Z"
+  },
+  {
+   "id": "207",
+   "sender": "sara",
+   "body": "رسالة 8 في المحادثة التجريبية",
+   "kind": "text",
+   "created_at": "2026-12-30T00:37:00Z"
+  },
+  {
+   "id": "208",
+   "sender": "tarek",
+   "body": "رسالة 9 في المحادثة التجريبية",
+   "kind": "text",
+   "created_at": "2026-12-30T00:38:00Z"
+  },
+  {
+   "id": "209",
+   "sender": "sara",
+   "body": "رسالة 10 في المحادثة التجريبية",
+   "kind": "text",
+   "created_at": "2026-12-30T00:39:00Z"
+  },
+  {
+   "id": "210",
+   "sender": "tarek",
+   "body": "رسالة 11 في المحادثة التجريبية",
+   "kind": "text",
+   "created_at": "2026-12-30T00:40:00Z"
+  },
+  {
+   "id": "211",
+   "sender": "sara",
+   "body": "رسالة 12 في المحادثة التجريبية",
+   "kind": "text",
+   "created_at": "2026-12-30T00:41:00Z"
+  },
+  {
+   "id": "212",
+   "sender": "tarek",
+   "body": "رسالة 13 في المحادثة التجريبية",
+   "kind": "text",
+   "created_at": "2026-12-30T00:42:00Z"
+  },
+  {
+   "id": "213",
+   "sender": "sara",
+   "body": "رسالة 14 في المحادثة التجريبية",
+   "kind": "text",
+   "created_at": "2026-12-30T00:43:00Z"
+  },
+  {
+   "id": "214",
+   "sender": "tarek",
+   "body": "رسالة 15 في المحادثة التجريبية",
+   "kind": "text",
+   "created_at": "2026-12-30T00:44:00Z"
+  },
+  {
+   "id": "215",
+   "sender": "sara",
+   "body": "رسالة 16 في المحادثة التجريبية",
+   "kind": "text",
+   "created_at": "2026-12-30T00:45:00Z"
+  },
+  {
+   "id": "216",
+   "sender": "tarek",
+   "body": "رسالة 17 في المحادثة التجريبية",
+   "kind": "text",
+   "created_at": "2026-12-30T00:46:00Z"
+  },
+  {
+   "id": "217",
+   "sender": "sara",
+   "body": "رسالة 18 في المحادثة التجريبية",
+   "kind": "text",
+   "created_at": "2026-12-30T00:47:00Z"
+  },
+  {
+   "id": "218",
+   "sender": "tarek",
+   "body": "رسالة 19 في المحادثة التجريبية",
+   "kind": "text",
+   "created_at": "2026-12-30T00:48:00Z"
+  },
+  {
+   "id": "219",
+   "sender": "sara",
+   "body": "رسالة 20 في المحادثة التجريبية",
+   "kind": "text",
+   "created_at": "2026-12-30T00:49:00Z"
+  }
+ ],
+ "events": [
+  {
+   "at_s": 15,
+   "messages": [
+    {
+     "id": "301",
+     "sender": "sara",
+     "sender_label": "سارة",
+     "body": "رسالة جديدة وصلت وانت واقف في الآخر",
+     "kind": "text",
+     "created_at": "2026-12-30T00:50:00Z"
+    }
+   ]
+  },
+  {
+   "at_s": 40,
+   "messages": [
+    {
+     "id": "302",
+     "sender": "sara",
+     "sender_label": "سارة",
+     "body": "",
+     "kind": "image",
+     "created_at": "2026-12-30T00:51:00Z"
+    }
+   ]
+  },
+  {
+   "at_s": 70,
+   "messages": [
+    {
+     "id": "303",
+     "sender": "sara",
+     "sender_label": "سارة",
+     "body": "",
+     "kind": "voice",
+     "duration_sec": 12,
+     "created_at": "2026-12-30T00:52:00Z"
+    }
+   ]
+  }
+ ],
+ "delay_s": 0.0
+}
