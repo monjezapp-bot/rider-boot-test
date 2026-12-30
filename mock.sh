@@ -13,30 +13,33 @@ cat seed/install.txt || true
 adb shell dumpsys package $PKG | grep -E 'versionName|versionCode' | head -3 | tee seed/version.txt || true
 adb shell pm grant $PKG android.permission.POST_NOTIFICATIONS || true
 adb shell settings put global hide_error_dialogs 1 || true
-adb root || true
-sleep 6
-UID_APP=$(adb shell stat -c %u /data/data/$PKG 2>/dev/null | tr -d '\r')
-echo "uid=$UID_APP" | tee seed/uid.txt || true
 
-# token the login would set, so the app skips the login screen
+# session + server base, written through run-as (the build is debuggable; no adb root)
 adb shell am force-stop $PKG || true
-adb shell mkdir -p /data/data/$PKG/shared_prefs || true
 cat > /tmp/ic.xml <<'XML'
 <?xml version='1.0' encoding='utf-8' standalone='yes' ?>
 <map>
 <string name="token">seed-token-local</string>
 </map>
 XML
-adb push /tmp/ic.xml /data/data/$PKG/shared_prefs/ic.xml || true
-adb shell chown "$UID_APP:$UID_APP" /data/data/$PKG/shared_prefs/ic.xml || true
-adb shell chmod 660 /data/data/$PKG/shared_prefs/ic.xml || true
+cat > /tmp/ic_test.xml <<'XML'
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+<string name="base">http://10.0.2.2:8787</string>
+</map>
+XML
+adb push /tmp/ic.xml /data/local/tmp/ic.xml || true
+adb push /tmp/ic_test.xml /data/local/tmp/ic_test.xml || true
+adb shell "run-as $PKG sh -c 'mkdir -p shared_prefs; cat /data/local/tmp/ic.xml > shared_prefs/ic.xml; cat /data/local/tmp/ic_test.xml > shared_prefs/ic_test.xml; ls -la shared_prefs'" | tee seed/prefs.txt || true
+echo "prefs done" > seed/step-prefs.txt
 
 # local mock backend on the runner host, reachable from the emulator at 10.0.2.2
 rm -f seed/server.log
 SCENARIO=scenario.json LOG=seed/server.log PORT=8787 nohup python3 mock_server.py > seed/server.out 2>&1 &
 SRV=$!
 sleep 2
-curl -sS -m 5 "$BASE/api/login" | tee seed/server-ping.txt || true
+curl -sS -m 5 "http://127.0.0.1:8787/api/login" | tee seed/server-ping.txt || true
+adb shell "curl -sS -m 5 http://10.0.2.2:8787/api/login 2>/dev/null || echo NO_CURL_ON_DEVICE" | tee seed/device-ping.txt || true
 
 dump() { adb shell uiautomator dump /sdcard/ui.xml >/dev/null 2>&1; adb pull /sdcard/ui.xml "seed/ui-$1.xml" >/dev/null 2>&1; }
 
@@ -91,7 +94,7 @@ adb logcat -c || true
 adb shell am force-stop com.google.android.apps.nexuslauncher || true
 adb shell input keyevent 4 || true
 sleep 2
-adb shell am start -W -n $PKG/com.instinct.chat.ListActivity --es base "$BASE" > seed/01-launch.txt 2>&1 || true
+adb shell am start -W -n $PKG/com.instinct.chat.ListActivity > seed/01-launch.txt 2>&1 || true
 cat seed/01-launch.txt || true
 sleep 8
 dismiss_anr || true
