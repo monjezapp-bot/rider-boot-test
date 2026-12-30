@@ -1,2 +1,2 @@
-    versionCode=75 minSdk=23 targetSdk=34
-    versionName=0.1.74-test
+    versionCode=76 minSdk=23 targetSdk=34
+    versionName=0.1.75-test
