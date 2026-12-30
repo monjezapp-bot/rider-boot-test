@@ -1,30 +1,13 @@
-12-30 00:39:13.555  4287  4436 E ctbc    : java.lang.NullPointerException: Attempt to read from field 'java.lang.String cayk.b' on a null object reference in method 'void ccdw.b(java.lang.Object)'
-12-30 00:39:13.555  4287  4436 E ctbc    : java.lang.NullPointerException: Attempt to read from field 'java.lang.String cayk.b' on a null object reference in method 'void ccdw.b(java.lang.Object)'
-12-30 00:39:13.555  4287  4436 E ctbc    : java.lang.NullPointerException: Attempt to read from field 'java.lang.String cayk.b' on a null object reference in method 'void ccdw.b(java.lang.Object)'
-12-30 00:39:13.555  4287  4436 E ctbc    : java.lang.NullPointerException: Attempt to read from field 'java.lang.String cayk.b' on a null object reference in method 'void ccdw.b(java.lang.Object)'
-12-30 00:39:13.555  4287  4436 E ctbc    : java.lang.NullPointerException: Attempt to read from field 'java.lang.String cayk.b' on a null object reference in method 'void ccdw.b(java.lang.Object)'
-12-30 00:39:24.964  1400  3179 W TapAndPay: java.lang.NullPointerException: NfcAdapter is null
-12-30 00:39:27.056  5431  5462 W GmsPipelineLogger: java.lang.NullPointerException
-12-30 00:39:32.766  5431  5473 E dlpn    : java.lang.NullPointerException: Attempt to get length of null array
-12-30 00:39:33.771  4287  4441 E ctbc    : java.lang.NullPointerException: Attempt to read from field 'java.lang.String cayk.b' on a null object reference in method 'void ccdw.b(java.lang.Object)'
-12-30 00:39:33.771  4287  4441 E ctbc    : java.lang.NullPointerException: Attempt to read from field 'java.lang.String cayk.b' on a null object reference in method 'void ccdw.b(java.lang.Object)'
-12-30 00:39:33.772  4287  4441 E ctbc    : java.lang.NullPointerException: Attempt to read from field 'java.lang.String cayk.b' on a null object reference in method 'void ccdw.b(java.lang.Object)'
-12-30 00:39:33.772  4287  4441 E ctbc    : java.lang.NullPointerException: Attempt to read from field 'java.lang.String cayk.b' on a null object reference in method 'void ccdw.b(java.lang.Object)'
-12-30 00:39:33.772  4287  4441 E ctbc    : java.lang.NullPointerException: Attempt to read from field 'java.lang.String cayk.b' on a null object reference in method 'void ccdw.b(java.lang.Object)'
-12-30 00:39:33.772  4287  4441 E ctbc    : java.lang.NullPointerException: Attempt to read from field 'java.lang.String cayk.b' on a null object reference in method 'void ccdw.b(java.lang.Object)'
-12-30 00:39:33.772  4287  4441 E ctbc    : java.lang.NullPointerException: Attempt to read from field 'java.lang.String cayk.b' on a null object reference in method 'void ccdw.b(java.lang.Object)'
-12-30 00:39:34.916  5431  5811 W TapAndPay: java.lang.NullPointerException: NfcAdapter is null
-12-30 00:39:40.957  4287  4440 E ctbc    : java.lang.NullPointerException: Attempt to read from field 'java.lang.String cayk.b' on a null object reference in method 'void ccdw.b(java.lang.Object)'
-12-30 00:39:40.958  4287  4440 E ctbc    : java.lang.NullPointerException: Attempt to read from field 'java.lang.String cayk.b' on a null object reference in method 'void ccdw.b(java.lang.Object)'
-12-30 00:39:40.959  4287  4440 E ctbc    : java.lang.NullPointerException: Attempt to read from field 'java.lang.String cayk.b' on a null object reference in method 'void ccdw.b(java.lang.Object)'
-12-30 00:39:40.959  4287  4440 E ctbc    : java.lang.NullPointerException: Attempt to read from field 'java.lang.String cayk.b' on a null object reference in method 'void ccdw.b(java.lang.Object)'
-12-30 00:39:40.959  4287  4440 E ctbc    : java.lang.NullPointerException: Attempt to read from field 'java.lang.String cayk.b' on a null object reference in method 'void ccdw.b(java.lang.Object)'
-12-30 00:39:40.959  4287  4440 E ctbc    : java.lang.NullPointerException: Attempt to read from field 'java.lang.String cayk.b' on a null object reference in method 'void ccdw.b(java.lang.Object)'
-12-30 00:39:40.959  4287  4440 E ctbc    : java.lang.NullPointerException: Attempt to read from field 'java.lang.String cayk.b' on a null object reference in method 'void ccdw.b(java.lang.Object)'
-12-30 00:40:05.652  1720  6047 E d       : java.lang.NullPointerException: Attempt to read from field 'java.lang.String com.google.android.libraries.mdi.download.ae.b' on a null object reference in method 'void com.google.android.libraries.mdi.download.h.bq.gH(java.lang.Object)'
-12-30 00:40:05.653  1720  6045 E d       : java.lang.NullPointerException: Attempt to read from field 'java.lang.String com.google.android.libraries.mdi.download.ae.b' on a null object reference in method 'void com.google.android.libraries.mdi.download.h.bq.gH(java.lang.Object)'
-12-30 00:40:05.659  1720  2432 E d       : java.lang.NullPointerException: Attempt to read from field 'java.lang.String com.google.android.libraries.mdi.download.ae.b' on a null object reference in method 'void com.google.android.libraries.mdi.download.h.bq.gH(java.lang.Object)'
-12-30 00:40:11.668  5431  5540 W TapAndPay: java.lang.NullPointerException: NfcAdapter is null
-12-30 00:40:28.862  5515  5797 W GmsPipelineLogger: java.lang.NullPointerException
-12-30 00:40:46.983  1720  2716 E d       : java.lang.NullPointerException: Attempt to read from field 'java.lang.String com.google.android.libraries.mdi.download.ae.b' on a null object reference in method 'void com.google.android.libraries.mdi.download.h.bq.gH(java.lang.Object)'
-12-30 00:40:47.027  1720  2432 E d       : java.lang.NullPointerException: Attempt to read from field 'java.lang.String com.google.android.libraries.mdi.download.ae.b' on a null object reference in method 'void com.google.android.libraries.mdi.download.h.bq.gH(java.lang.Object)'
+12-30 00:45:21.598  1409  3329 E dlpn    : java.lang.NullPointerException: Attempt to get length of null array
+12-30 00:45:50.886  1409  4961 W TapAndPay: java.lang.NullPointerException: NfcAdapter is null
+12-30 00:45:55.354  1483  3171 W GmsPipelineLogger: java.lang.NullPointerException
+12-30 00:45:56.614  5102  5137 W GmsPipelineLogger: java.lang.NullPointerException
+12-30 00:46:06.487  5102  5160 E dlpn    : java.lang.NullPointerException: Attempt to get length of null array
+12-30 00:46:08.350  5102  5162 W TapAndPay: java.lang.NullPointerException: NfcAdapter is null
+12-30 00:46:17.966  1708  2448 E d       : java.lang.NullPointerException: Attempt to read from field 'java.lang.String com.google.android.libraries.mdi.download.ae.b' on a null object reference in method 'void com.google.android.libraries.mdi.download.h.bq.gH(java.lang.Object)'
+12-30 00:46:17.971  1708  5706 E d       : java.lang.NullPointerException: Attempt to read from field 'java.lang.String com.google.android.libraries.mdi.download.ae.b' on a null object reference in method 'void com.google.android.libraries.mdi.download.h.bq.gH(java.lang.Object)'
+12-30 00:46:17.992  1708  2443 E d       : java.lang.NullPointerException: Attempt to read from field 'java.lang.String com.google.android.libraries.mdi.download.ae.b' on a null object reference in method 'void com.google.android.libraries.mdi.download.h.bq.gH(java.lang.Object)'
+12-30 00:46:48.107  5102  5164 W TapAndPay: java.lang.NullPointerException: NfcAdapter is null
+12-30 00:46:58.556  5218  5257 W GmsPipelineLogger: java.lang.NullPointerException
+12-30 00:46:59.439  1708  2443 E d       : java.lang.NullPointerException: Attempt to read from field 'java.lang.String com.google.android.libraries.mdi.download.ae.b' on a null object reference in method 'void com.google.android.libraries.mdi.download.h.bq.gH(java.lang.Object)'
+12-30 00:46:59.463  1708  2443 E d       : java.lang.NullPointerException: Attempt to read from field 'java.lang.String com.google.android.libraries.mdi.download.ae.b' on a null object reference in method 'void com.google.android.libraries.mdi.download.h.bq.gH(java.lang.Object)'

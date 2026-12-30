@@ -1,0 +1,21 @@
+12-30 00:45:20.405  4019  4053 E AndroidRuntime: FATAL EXCEPTION: Thread-3
+12-30 00:45:20.405  4019  4053 E AndroidRuntime: Process: com.instinct.chat.test, PID: 4019
+12-30 00:45:20.405  4019  4053 E AndroidRuntime: java.lang.IllegalAccessError: Field 'com.instinct.chat.Api.appCtx' is inaccessible to class 'com.instinct.chat.Demo' (declaration of 'com.instinct.chat.Demo' appears in /data/app/~~LZbSjXo-cHI1hCcCcsUgOQ==/com.instinct.chat.test-06BBOQtbWMdXXRCt9-DkFA==/base.apk)
+12-30 00:45:20.405  4019  4053 E AndroidRuntime: 	at com.instinct.chat.Demo.on(Unknown Source:0)
+12-30 00:45:20.405  4019  4053 E AndroidRuntime: 	at com.instinct.chat.Api.raw(Unknown Source:0)
+12-30 00:45:20.405  4019  4053 E AndroidRuntime: 	at com.instinct.chat.Api.get(Api.java:353)
+12-30 00:45:20.405  4019  4053 E AndroidRuntime: 	at com.instinct.chat.ListActivity$10.run(ListActivity.java:322)
+12-30 00:45:20.405  4019  4053 E AndroidRuntime: 	at java.lang.Thread.run(Thread.java:1012)
+12-30 00:45:20.410  4019  4053 E InstinctCrash: java.lang.IllegalAccessError: Field 'com.instinct.chat.Api.appCtx' is inaccessible to class 'com.instinct.chat.Demo' (declaration of 'com.instinct.chat.Demo' appears in /data/app/~~LZbSjXo-cHI1hCcCcsUgOQ==/com.instinct.chat.test-06BBOQtbWMdXXRCt9-DkFA==/base.apk)
+12-30 00:45:20.410  4019  4053 E InstinctCrash: 	at com.instinct.chat.Demo.on(Unknown Source:0)
+12-30 00:45:20.410  4019  4053 E InstinctCrash: 	at com.instinct.chat.Api.raw(Unknown Source:0)
+12-30 00:45:20.410  4019  4053 E InstinctCrash: 	at com.instinct.chat.Api.get(Api.java:353)
+12-30 00:45:20.410  4019  4053 E InstinctCrash: 	at com.instinct.chat.ListActivity$10.run(ListActivity.java:322)
+12-30 00:45:20.410  4019  4053 E InstinctCrash: 	at java.lang.Thread.run(Thread.java:1012)
+12-30 00:45:20.413  1483  1531 I RecoverableKeyStoreGms: [RecoverableKeyStoreGmsInitOperation] Initializing auth_folsom
+12-30 00:45:20.414  1483  1531 W RecoverableKeyStoreGms: [RecoverableKeyStoreGmsInitOperation] Cannot initialize the RecoverableKeyStoreGms module - Android ID has not yet been set! [CONTEXT service_id=172 ]
+12-30 00:45:20.415  1483  1531 I Auth    : [AuthManaged, AuthManagedModuleInitIntentOperation] enabling com.google.android.gms.auth.managed.ui.EmmActivity
+12-30 00:45:20.415   522   536 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-30 00:45:20.415   522   536 D PackageManager: Clear ephemeral installer activity
+12-30 00:45:20.415  1483  1531 I Auth    : [AuthManaged, AuthManagedModuleInitIntentOperation] enabling com.google.android.gms.auth.managed.ui.PhoneskyDpcInstallActivity
+12-30 00:45:20.415   522   536 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
