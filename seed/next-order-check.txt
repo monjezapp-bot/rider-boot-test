@@ -1,7 +1,7 @@
 + echo '--- ui-17 (after back, out of nav) ---'
 --- ui-17 (after back, out of nav) ---
-+ head -40
 + grep -o 'text="[^"]*"' seed/ui-17.xml
++ head -40
 text=""
 text=""
 text=""
@@ -30,8 +30,8 @@ text=""
 text=""
 text="المناوبة اليوم"
 text=""
-text="تأخر البدء 268 دقيقة"
-text="7:09 م"
+text="تأخر البدء 286 دقيقة"
+text="7:27 م"
 text="2:40 م إلى 8:40 م"
 text=""
 text="ابدأ العمل"
