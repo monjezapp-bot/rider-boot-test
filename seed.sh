@@ -9,6 +9,9 @@ sha256sum app.apk | tee seed/apk.sha256 || true
 
 adb install -r app.apk > seed/install.txt 2>&1 || true
 cat seed/install.txt || true
+adb shell pm grant com.instinct.chat android.permission.POST_NOTIFICATIONS || true
+adb shell settings put global hide_error_dialogs 1 || true
+adb shell settings put secure anr_show_background 0 || true
 adb shell pm path com.instinct.chat | tee seed/pm-path.txt || true
 
 adb root || true
@@ -71,6 +74,7 @@ adb shell svc data disable >> seed/airplane.txt 2>&1 || true
 sleep 3
 
 adb shell am force-stop com.instinct.chat || true
+adb shell input keyevent 4 || true
 adb shell am start -W -n com.instinct.chat/.ListActivity > seed/launch-list.txt 2>&1 || true
 cat seed/launch-list.txt || true
 sleep 8
@@ -85,8 +89,10 @@ adb exec-out screencap -p > seed/2-chat.png || true
 adb shell pidof com.instinct.chat | tee seed/pid-chat-open.txt || true
 adb shell dumpsys window | grep -m2 mCurrentFocus | tee seed/focus-chat.txt || true
 
+adb shell input keyevent 4 || true
 adb shell input swipe 540 1400 540 400 300 || true
 sleep 1
+adb shell input keyevent 4 || true
 adb shell input swipe 540 1400 540 400 300 || true
 sleep 1
 adb shell input swipe 540 500 540 1500 300 || true
