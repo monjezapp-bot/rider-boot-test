@@ -3,7 +3,7 @@
 mkdir -p seed
 set -x
 PKG=com.instinct.chat.test
-APK=https://togo-rider-dl.pages.dev/apk/ichat/instinct-chat-test-0.1.69.apk
+APK=https://togo-rider-dl.pages.dev/apk/ichat/instinct-chat-test-0.1.69b.apk
 
 curl -fL --retry 3 -o app.apk "$APK" || true
 sha256sum app.apk | tee seed/apk.sha256 || true
