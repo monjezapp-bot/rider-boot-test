@@ -1,0 +1,81 @@
+12-30 21:07:06.720  1425  5376 W PeoplePU: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-30 21:07:06.720  1425  5376 W PeoplePU: 	at zhv.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-30 21:07:06.720  1425  5376 W PeoplePU: 	at hjm.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+12-30 21:07:06.720  1425  5376 W PeoplePU: 	at hjl.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):11)
+12-30 21:07:06.720  1425  5376 W PeoplePU: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-30 21:07:06.720  1425  5376 W PeoplePU: Caused by: android.os.RemoteException: Remote stack trace:
+12-30 21:07:06.722  1425  3401 I LocationHistory: [IntentOperation] Module is disabled [CONTEXT service_id=314 ]
+12-30 21:07:06.725  1425  5376 W PeoplePU: java.lang.IllegalArgumentException: Unknown component: ComponentInfo{com.google.android.syncadapters.contacts/com.google.android.syncadapters.contacts.ContactsSyncAdapterService}
+12-30 21:07:06.725  1425  5376 W PeoplePU: 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3061)
+12-30 21:07:06.725  1425  5376 W PeoplePU: 	at android.os.Parcel.createException(Parcel.java:3041)
+12-30 21:07:06.725  1425  5376 W PeoplePU: 	at android.os.Parcel.readException(Parcel.java:3024)
+12-30 21:07:06.725  1425  5376 W PeoplePU: 	at android.os.Parcel.readException(Parcel.java:2966)
+12-30 21:07:06.725  1425  5376 W PeoplePU: 	at bvox.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+12-30 21:07:06.725  1425  5376 W PeoplePU: 	at bvgq.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):29)
+12-30 21:07:06.725  1425  5376 W PeoplePU: 	at com.google.android.gms.people.service.SettingsChangedBroadcastIntentOperation.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):11)
+12-30 21:07:06.725  1425  5376 W PeoplePU: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-30 21:07:06.725  1425  5376 W PeoplePU: 	at zhv.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-30 21:07:06.725  1425  5376 W PeoplePU: 	at hjm.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+12-30 21:07:06.725  1425  5376 W PeoplePU: 	at hjl.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):11)
+12-30 21:07:06.725  1425  5376 W PeoplePU: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-30 21:07:06.795  1425  5376 W PeoplePU: java.lang.IllegalArgumentException: Unknown component: ComponentInfo{com.google.android.syncadapters.contacts/com.google.android.syncadapters.contacts.ProxyGalProvider}
+12-30 21:07:06.795  1425  5376 W PeoplePU: 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3061)
+12-30 21:07:06.795  1425  5376 W PeoplePU: 	at android.os.Parcel.createException(Parcel.java:3041)
+12-30 21:07:06.795  1425  5376 W PeoplePU: 	at android.os.Parcel.readException(Parcel.java:3024)
+12-30 21:07:06.795  1425  5376 W PeoplePU: 	at android.os.Parcel.readException(Parcel.java:2966)
+12-30 21:07:06.795  1425  5376 W PeoplePU: 	at bvox.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+12-30 21:07:06.795  1425  5376 W PeoplePU: 	at buru.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-30 21:07:06.795  1425  5376 W PeoplePU: 	at com.google.android.gms.people.service.SettingsChangedBroadcastIntentOperation.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
+12-30 21:07:06.795  1425  5376 W PeoplePU: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-30 21:07:06.795  1425  5376 W PeoplePU: 	at zhv.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-30 21:07:06.795  1425  5376 W PeoplePU: 	at hjm.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+12-30 21:07:06.795  1425  5376 W PeoplePU: 	at hjl.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):11)
+12-30 21:07:06.795  1425  5376 W PeoplePU: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-30 21:07:06.810  1368  5244 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package: flg=0x45000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+12-30 21:07:06.921  2229  5500 D DownloadManager: [12] Finished with status SUCCESS
+12-30 21:07:06.946  1368  5239 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package: flg=0x45000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+12-30 21:07:06.990  1663  2596 I PBSessionCacheImpl: Deleted sessionId[7315750012743762] from persistence.
+12-30 21:07:07.005  1425  5375 W gle.android.gms: Long monitor contention with owner [com.google.android.gms.chimera.container.intentoperation.GmsIntentOperationChimeraService-Executor] processing com.google.android.gms.people.service.SettingsChangedBroadcastIntentOperation for action com.google.android.gms.phenotype.COMMITTED (5376) at void hjm.run()(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3) waiters=0 in void hjm.run() for 271ms
+12-30 21:07:07.081  1566  1694 W ModernMediaScanner: Failed to visit /data/data/com.android.providers.downloads/cache/11042026-sms-denylist-metadata.txt: java.nio.file.NoSuchFileException: /data/data/com.android.providers.downloads/cache/11042026-sms-denylist-metadata.txt
+12-30 21:07:07.150  1566  1694 W ModernMediaScanner: Failed to visit /data/data/com.android.providers.downloads/cache/11042026-sms-denylist.txt: java.nio.file.NoSuchFileException: /data/data/com.android.providers.downloads/cache/11042026-sms-denylist.txt
+12-30 21:07:07.196   337  5527 I resolv  : doQuery: rcode=0, ancount=1, return value=76
+12-30 21:07:07.203   337  5528 I resolv  : doQuery: rcode=0, ancount=1, return value=64
+12-30 21:07:07.227  1566  1694 W ModernMediaScanner: Failed to visit /data/data/com.android.providers.downloads/cache/model.smfb.metadata: java.nio.file.NoSuchFileException: /data/data/com.android.providers.downloads/cache/model.smfb.metadata
+12-30 21:07:07.249  1566  1694 W ModernMediaScanner: Failed to visit /data/data/com.android.providers.downloads/cache/model.smfb: java.nio.file.NoSuchFileException: /data/data/com.android.providers.downloads/cache/model.smfb
+12-30 21:07:07.314  1368  5238 W .gms.persistent: Long monitor contention with owner [com.google.android.gms.chimera.container.intentoperation.PersistentIntentOperationChimeraService-Executor] processing com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener for action com.google.android.gms.phenotype.UPDATE (4802) at void hjm.run()(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3) waiters=0 in void hjm.run() for 621ms
+12-30 21:07:07.317  1368  4802 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-30 21:07:07.353  1566  1694 W ModernMediaScanner: Failed to visit /data/data/com.android.providers.downloads/cache/en.model.metadata: java.nio.file.NoSuchFileException: /data/data/com.android.providers.downloads/cache/en.model.metadata
+12-30 21:07:07.364  1566  1694 W ModernMediaScanner: Failed to visit /data/data/com.android.providers.downloads/cache/en.model: java.nio.file.NoSuchFileException: /data/data/com.android.providers.downloads/cache/en.model
+12-30 21:07:07.366  4511  5487 I BugleRcsEngine: [138] brfq.d: (PEv2-SM-Bugle-161260126): RequestWithImsiState: event HTTP Response [d85d70bd-738b-42c7-af68-c15be002c301]
+12-30 21:07:07.367  4511  5487 I BugleRcsEngine: [138] brfq.d: (PEv2-SM-Bugle-161260126): InProgressState: event HTTP Response [d85d70bd-738b-42c7-af68-c15be002c301]
+12-30 21:07:07.377  4511  5487 I BugleRcsEngine: [138] brfq.d: (PEv2-SM-Bugle-161260126): RequestWithImsiState: event HTTP 503 (Unavailable) [d85d70bd-738b-42c7-af68-c15be002c301]
+12-30 21:07:07.377  4511  5487 I BugleRcsEngine: [138] brfq.d: (PEv2-SM-Bugle-161260126): InProgressState: event HTTP 503 (Unavailable) [d85d70bd-738b-42c7-af68-c15be002c301]
+12-30 21:07:07.391  1368  4802 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-30 21:07:07.401   521   521 I ExplicitHealthCheckController: Explicit health check service is bound
+12-30 21:07:07.403   521   521 I ExplicitHealthCheckController: Service initialized, syncing requests
+12-30 21:07:07.403   521   521 I PackageWatchdog: Syncing health check requests for packages: {}
+12-30 21:07:07.403   521   521 D ExplicitHealthCheckController: Getting health check supported packages
+12-30 21:07:07.403   521  2415 I ExplicitHealthCheckController: Explicit health check supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-30 21:07:07.403   521  2415 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-30 21:07:07.403   521  2415 D ExplicitHealthCheckController: Getting health check requested packages
+12-30 21:07:07.403   521  2415 I ExplicitHealthCheckController: Explicit health check requested packages []
+12-30 21:07:07.403   521  2415 I ExplicitHealthCheckController: No more health check requests, unbinding...
+12-30 21:07:07.403   521  2415 I ExplicitHealthCheckController: Explicit health check service is unbound
+12-30 21:07:07.404  1368  5507 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-30 21:07:07.404  1368  5507 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-30 21:07:07.404  4511  5487 I BugleRcsWorker: [seqId=0][workId=e5af2fca-5a25-4bb5-94e7-b5992c297843] Provisioning Engine entered ReplayRequestState, request will be re-attempted in 2031
+12-30 21:07:07.404  4511  5487 I BugleRcsWorker: [seqId=0][workId=e5af2fca-5a25-4bb5-94e7-b5992c297843] finish provisioning task with result Success {mOutputData=Data {}}
+12-30 21:07:07.405  1368  5507 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-30 21:07:07.431  1368  5507 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-30 21:07:07.465  1368  5507 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-30 21:07:07.615  1368  5507 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-30 21:07:07.644  1368  5507 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-30 21:07:07.727  1368  5507 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-30 21:07:07.738  1368  5238 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-30 21:07:07.745  1566  1694 W ModernMediaScanner: Failed to visit /data/data/com.android.providers.downloads/cache/en.fb.metadata: java.nio.file.NoSuchFileException: /data/data/com.android.providers.downloads/cache/en.fb.metadata
+12-30 21:07:07.756  1368  5238 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-30 21:07:07.815  1368  5238 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-30 21:07:07.820   521   550 I CredManSysServiceImpl: CredentialManagerServiceImpl constructed for: com.google.android.gms/.auth.api.credentials.credman.service.PasswordAndPasskeyService
+12-30 21:07:07.822   521   550 I CredManSysServiceImpl: newServiceInfoLocked, mInfo null, com.google.android.gms/com.google.android.gms.auth.api.credentials.credman.service.PasswordAndPasskeyService
+12-30 21:07:07.831  1566  1694 W ModernMediaScanner: Failed to visit /data/data/com.android.providers.downloads/cache/en.fb: java.nio.file.NoSuchFileException: /data/data/com.android.providers.downloads/cache/en.fb
+device_net_ok=200

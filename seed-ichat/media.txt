@@ -1,14 +1,14 @@
 /sdcard/Download:
 total 16
--rw-rw---- 1 u0_a173 media_rw 8 2026-12-30 20:57 guard-doc1.txt
--rw-rw---- 1 u0_a173 media_rw 8 2026-12-30 20:57 guard-doc2.txt
+-rw-rw---- 1 u0_a176 media_rw 8 2026-12-30 21:06 guard-doc1.txt
+-rw-rw---- 1 u0_a176 media_rw 8 2026-12-30 21:06 guard-doc2.txt
 
 /sdcard/Movies:
-total 32
-drwxrws--- 2 u0_a173 media_rw  4096 2026-12-30 20:56 .thumbnails
--rw-rw---- 1 u0_a173 media_rw 14147 2026-12-30 20:57 guard-test.mp4
+total 300
+drwxrws--- 2 u0_a176 media_rw   4096 2026-12-30 21:06 .thumbnails
+-rw-rw---- 1 u0_a176 media_rw 283865 2026-12-30 21:06 guard-test.mp4
 
 /sdcard/Pictures:
 total 1292
-drwxrws--- 2 u0_a173 media_rw    4096 2026-12-30 20:56 .thumbnails
--rw-rw---- 1 u0_a173 media_rw 1306839 2026-12-30 20:57 guard-test.png
+drwxrws--- 2 u0_a176 media_rw    4096 2026-12-30 21:06 .thumbnails
+-rw-rw---- 1 u0_a176 media_rw 1307119 2026-12-30 21:06 guard-test.png
