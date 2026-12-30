@@ -3,11 +3,19 @@
 mkdir -p seed
 set -x
 PKG=com.instinct.chat.test
-APK=https://togo-rider-dl.pages.dev/apk/ichat/instinct-chat-test-0.1.69b.apk
+APK=https://togo-rider-dl.pages.dev/apk/ichat/instinct-chat-test-0.1.70.apk
+WANT_SHA=b4dfdfc5775e50c57d500ee2b45fd04652b57dae93ff458dbecf54379d829f22
 BASE=http://10.0.2.2:8787
 
 curl -fL --retry 3 -o app.apk "$APK" || true
-sha256sum app.apk | tee seed/apk.sha256 || true
+for try in 1 2 3; do
+  curl -fL --retry 3 -o app.apk "$APK?cb=$(date +%s%N)" || true
+  GOT=$(sha256sum app.apk | awk '{print $1}')
+  echo "try=$try sha=$GOT" | tee -a seed/apk.sha256
+  [ "$GOT" = "$WANT_SHA" ] && break
+  sleep 5
+done
+if [ "$GOT" != "$WANT_SHA" ]; then echo "APK SHA MISMATCH" > seed/APK-BAD.txt; fi
 adb install -r app.apk > seed/install.txt 2>&1 || true
 cat seed/install.txt || true
 adb shell dumpsys package $PKG | grep -E 'versionName|versionCode' | head -3 | tee seed/version.txt || true
