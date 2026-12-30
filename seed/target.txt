@@ -1,1 +1,1 @@
-target=https://togo-rider-dl.pages.dev/apk/ichat/instinct-chat-test-0.1.78.apk sha=6dbc6c9c4e208a994edd3175ac628e805c092de163b37863c245f39dcd54836e
+target=https://togo-rider-dl.pages.dev/apk/ichat/instinct-chat-test-0.1.79.apk sha=ec6211f59dae13087298a8a4b1ce07a84406d75d64d3e14a3c22efe24c95a7d8

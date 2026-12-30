@@ -1,2 +1,2 @@
-{"method": "GET", "path": "/api/image/304", "query": "t=seed-token-local", "auth": "", "ts": "2026-12-30T03:19:23"}
-{"method": "GET", "path": "/api/image/302", "query": "t=seed-token-local", "auth": "", "ts": "2026-12-30T03:19:23"}
+{"method": "GET", "path": "/api/image/302", "query": "t=seed-token-local", "auth": "", "ts": "2026-12-30T04:05:16"}
+{"method": "GET", "path": "/api/image/304", "query": "t=seed-token-local", "auth": "", "ts": "2026-12-30T04:05:16"}
