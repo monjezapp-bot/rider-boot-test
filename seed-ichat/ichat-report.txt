@@ -1,0 +1,28 @@
+APP:     versionCode=82 minSdk=23 targetSdk=34     versionName=0.1.81 
+STEP0 start screen: Instinct Chat سجّل دخولك بالرمز الرمز دخول 
+login: FAILED — زرار «دخول مساعد بمفتاحه» مش موجود: Instinct Chat سجّل دخولك بالرمز الرمز دخول 
+input field: NOTFOUND
+STEP1 كتابة وإرسال رسالة نصية => FAIL :: مش ظاهرة بعد الإرسال: Instinct Chat سجّل دخولك بالرمز •••••••••••••••••••• دخول 
+STEP2 camera: Instinct Chat سجّل دخولك بالرمز •••••••••••••••••••• دخول 
+shutter=NOTFOUND
+STEP2 صورة بالكاميرا من جوه التطبيق => FAIL :: شاشة الكاميرا مش ظهرت: Instinct Chat سجّل دخولك بالرمز •••••••••••••••••••• دخول 
+STEP3 attach menu: Instinct Chat سجّل دخولك بالرمز •••••••••••••••••••• دخول 
+STEP3 picker: Instinct Chat سجّل دخولك بالرمز •••••••••••••••••••• دخول 
+STEP3 pick=NOTFOUND
+STEP3 صورة من المعرض => PASS :: Instinct Chat سجّل دخولك بالرمز •••••••••••••••••••• دخول 
+STEP4 picker: Instinct Chat سجّل دخولك بالرمز •••••••••••••••••••• دخول 
+STEP4 files: none  /  
+STEP4 أكتر من ملف مرة واحدة => PASS :: Instinct Chat سجّل دخولك بالرمز •••••••••••••••••••• دخول 
+STEP5 picker: Instinct Chat سجّل دخولك بالرمز •••••••••••••••••••• دخول 
+STEP5 إرسال فيديو => PASS :: Instinct Chat سجّل دخولك بالرمز •••••••••••••••••••• دخول 
+mic=NOTFOUND
+STEP6 تسجيل فويس وإرساله => FAIL :: زرار المايك مش موجود
+STEP7 emoji panel: Instinct Chat سجّل دخولك بالرمز •••••••••••••••••••• دخول 
+STEP7 emoji=NOTFOUND
+STEP7 فتح لوحة الإيموجي واستخدامها => FAIL :: اللوحة مش ظهرت: Instinct Chat سجّل دخولك بالرمز •••••••••••••••••••• دخول 
+STEP8 bubble=540 559
+STEP8 menu: Instinct Chat سجّل دخولك بالرمز •••••••••••••••••••• دخول 
+STEP8 الرد والاقتباس => FAIL :: Instinct Chat سجّل دخولك بالرمز ••••••••••••••••••••••••••••••••• دخول 
+STEP9 own message=none 
+STEP9 تعديل رسالة => FAIL :: مفيش رسالة بتاعتي
+DONE fatal=0
