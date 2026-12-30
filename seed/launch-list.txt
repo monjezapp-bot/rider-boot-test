@@ -1,0 +1,7 @@
+Starting: Intent { cmp=com.instinct.chat/.ListActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.google.android.permissioncontroller/com.android.permissioncontroller.permission.ui.GrantPermissionsActivity
+TotalTime: 1499
+WaitTime: 1521
+Complete

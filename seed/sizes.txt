@@ -1,0 +1,3 @@
+2853 /tmp/msgs_1.json
+ 300 /tmp/ic.xml
+3153 total

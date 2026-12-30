@@ -1,0 +1,11 @@
+/data/data/com.instinct.chat/cache:
+total 24
+drwxrws--x 2 u0_a192 u0_a192_cache 4096 2026-12-30 00:16 .
+drwx------ 5 u0_a192 u0_a192       4096 2026-12-30 00:16 ..
+-rw-rw---- 1 u0_a192 u0_a192       2853 2026-12-30 00:16 msgs_1.json
+
+/data/data/com.instinct.chat/shared_prefs:
+total 24
+drwxrwxrwx 2 root    root    4096 2026-12-30 00:16 .
+drwx------ 5 u0_a192 u0_a192 4096 2026-12-30 00:16 ..
+-rw-rw---- 1 u0_a192 u0_a192  300 2026-12-30 00:16 ic.xml
