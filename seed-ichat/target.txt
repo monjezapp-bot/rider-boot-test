@@ -1,1 +1,1 @@
-target: https://togo-rider-dl.pages.dev/apk/ichat/instinct-chat-0.1.81.apk
+target: https://togo-rider-dl.pages.dev/apk/ichat/instinct-chat-0.1.82.apk
