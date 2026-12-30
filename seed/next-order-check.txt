@@ -1,7 +1,7 @@
 + echo '--- ui-17 (after back, out of nav) ---'
 --- ui-17 (after back, out of nav) ---
-+ head -40
 + grep -o 'text="[^"]*"' seed/ui-17.xml
++ head -40
 text=""
 text=""
 text=""
@@ -30,8 +30,8 @@ text=""
 text=""
 text="المناوبة اليوم"
 text=""
-text="تأخر البدء 233 دقيقة"
-text="6:33 م"
+text="تأخر البدء 251 دقيقة"
+text="6:51 م"
 text="2:40 م إلى 8:40 م"
 text=""
 text="ابدأ العمل"
@@ -48,5 +48,5 @@ seed/ui-13.xml:0
 + true
 + echo '--- order count strings ---'
 --- order count strings ---
-+ head -5
 + grep -oE '[0-9]+ من [0-9]+ طلبات?' seed/ui-17.xml seed/ui-19.xml
++ head -5

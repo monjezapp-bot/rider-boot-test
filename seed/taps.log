@@ -231,3 +231,20 @@ capsule: 613 223
 nav fab: 828 1475
 overview control: NOTFOUND try=8
 NOTFOUND: bell
+tap phone 540 914
+tap pass 540 1063
+login button: 540 1139
+capsule: 613 223
+shift start: 540 2203
+pill@10s: content-desc="الطلبات: 0 من 0 — افتح قائمة الطلبات"
+pill@20s: content-desc="الطلبات: 0 من 0 — افتح قائمة الطلبات"
+pill@30s: content-desc="الطلبات: 0 من 0 — افتح قائمة الطلبات"
+pill@40s: content-desc="الطلبات: 0 من 0 — افتح قائمة الطلبات"
+pill@50s: content-desc="الطلبات: 0 من 0 — افتح قائمة الطلبات"
+pill@60s: content-desc="الطلبات: 0 من 0 — افتح قائمة الطلبات"
+pill@70s: content-desc="الطلبات: 0 من 0 — افتح قائمة الطلبات"
+pill@80s: content-desc="الطلبات: 0 من 0 — افتح قائمة الطلبات"
+pill@90s: content-desc="الطلبات: 0 من 0 — افتح قائمة الطلبات"
+nav fab: 828 1475
+overview control: NOTFOUND try=8
+NOTFOUND: bell
