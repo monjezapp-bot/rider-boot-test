@@ -1,74 +1,155 @@
 --------- beginning of main
-12-30 18:26:50.256  4136  7058 I rider-data: orders-fetch state ok=true code=OK bytes=11145 version=-1
-12-30 18:26:50.258  4136  7058 I rider-data: delivery-log rows=0 days=0 today=0
-12-30 18:26:50.258  4136  7058 I rider-data: state-plan id=- starts_at=- ends_at=-
-12-30 18:26:50.263  4136  4136 W View    : requestLayout() improperly called by dev.togo.rider.offlinemap.HomeOverlay{e3f988c V.ED..... ........ 0,0-1080,2400} during second layout pass: posting in next frame
-12-30 18:26:50.263  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{e2c364a VFED..C.. ........ 922,1417-1038,1533 aid=1073741840} during second layout pass: posting in next frame
-12-30 18:26:50.263  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{899d9bb VFED..C.. ........ 770,1417-886,1533 aid=1073741839} during second layout pass: posting in next frame
-12-30 18:26:50.282  4136  4136 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:26:50.282  4136  4136 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:26:50.282  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{e2c364a VFED..C.. ......I. 922,1417-1038,1533 aid=1073741840} during layout: running second layout pass
-12-30 18:26:50.282  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{899d9bb VFED..C.. ......I. 770,1417-886,1533 aid=1073741839} during layout: running second layout pass
-12-30 18:26:50.282  4136  4136 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:26:50.282  4136  4136 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:26:50.315  4136  4136 W View    : requestLayout() improperly called by dev.togo.rider.offlinemap.HomeOverlay{e3f988c V.ED..... ........ 0,0-1080,2400} during second layout pass: posting in next frame
-12-30 18:26:50.316  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{e2c364a VFED..C.. ........ 922,1417-1038,1533 aid=1073741840} during second layout pass: posting in next frame
-12-30 18:26:50.316  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{899d9bb VFED..C.. ........ 770,1417-886,1533 aid=1073741839} during second layout pass: posting in next frame
-12-30 18:26:50.329  4136  4136 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:26:50.329  4136  4136 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:26:50.329  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{e2c364a VFED..C.. ......I. 922,1417-1038,1533 aid=1073741840} during layout: running second layout pass
-12-30 18:26:50.329  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{899d9bb VFED..C.. ......I. 770,1417-886,1533 aid=1073741839} during layout: running second layout pass
-12-30 18:26:50.329  4136  4136 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:26:50.329  4136  4136 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:26:50.381  4136  4136 W View    : requestLayout() improperly called by dev.togo.rider.offlinemap.HomeOverlay{e3f988c V.ED..... ........ 0,0-1080,2400} during second layout pass: posting in next frame
-12-30 18:26:50.381  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{e2c364a VFED..C.. ........ 922,1417-1038,1533 aid=1073741840} during second layout pass: posting in next frame
-12-30 18:26:50.381  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{899d9bb VFED..C.. ........ 770,1417-886,1533 aid=1073741839} during second layout pass: posting in next frame
-12-30 18:26:50.392  4136  4136 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:26:50.392  4136  4136 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:26:50.392  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{e2c364a VFED..C.. ......I. 922,1417-1038,1533 aid=1073741840} during layout: running second layout pass
-12-30 18:26:50.392  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{899d9bb VFED..C.. ......I. 770,1417-886,1533 aid=1073741839} during layout: running second layout pass
-12-30 18:26:50.392  4136  4136 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:26:50.392  4136  4136 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:26:50.439  3679  3679 D TaplEvents: TIS / TouchInteractionService.onInputEvent: MotionEvent { action=ACTION_DOWN, actionButton=0, id[0]=0, x[0]=540.0, y[0]=2203.0, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=350677, downTime=350677, deviceId=-1, source=0x1002, displayId=0, eventId=-782312747 }
-12-30 18:26:50.457  3679  3679 D TaplEvents: TIS / TouchInteractionService.onInputEvent: MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=540.0, y[0]=2203.0, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=350677, downTime=350677, deviceId=-1, source=0x1002, displayId=0, eventId=-30434418 }
-12-30 18:26:50.460  4136  4136 W View    : requestLayout() improperly called by dev.togo.rider.offlinemap.HomeOverlay{e3f988c V.ED..... ........ 0,0-1080,2400} during second layout pass: posting in next frame
-12-30 18:26:50.460  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{e2c364a VFED..C.. ........ 922,1417-1038,1533 aid=1073741840} during second layout pass: posting in next frame
-12-30 18:26:50.460  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{899d9bb VFED..C.. ........ 770,1417-886,1533 aid=1073741839} during second layout pass: posting in next frame
-12-30 18:26:50.460  4136  4136 I RiderOverlay: ns-l7
-12-30 18:26:50.460  4136  4136 I RiderOverlay: ns-sm3
-12-30 18:26:50.461  4136  4136 I RiderSheet: start-busy busy=true
-12-30 18:26:50.494   395   395 D audioserver: FGS Logger Transaction failed
-12-30 18:26:50.494   395   395 D audioserver: -129
-12-30 18:26:50.522   973  5059 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
-12-30 18:26:50.522   973  5059 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=62
-12-30 18:26:50.522   973  5059 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
-12-30 18:26:50.522   973  5059 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
-12-30 18:26:50.656   395   499 D audioserver: FGS Logger Transaction failed
-12-30 18:26:50.656   395   499 D audioserver: -129
-12-30 18:26:50.687  1750  3229 W A       : [Download] response code: 400
-12-30 18:26:50.774  4136  7058 I RiderOfflineMap: shift-card plan_start=- plan_end=- open_shift_ends=- order_count=-1 server_now=2026-12-30T18:26:50.977268+00:00
-12-30 18:26:50.857  4136  7058 I RiderOfflineMap: rating-official score=29.4 shift_start=- work=- recording=- break_excess=- status=partial: start component only (approved  measured=-1/-1
-12-30 18:26:51.521   973  5059 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
-12-30 18:26:51.523   973  5059 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=62
-12-30 18:26:51.523   973  5059 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
-12-30 18:26:51.523   973  5059 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:333
-12-30 18:26:51.575  7072  7072 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
-12-30 18:26:51.575  7072  7072 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
-12-30 18:26:51.587   135   135 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
-12-30 18:26:51.587  7072  7073 I Gralloc4: mapper 4.x is not supported
+12-30 19:11:08.716  3426  3426 I RiderOverlay: locate-visible=true sheet=true
+12-30 19:11:08.716  3426  3426 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
+12-30 19:11:08.716  3426  3426 W View    : requestLayout() improperly called by android.widget.TextView{cc32883 VFED..C.. ......I. 922,1417-1038,1533 aid=1073741839} during layout: running second layout pass
+12-30 19:11:08.716  3426  3426 W View    : requestLayout() improperly called by android.widget.TextView{dc25a00 VFED..C.. ......I. 770,1417-886,1533 aid=1073741838} during layout: running second layout pass
+12-30 19:11:08.716  3426  3426 I RiderOverlay: locate-visible=true sheet=true
+12-30 19:11:08.716  3426  3426 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
+12-30 19:11:08.717  3426  3426 W View    : requestLayout() improperly called by dev.togo.rider.offlinemap.HomeOverlay{34a302a V.ED..... ........ 0,0-1080,2400} during second layout pass: posting in next frame
+12-30 19:11:08.717  3426  3426 W View    : requestLayout() improperly called by android.widget.TextView{cc32883 VFED..C.. ........ 922,1417-1038,1533 aid=1073741839} during second layout pass: posting in next frame
+12-30 19:11:08.717  3426  3426 W View    : requestLayout() improperly called by android.widget.TextView{dc25a00 VFED..C.. ........ 770,1417-886,1533 aid=1073741838} during second layout pass: posting in next frame
+12-30 19:11:08.721  3426  3426 I RiderOverlay: locate-visible=true sheet=true
+12-30 19:11:08.721  3426  3426 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
+12-30 19:11:08.721  3426  3426 W View    : requestLayout() improperly called by android.widget.TextView{cc32883 VFED..C.. ......I. 922,1417-1038,1533 aid=1073741839} during layout: running second layout pass
+12-30 19:11:08.721  3426  3426 W View    : requestLayout() improperly called by android.widget.TextView{dc25a00 VFED..C.. ......I. 770,1417-886,1533 aid=1073741838} during layout: running second layout pass
+12-30 19:11:08.721  3426  3426 I RiderOverlay: locate-visible=true sheet=true
+12-30 19:11:08.721  3426  3426 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
+12-30 19:11:08.759   969  4918 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-30 19:11:08.761   969  4918 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=62
+12-30 19:11:08.761   969  4918 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-30 19:11:08.761   969  4918 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
+12-30 19:11:08.762  3426  3426 W View    : requestLayout() improperly called by dev.togo.rider.offlinemap.HomeOverlay{34a302a V.ED..... ........ 0,0-1080,2400} during second layout pass: posting in next frame
+12-30 19:11:08.763  3426  3426 W View    : requestLayout() improperly called by android.widget.TextView{cc32883 VFED..C.. ........ 922,1417-1038,1533 aid=1073741839} during second layout pass: posting in next frame
+12-30 19:11:08.763  3426  3426 W View    : requestLayout() improperly called by android.widget.TextView{dc25a00 VFED..C.. ........ 770,1417-886,1533 aid=1073741838} during second layout pass: posting in next frame
+12-30 19:11:08.789  3426  3426 I RiderOverlay: locate-visible=true sheet=true
+12-30 19:11:08.789  3426  3426 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
+12-30 19:11:08.789  3426  3426 W View    : requestLayout() improperly called by android.widget.TextView{cc32883 VFED..C.. ......I. 922,1417-1038,1533 aid=1073741839} during layout: running second layout pass
+12-30 19:11:08.789  3426  3426 W View    : requestLayout() improperly called by android.widget.TextView{dc25a00 VFED..C.. ......I. 770,1417-886,1533 aid=1073741838} during layout: running second layout pass
+12-30 19:11:08.790  3426  3426 I RiderOverlay: locate-visible=true sheet=true
+12-30 19:11:08.790  3426  3426 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
+12-30 19:11:08.799  3426  3426 W View    : requestLayout() improperly called by dev.togo.rider.offlinemap.HomeOverlay{34a302a V.ED..... ........ 0,0-1080,2400} during second layout pass: posting in next frame
+12-30 19:11:08.799  3426  3426 W View    : requestLayout() improperly called by android.widget.TextView{cc32883 VFED..C.. ........ 922,1417-1038,1533 aid=1073741839} during second layout pass: posting in next frame
+12-30 19:11:08.799  3426  3426 W View    : requestLayout() improperly called by android.widget.TextView{dc25a00 VFED..C.. ........ 770,1417-886,1533 aid=1073741838} during second layout pass: posting in next frame
+12-30 19:11:08.805  3426  3426 I RiderOverlay: locate-visible=true sheet=true
+12-30 19:11:08.805  3426  3426 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
+12-30 19:11:08.805  3426  3426 W View    : requestLayout() improperly called by android.widget.TextView{cc32883 VFED..C.. ......I. 922,1417-1038,1533 aid=1073741839} during layout: running second layout pass
+12-30 19:11:08.805  3426  3426 W View    : requestLayout() improperly called by android.widget.TextView{dc25a00 VFED..C.. ......I. 770,1417-886,1533 aid=1073741838} during layout: running second layout pass
+12-30 19:11:08.805  3426  3426 I RiderOverlay: locate-visible=true sheet=true
+12-30 19:11:08.805  3426  3426 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
+12-30 19:11:08.877  3426  3426 W View    : requestLayout() improperly called by dev.togo.rider.offlinemap.HomeOverlay{34a302a V.ED..... ........ 0,0-1080,2400} during second layout pass: posting in next frame
+12-30 19:11:08.877  3426  3426 W View    : requestLayout() improperly called by android.widget.TextView{cc32883 VFED..C.. ........ 922,1417-1038,1533 aid=1073741839} during second layout pass: posting in next frame
+12-30 19:11:08.877  3426  3426 W View    : requestLayout() improperly called by android.widget.TextView{dc25a00 VFED..C.. ........ 770,1417-886,1533 aid=1073741838} during second layout pass: posting in next frame
+12-30 19:11:08.888  3426  3426 I RiderOverlay: locate-visible=true sheet=true
+12-30 19:11:08.888  3426  3426 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
+12-30 19:11:08.888  3426  3426 W View    : requestLayout() improperly called by android.widget.TextView{cc32883 VFED..C.. ......I. 922,1417-1038,1533 aid=1073741839} during layout: running second layout pass
+12-30 19:11:08.888  3426  3426 W View    : requestLayout() improperly called by android.widget.TextView{dc25a00 VFED..C.. ......I. 770,1417-886,1533 aid=1073741838} during layout: running second layout pass
+12-30 19:11:08.888  3426  3426 I RiderOverlay: locate-visible=true sheet=true
+12-30 19:11:08.888  3426  3426 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
+12-30 19:11:08.902  1083  1083 D TaplEvents: TIS / TouchInteractionService.onInputEvent: MotionEvent { action=ACTION_DOWN, actionButton=0, id[0]=0, x[0]=540.0, y[0]=2203.0, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=297888, downTime=297888, deviceId=-1, source=0x1002, displayId=0, eventId=-743793818 }
+12-30 19:11:08.903  3426  3500 D EGL_emulation: app_time_stats: avg=52.49ms min=26.95ms max=190.96ms count=18
+12-30 19:11:08.907  3426  3426 W View    : requestLayout() improperly called by dev.togo.rider.offlinemap.HomeOverlay{34a302a V.ED..... ........ 0,0-1080,2400} during second layout pass: posting in next frame
+12-30 19:11:08.907  3426  3426 W View    : requestLayout() improperly called by android.widget.TextView{cc32883 VFED..C.. ........ 922,1417-1038,1533 aid=1073741839} during second layout pass: posting in next frame
+12-30 19:11:08.907  3426  3426 W View    : requestLayout() improperly called by android.widget.TextView{dc25a00 VFED..C.. ........ 770,1417-886,1533 aid=1073741838} during second layout pass: posting in next frame
+12-30 19:11:08.908  1083  1083 D TaplEvents: TIS / TouchInteractionService.onInputEvent: MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=540.0, y[0]=2203.0, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=297888, downTime=297888, deviceId=-1, source=0x1002, displayId=0, eventId=-1060385130 }
+12-30 19:11:08.913  3426  3426 I RiderOverlay: locate-visible=true sheet=true
+12-30 19:11:08.913  3426  3426 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
+12-30 19:11:08.913  3426  3426 W View    : requestLayout() improperly called by android.widget.TextView{cc32883 VFED..C.. ......I. 922,1417-1038,1533 aid=1073741839} during layout: running second layout pass
+12-30 19:11:08.913  3426  3426 W View    : requestLayout() improperly called by android.widget.TextView{dc25a00 VFED..C.. ......I. 770,1417-886,1533 aid=1073741838} during layout: running second layout pass
+12-30 19:11:08.913  3426  3426 I RiderOverlay: locate-visible=true sheet=true
+12-30 19:11:08.913  3426  3426 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
+12-30 19:11:08.955   398   413 D audioserver: FGS Logger Transaction failed
+12-30 19:11:08.955   398   413 D audioserver: -129
+12-30 19:11:08.957  3426  3426 I RiderOverlay: ns-l7
+12-30 19:11:08.957  3426  3426 I RiderOverlay: ns-sm3
+12-30 19:11:08.960  3426  3426 I RiderSheet: start-busy busy=true
+12-30 19:11:09.024   398   500 D AudioFlinger: mixer(0x75a5b8f60930) throttle end: throttle time(33)
+12-30 19:11:09.137   398   500 D audioserver: FGS Logger Transaction failed
+12-30 19:11:09.137   398   500 D audioserver: -129
+12-30 19:11:09.416   833   833 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-30 19:11:09.759   969  4918 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=59
+12-30 19:11:09.759   969  4918 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=1
+12-30 19:11:09.760   969  4918 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-30 19:11:09.760   969  4918 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=2
+12-30 19:11:09.760   969  4918 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-30 19:11:09.760   969  4918 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:333
+12-30 19:11:09.979  6872  6872 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-30 19:11:09.979  6872  6872 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-30 19:11:09.992   134   134 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-30 19:11:09.993  6872  6873 I Gralloc4: mapper 4.x is not supported
 --------- beginning of kernel
-12-30 18:26:51.798     0     0 I servicemanager: Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest.
-12-30 18:26:52.522   973  5059 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=59
-12-30 18:26:52.522   973  5059 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=1
-12-30 18:26:52.523   973  5059 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
-12-30 18:26:52.523   973  5059 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=1
-12-30 18:26:52.523   973  5059 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=1
-12-30 18:26:52.523   973  5059 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
-12-30 18:26:52.523   973  5059 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:333
-12-30 18:26:53.522   973  5059 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=59
-12-30 18:26:53.522   973  5059 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=1
-12-30 18:26:53.523   973  5059 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
-12-30 18:26:53.523   973  5059 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=2
-12-30 18:26:53.523   973  5059 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
-12-30 18:26:53.523   973  5059 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
-12-30 18:26:53.546   340  5428 D android.hardware.audio@7.1-impl.ranchu: threadLoop: entering standby, frames: 1022720
+12-30 19:11:10.190     0     0 I servicemanager: Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest.
+--------- beginning of system
+12-30 19:11:10.155   521  2246 W ProcessStats: Tracking association SourceState{c734707 com.google.android.googlequicksearchbox:search/10132 BFgs #13119} whose proc state 4 is better than process ProcessState{f564358 com.google.android.gms/10131 pkg=com.google.android.gms} proc state 9 (6 skipped)
+12-30 19:11:10.171  5577  6876 I ChimeraConfigurator: Starting update, reason: 4 urgentFeatures: vision.ocr:-1
+12-30 19:11:10.173  1779  1779 I BgTaskExecutorImpl: Starting EXCLUSIVE background task UPLOAD_ASSISTANT_DEVICE_SETTINGS.
+12-30 19:11:10.177  1779  6291 I NetworkRecognitionRnr: Using pair HTTP connection
+12-30 19:11:10.186  5577  6876 I ChimeraConfigurator: Detected pending changes for urgent request: [vision.ocr]. Pending module sets: container:2318189190800+mlkit.ocr.common,tflite_dynamite:2640104055100800+tflite_dynamite,vision_ocr:2316024025100000+vision.ocr
+12-30 19:11:10.192  1779  4421 I A       : [Upload] Connected
+12-30 19:11:10.193  1779  1779 E A       : onError
+12-30 19:11:10.193  1779  1779 E A       : com.google.android.apps.gsa.shared.speech.a.m: errorCode: 65561, engine: 2
+12-30 19:11:10.193  1779  1779 E A       : 	at com.google.android.apps.gsa.staticplugins.dc.a.e.a(PG:3)
+12-30 19:11:10.193  1779  1779 E A       : 	at com.google.android.apps.gsa.s3.n.hh(PG:1)
+12-30 19:11:10.193  1779  1779 E A       : 	at com.google.cd.g.a.f.e(PG:2)
+12-30 19:11:10.193  1779  1779 E A       : 	at com.google.android.apps.gsa.speech.k.a.g.d(PG:22)
+12-30 19:11:10.193  1779  1779 E A       : 	at com.google.android.apps.gsa.speech.k.a.g.ks(PG:6)
+12-30 19:11:10.193  1779  1779 E A       : 	at com.google.android.apps.gsa.s3.o.e(PG:14)
+12-30 19:11:10.193  1779  1779 E A       : 	at com.google.android.apps.gsa.s3.p.run(PG:1)
+12-30 19:11:10.193  1779  1779 E A       : 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:487)
+12-30 19:11:10.193  1779  1779 E A       : 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-30 19:11:10.193  1779  1779 E A       : 	at com.google.android.apps.gsa.shared.util.c.a.e.run(PG:2)
+12-30 19:11:10.193  1779  1779 E A       : 	at com.google.android.apps.gsa.shared.util.c.a.bi.run(PG:1)
+12-30 19:11:10.193  1779  1779 E A       : 	at com.google.android.apps.gsa.shared.util.c.a.bi.run(PG:1)
+12-30 19:11:10.193  1779  1779 E A       : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-30 19:11:10.193  1779  1779 E A       : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-30 19:11:10.193  1779  1779 E A       : 	at java.lang.Thread.run(Thread.java:1012)
+12-30 19:11:10.193  1779  1779 E A       : 	at com.google.android.apps.gsa.shared.util.c.a.l.run(PG:5)
+12-30 19:11:10.193  1779  1779 E A       : Caused by: com.google.android.apps.gsa.shared.speech.a.o: errorCode: 65586, engine: 2
+12-30 19:11:10.193  1779  1779 E A       : 	... 15 more
+12-30 19:11:10.193  1779  1779 E A       : Caused by: com.google.android.apps.gsa.shared.speech.a.k: errorCode: 401, engine: 2
+12-30 19:11:10.193  1779  1779 E A       : 	at com.google.android.apps.gsa.assistant.shared.n.h.a(PG:5)
+12-30 19:11:10.193  1779  1779 E A       : 	at com.google.android.apps.gsa.s3.producers.j.hE(PG:2)
+12-30 19:11:10.193  1779  1779 E A       : 	at com.google.android.apps.gsa.speech.k.a.g.d(PG:16)
+12-30 19:11:10.193  1779  1779 E A       : 	... 12 more
+12-30 19:11:10.196  5577  6876 I GmsDebugLogger: [73] 1801
+12-30 19:11:10.196  1779  2465 W CronetNetworkRqstWrppr: Upload request without a content type.
+12-30 19:11:10.197  1779  4421 I NetworkRecognitionRnr: Using pair HTTP connection
+12-30 19:11:10.198  5577  6876 W ZappDownloader: No successful module downloads for requested features [vision.ocr].
+12-30 19:11:10.198  5577  6876 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-30 19:11:10.199  1779  2591 I A       : [Upload] Connected
+12-30 19:11:10.199  5577  6876 W ChimeraConfigService: Retry attempt was throttled. [CONTEXT service_id=264 ]
+12-30 19:11:10.199  5577  6876 I GmsDebugLogger: [83] 1 [vision.ocr]
+12-30 19:11:10.200  5577  6874 W Vision  : Request for optional module download of ocr failed. Request again.
+12-30 19:11:10.200  5577  6874 W Vision  : Would have logged:
+12-30 19:11:10.200  5577  6874 W Vision  : # dsae@37884fe7
+12-30 19:11:10.200  5577  6874 I Vision  : Schedule retrying download ocr at 299186 with backoff 80 seconds
+12-30 19:11:10.201  1779  1779 W A       : Failed to sync device settings.
+12-30 19:11:10.201  1779  1779 I A       : Retrying to sync device settings.
+12-30 19:11:10.202  1779  2465 W A       : Failed to get connectivityLock in 4000 ms
+12-30 19:11:10.203  1779  2465 W CronetNetworkRqstWrppr: Upload request without a content type.
+12-30 19:11:10.206  1779  2469 E cr_CronetUrlRequestContext: Exception in upload method
+12-30 19:11:10.206  1779  2469 E cr_CronetUrlRequestContext: com.google.android.apps.gsa.shared.r.d: Error code: 262182
+12-30 19:11:10.206  1779  2469 E cr_CronetUrlRequestContext: 	at com.google.android.libraries.gsa.c.a.ar.b(PG:1)
+12-30 19:11:10.206  1779  2469 E cr_CronetUrlRequestContext: 	at com.google.android.libraries.gsa.c.a.o.read(PG:2)
+12-30 19:11:10.206  1779  2469 E cr_CronetUrlRequestContext: 	at org.chromium.net.impl.r.run(PG:5)
+12-30 19:11:10.206  1779  2469 E cr_CronetUrlRequestContext: 	at com.google.android.libraries.gsa.c.a.al.run(Unknown Source:2)
+12-30 19:11:10.206  1779  2469 E cr_CronetUrlRequestContext: 	at com.google.android.libraries.gsa.k.a.h.run(PG:2)
+12-30 19:11:10.206  1779  2469 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.util.c.a.cf.b(PG:1)
+12-30 19:11:10.206  1779  2469 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.util.c.a.ci.run(PG:1)
+12-30 19:11:10.206  1779  2469 E cr_CronetUrlRequestContext: 	at com.google.android.libraries.i.ae.run(PG:1)
+12-30 19:11:10.206  1779  2469 E cr_CronetUrlRequestContext: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-30 19:11:10.206  1779  2469 E cr_CronetUrlRequestContext: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-30 19:11:10.206  1779  2469 E cr_CronetUrlRequestContext: 	at com.google.android.libraries.i.k.run(PG:2)
+12-30 19:11:10.206  1779  2469 E cr_CronetUrlRequestContext: 	at com.google.android.libraries.i.p.run(PG:4)
+12-30 19:11:10.206  1779  2469 E cr_CronetUrlRequestContext: 	at java.lang.Thread.run(Thread.java:1012)
+12-30 19:11:10.213   521  2246 W JobScheduler: Job didn't exist in JobStore: c640c15 #u0a132/-353 com.google.android.googlequicksearchbox/com.google.android.apps.gsa.tasks.BackgroundTasksJobService
+12-30 19:11:10.759   969  4918 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-30 19:11:10.761   969  4918 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=62
+12-30 19:11:10.761   969  4918 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-30 19:11:10.761   969  4918 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:333
+12-30 19:11:11.759   969  4918 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-30 19:11:11.760   969  4918 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=62
+12-30 19:11:11.760   969  4918 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-30 19:11:11.760   969  4918 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
+12-30 19:11:12.016   343  1660 D android.hardware.audio@7.1-impl.ranchu: threadLoop: entering standby, frames: 1169600
+12-30 19:11:12.204   521  2246 D ConnectivityService: requestNetwork for uid/pid:10132/1779 activeRequest: null callbackRequest: 148 [NetworkRequest [ REQUEST id=148, [ Transports: CELLULAR Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VPN&NOT_VCN_MANAGED Uid: 10132 RequestorUid: 10132 RequestorPkg: com.google.android.googlequicksearchbox UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+12-30 19:11:12.205   337   371 I netd    : networkSetPermissionForNetwork(100, 0) <0.81ms>

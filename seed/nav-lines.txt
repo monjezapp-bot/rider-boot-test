@@ -1,1 +1,0 @@
-897:12-30 19:01:55.183  3597  3597 I RiderOfflineMap: nav-stations count=1 current=6ed38285-b22c-4552-bcf0-247193e3f2e7

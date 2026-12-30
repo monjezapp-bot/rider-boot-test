@@ -1,137 +1,57 @@
 --------- beginning of main
-12-30 18:25:31.628  4136  4136 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:25:31.638  4136  4136 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:25:31.638  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{e2c364a VFED..C.. ......I. 922,1417-1038,1533 aid=1073741840} during layout: running second layout pass
-12-30 18:25:31.638  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{899d9bb VFED..C.. ......I. 770,1417-886,1533 aid=1073741839} during layout: running second layout pass
-12-30 18:25:31.638  4136  4136 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:25:31.638  4136  4136 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:25:31.638  4136  4136 W View    : requestLayout() improperly called by dev.togo.rider.offlinemap.HomeOverlay{e3f988c V.ED..... ........ 0,0-1080,2400} during second layout pass: posting in next frame
-12-30 18:25:31.638  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{e2c364a VFED..C.. ........ 922,1417-1038,1533 aid=1073741840} during second layout pass: posting in next frame
-12-30 18:25:31.638  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{899d9bb VFED..C.. ........ 770,1417-886,1533 aid=1073741839} during second layout pass: posting in next frame
-12-30 18:25:31.643  4136  4136 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:25:31.643  4136  4136 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:25:31.643  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{e2c364a VFED..C.. ......I. 922,1417-1038,1533 aid=1073741840} during layout: running second layout pass
-12-30 18:25:31.643  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{899d9bb VFED..C.. ......I. 770,1417-886,1533 aid=1073741839} during layout: running second layout pass
-12-30 18:25:31.643  4136  4136 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:25:31.643  4136  4136 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:25:31.681  4136  4171 D EGL_emulation: app_time_stats: avg=59.61ms min=32.45ms max=110.96ms count=17
-12-30 18:25:31.681  4136  4136 W View    : requestLayout() improperly called by dev.togo.rider.offlinemap.HomeOverlay{e3f988c V.ED..... ........ 0,0-1080,2400} during second layout pass: posting in next frame
-12-30 18:25:31.681  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{e2c364a VFED..C.. ........ 922,1417-1038,1533 aid=1073741840} during second layout pass: posting in next frame
-12-30 18:25:31.682  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{899d9bb VFED..C.. ........ 770,1417-886,1533 aid=1073741839} during second layout pass: posting in next frame
-12-30 18:25:31.692  4136  4136 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:25:31.692  4136  4136 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:25:31.692  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{e2c364a VFED..C.. ......I. 922,1417-1038,1533 aid=1073741840} during layout: running second layout pass
-12-30 18:25:31.692  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{899d9bb VFED..C.. ......I. 770,1417-886,1533 aid=1073741839} during layout: running second layout pass
-12-30 18:25:31.692  4136  4136 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:25:31.693  4136  4136 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:25:31.723  4136  4136 W View    : requestLayout() improperly called by dev.togo.rider.offlinemap.HomeOverlay{e3f988c V.ED..... ........ 0,0-1080,2400} during second layout pass: posting in next frame
-12-30 18:25:31.725  3679  3679 D TaplEvents: TIS / TouchInteractionService.onInputEvent: MotionEvent { action=ACTION_DOWN, actionButton=0, id[0]=0, x[0]=540.0, y[0]=2203.0, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=271964, downTime=271964, deviceId=-1, source=0x1002, displayId=0, eventId=-110497318 }
-12-30 18:25:31.726  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{e2c364a VFED..C.. ........ 922,1417-1038,1533 aid=1073741840} during second layout pass: posting in next frame
-12-30 18:25:31.726  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{899d9bb VFED..C.. ........ 770,1417-886,1533 aid=1073741839} during second layout pass: posting in next frame
-12-30 18:25:31.727  3679  3679 D TaplEvents: TIS / TouchInteractionService.onInputEvent: MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=540.0, y[0]=2203.0, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=271964, downTime=271964, deviceId=-1, source=0x1002, displayId=0, eventId=-516520063 }
-12-30 18:25:31.744  4136  4136 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:25:31.744  4136  4136 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:25:31.744  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{e2c364a VFED..C.. ......I. 922,1417-1038,1533 aid=1073741840} during layout: running second layout pass
-12-30 18:25:31.744  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{899d9bb VFED..C.. ......I. 770,1417-886,1533 aid=1073741839} during layout: running second layout pass
-12-30 18:25:31.745  4136  4136 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:25:31.746  4136  4136 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:25:31.794   395   395 D audioserver: FGS Logger Transaction failed
-12-30 18:25:31.794   395   395 D audioserver: -129
-12-30 18:25:31.794  4136  4136 I RiderOverlay: ns-l7
-12-30 18:25:31.794  4136  4136 I RiderOverlay: ns-sm3
-12-30 18:25:31.795  4136  4136 I RiderSheet: start-busy busy=true
-12-30 18:25:31.854   395   499 D AudioFlinger: mixer(0x7e8714eca930) throttle end: throttle time(33)
-12-30 18:25:32.012   395   499 D audioserver: FGS Logger Transaction failed
-12-30 18:25:32.013   395   499 D audioserver: -129
-12-30 18:25:32.067  4136  5038 D EGL_emulation: app_time_stats: avg=1948.17ms min=1948.17ms max=1948.17ms count=1
-12-30 18:25:32.431  2771  5389 I DialerTaskExecutor: com.android.voicemail.impl.scheduling.TaskExecutor$WorkerThreadHandler.handleMessage:221 executing task com.android.voicemail.impl.ActivationTask@5b530c2 [CONTEXT enable_persistent_logger=true ]
-12-30 18:25:32.431  2771  2771 I DialerLogcatLoggingBindings: com.android.dialer.logging.logcat.LogcatLoggingBindings.logImpression:41 Impression: VVM_ACTIVATION_STARTED
-12-30 18:25:32.432  2771  5389 I DialerPreOMigrationHandler: com.android.voicemail.impl.PreOMigrationHandler.migrate:76 ComponentInfo{com.android.phone/com.android.services.telephony.TelephonyConnectionService}, 1, UserHandle{0} already migrated [CONTEXT enable_persistent_logger=true ]
-12-30 18:25:32.435  2771  5389 I DialerOmtpVvmCarrierConfigHelper: com.android.voicemail.impl.OmtpVvmCarrierConfigHelper.isCarrierAppInstalled:637 carrier app not installed in this device [CONTEXT ratelimit_period="1 MINUTES [skipped: 4]" ]
-12-30 18:25:32.435  2771  5389 I DialerVoicemailStatus: com.android.voicemail.impl.VoicemailStatus$Editor.apply:112 enter
-12-30 18:25:32.435  2771  5389 I DialerVoicemailStatusDataServiceImpl: com.android.dialer.voicemailstatus.dataservice.impl.VoicemailStatusDataServiceImpl.insertOrUpdateVoicemailStatus:196 enter
-12-30 18:25:32.441  2771  6761 I DialerRestVoicemailEnabledFn: com.android.dialer.voicemail.service.impl.vvmclients.rest.RestVoicemailEnabledFn.isEnabled:51 disabled by flag [CONTEXT ratelimit_period="1 MINUTES [skipped: 23]" ]
-12-30 18:25:32.442  2771  6761 I DialerCvvmEnabledFn: com.android.dialer.voicemail.service.impl.vvmclients.omtp.protocol.cvvm.CvvmEnabledFn.isEnabled:37 disabled by flag [CONTEXT ratelimit_period="1 MINUTES [skipped: 11]" ]
-12-30 18:25:32.448  2771  6761 W Settings: Setting airplane_mode_on has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
-12-30 18:25:32.448  2771  6761 I DialerVoicemailStatusDataServiceImpl: com.android.dialer.voicemailstatus.dataservice.impl.VoicemailStatusDataServiceImpl.lambda$insertOrUpdateVoicemailStatus$5:213 merged status: # kee@6600c263
-12-30 18:25:32.449  2771  5389 I DialerActivationTask: com.android.voicemail.impl.ActivationTask.onExecuteInBackgroundThread:292 VVM content provider configured - vvm_type_cvvm PhoneAccountHandle: [ComponentName: com.android.phone/com.android.services.telephony.TelephonyConnectionService subId: 1] [CONTEXT enable_persistent_logger=true ]
-12-30 18:25:32.449  2771  5389 I DialerActivationTask: com.android.voicemail.impl.ActivationTask.updateVoicemailsWithIccId:477 conversion disabled [CONTEXT enable_persistent_logger=true ]
-12-30 18:25:32.450  2771  5389 I DialerOmtpVvmCarrierConfigHelper: com.android.voicemail.impl.OmtpVvmCarrierConfigHelper.handleEvent:527 OmtpEvent:CONFIG_ACTIVATING PhoneAccountHandle: [ComponentName: com.android.phone/com.android.services.telephony.TelephonyConnectionService subId: 1] [CONTEXT enable_persistent_logger=true ]
-12-30 18:25:32.450  2771  5389 I DialerVoicemailStatus: com.android.voicemail.impl.VoicemailStatus$Editor.apply:112 enter
-12-30 18:25:32.451  2771  5389 I DialerVoicemailStatusDataServiceImpl: com.android.dialer.voicemailstatus.dataservice.impl.VoicemailStatusDataServiceImpl.insertOrUpdateVoicemailStatus:196 enter
-12-30 18:25:32.459  2771  6761 W Settings: Setting airplane_mode_on has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
-12-30 18:25:32.459  2771  6761 I DialerVoicemailStatusDataServiceImpl: com.android.dialer.voicemailstatus.dataservice.impl.VoicemailStatusDataServiceImpl.lambda$insertOrUpdateVoicemailStatus$5:213 merged status: # kee@6600c263
-12-30 18:25:32.461  2771  5389 I DialerActivationTask: com.android.voicemail.impl.ActivationTask.onExecuteInBackgroundThread:339 sending an activation request [CONTEXT enable_persistent_logger=true ]
-12-30 18:25:32.462   973  5059 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
-12-30 18:25:32.463   973  5059 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=62
-12-30 18:25:32.463   973  5059 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
-12-30 18:25:32.463   973  5059 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:333
-12-30 18:25:32.465  1055  1095 D SmsNumberUtils: enter filterDestAddr. destAddr="[BajqU4K5_YhSYbs-7QUn0dOwcmI]"
-12-30 18:25:32.465  1055  1095 D SmsNumberUtils: destAddr is not formatted.
-12-30 18:25:32.465  1055  1095 D SmsNumberUtils: leave filterDestAddr, new destAddr="[BajqU4K5_YhSYbs-7QUn0dOwcmI]"
-12-30 18:25:32.468  2771  5389 I DialerLogcatLoggingBindings: com.android.dialer.logging.logcat.LogcatLoggingBindings.logImpression:46 Impression: CVVM_SEND_VVM_SMS
-12-30 18:25:32.517  5870  6762 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.droidguard.DroidGuardGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 272 [CONTEXT service_id=218 ]
-12-30 18:25:32.523  5870  6040 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.droidguard.DroidGuardGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 10 uptime_millis: 10 exec_start_elapsed_seconds: 272 [CONTEXT service_id=218 ]
-12-30 18:25:32.528  2835  3342 D TrafficStats: tagSocket(114) with statsTag=0x1803, statsUid=10131
-12-30 18:25:32.640   519  2267 I RemoteProvisionSysSvc: getRegistration(android.hardware.security.keymint.IRemotelyProvisionedComponent/default)
---------- beginning of system
-12-30 18:25:32.649   519  2267 D ActivityManager: sync unfroze 3598 com.google.android.rkpdapp for 6
-12-30 18:25:32.650   519   519 I RegistrationProxy: onServiceConnected: com.android.rkpdapp.service.RemoteProvisioningService
-12-30 18:25:32.653   519  2267 I RegistrationProxy: IGetRegistrationCallback.onSuccess
-12-30 18:25:32.655   519   827 I RemoteProvisionSysSvc: Fetching key 10131 for client 37412587
-12-30 18:25:32.655   519   827 I RegistrationProxy: getKeyAsync operation started with callback 129938504
-12-30 18:25:32.655  3598  3730 I RkpdRegistrationBinder: Key requested for : android.hardware.security.keymint.IRemotelyProvisionedComponent/default, clientUid: 1017, keyId: 10131, callback: 245825457
-12-30 18:25:32.655  3598  3730 I RkpdRegistrationBinder: Key successfully assigned to client
-12-30 18:25:32.656   519   519 I RemoteProvisionSysSvc: Successfully fetched key for client 37412587
+12-30 19:09:53.286  3426  3426 W View    : requestLayout() improperly called by dev.togo.rider.offlinemap.HomeOverlay{34a302a V.ED..... ........ 0,0-1080,2400} during second layout pass: posting in next frame
+12-30 19:09:53.286  3426  3426 W View    : requestLayout() improperly called by android.widget.TextView{cc32883 VFED..C.. ........ 922,1417-1038,1533 aid=1073741839} during second layout pass: posting in next frame
+12-30 19:09:53.286  3426  3426 W View    : requestLayout() improperly called by android.widget.TextView{dc25a00 VFED..C.. ........ 770,1417-886,1533 aid=1073741838} during second layout pass: posting in next frame
+12-30 19:09:53.292  3426  3426 I RiderOverlay: locate-visible=true sheet=true
+12-30 19:09:53.292  3426  3426 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
+12-30 19:09:53.292  3426  3426 W View    : requestLayout() improperly called by android.widget.TextView{cc32883 VFED..C.. ......I. 922,1417-1038,1533 aid=1073741839} during layout: running second layout pass
+12-30 19:09:53.292  3426  3426 W View    : requestLayout() improperly called by android.widget.TextView{dc25a00 VFED..C.. ......I. 770,1417-886,1533 aid=1073741838} during layout: running second layout pass
+12-30 19:09:53.292  3426  3426 I RiderOverlay: locate-visible=true sheet=true
+12-30 19:09:53.293  3426  3426 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
+12-30 19:09:53.357  3426  3426 W View    : requestLayout() improperly called by dev.togo.rider.offlinemap.HomeOverlay{34a302a V.ED..... ........ 0,0-1080,2400} during second layout pass: posting in next frame
+12-30 19:09:53.359  3426  3426 W View    : requestLayout() improperly called by android.widget.TextView{cc32883 VFED..C.. ........ 922,1417-1038,1533 aid=1073741839} during second layout pass: posting in next frame
+12-30 19:09:53.359  3426  3426 W View    : requestLayout() improperly called by android.widget.TextView{dc25a00 VFED..C.. ........ 770,1417-886,1533 aid=1073741838} during second layout pass: posting in next frame
+12-30 19:09:53.371  3426  3426 I RiderOverlay: locate-visible=true sheet=true
+12-30 19:09:53.371  3426  3426 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
+12-30 19:09:53.371  3426  3426 W View    : requestLayout() improperly called by android.widget.TextView{cc32883 VFED..C.. ......I. 922,1417-1038,1533 aid=1073741839} during layout: running second layout pass
+12-30 19:09:53.371  3426  3426 W View    : requestLayout() improperly called by android.widget.TextView{dc25a00 VFED..C.. ......I. 770,1417-886,1533 aid=1073741838} during layout: running second layout pass
+12-30 19:09:53.371  3426  3426 I RiderOverlay: locate-visible=true sheet=true
+12-30 19:09:53.371  3426  3426 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
+12-30 19:09:53.416  3426  3426 W View    : requestLayout() improperly called by dev.togo.rider.offlinemap.HomeOverlay{34a302a V.ED..... ........ 0,0-1080,2400} during second layout pass: posting in next frame
+12-30 19:09:53.416  3426  3426 W View    : requestLayout() improperly called by android.widget.TextView{cc32883 VFED..C.. ........ 922,1417-1038,1533 aid=1073741839} during second layout pass: posting in next frame
+12-30 19:09:53.416  3426  3426 W View    : requestLayout() improperly called by android.widget.TextView{dc25a00 VFED..C.. ........ 770,1417-886,1533 aid=1073741838} during second layout pass: posting in next frame
+12-30 19:09:53.419  1083  1083 D TaplEvents: TIS / TouchInteractionService.onInputEvent: MotionEvent { action=ACTION_DOWN, actionButton=0, id[0]=0, x[0]=540.0, y[0]=2203.0, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=222405, downTime=222405, deviceId=-1, source=0x1002, displayId=0, eventId=-535696494 }
+12-30 19:09:53.420  1083  1083 D TaplEvents: TIS / TouchInteractionService.onInputEvent: MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=540.0, y[0]=2203.0, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=222405, downTime=222405, deviceId=-1, source=0x1002, displayId=0, eventId=-615344906 }
+12-30 19:09:53.421  3426  3426 I RiderOverlay: locate-visible=true sheet=true
+12-30 19:09:53.421  3426  3426 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
+12-30 19:09:53.421  3426  3426 W View    : requestLayout() improperly called by android.widget.TextView{cc32883 VFED..C.. ......I. 922,1417-1038,1533 aid=1073741839} during layout: running second layout pass
+12-30 19:09:53.421  3426  3426 W View    : requestLayout() improperly called by android.widget.TextView{dc25a00 VFED..C.. ......I. 770,1417-886,1533 aid=1073741838} during layout: running second layout pass
+12-30 19:09:53.421  3426  3426 I RiderOverlay: locate-visible=true sheet=true
+12-30 19:09:53.421  3426  3426 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
+12-30 19:09:53.453   398   413 D audioserver: FGS Logger Transaction failed
+12-30 19:09:53.453   398   413 D audioserver: -129
+12-30 19:09:53.459  3426  3426 I RiderOverlay: ns-l7
+12-30 19:09:53.459  3426  3426 I RiderOverlay: ns-sm3
+12-30 19:09:53.460  3426  3426 I RiderSheet: start-busy busy=true
+12-30 19:09:53.647   398   500 D audioserver: FGS Logger Transaction failed
+12-30 19:09:53.647   398   500 D audioserver: -129
+12-30 19:09:53.712   969  4918 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-30 19:09:53.713   969  4918 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=62
+12-30 19:09:53.713   969  4918 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-30 19:09:53.713   969  4918 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
+12-30 19:09:54.495  6594  6594 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-30 19:09:54.495  6594  6594 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-30 19:09:54.509   134   134 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-30 19:09:54.510  6594  6595 I Gralloc4: mapper 4.x is not supported
 --------- beginning of kernel
-12-30 18:25:32.865     0     0 I servicemanager: Found android.hardware.security.keymint.IRemotelyProvisionedComponent/default in device VINTF manifest.
-12-30 18:25:32.660   519  2267 D BiometricService: Sensor ID(4), oemStrength: 15, updatedStrength: 15, modality 8, state: 0, cookie: 0, sensorId 4, hasEnrollments: false cannot participate in Keystore operations
-12-30 18:25:32.660   519  2267 D BiometricService: Sensor ID(0), oemStrength: 15, updatedStrength: 15, modality 2, state: 0, cookie: 0, sensorId 0, hasEnrollments: false cannot participate in Keystore operations
-12-30 18:25:32.689   334  6766 I resolv  : GetAddrInfoHandler::run: {101 786533 101 983141 10131 0}
-12-30 18:25:32.689  2835  6763 D TrafficStats: tagSocket(122) with statsTag=0x1809, statsUid=-1
-12-30 18:25:32.690  2835  6763 D TrafficStats: tagSocket(122) with statsTag=0x1809, statsUid=-1
-12-30 18:25:32.691  2835  6763 D TrafficStats: tagSocket(122) with statsTag=0x1809, statsUid=-1
-12-30 18:25:32.884  6769  6769 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
-12-30 18:25:32.885  6769  6769 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
-12-30 18:25:32.903   135   135 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
-12-30 18:25:32.903  6769  6770 I Gralloc4: mapper 4.x is not supported
-12-30 18:25:33.113     0     0 I servicemanager: Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest.
-12-30 18:25:32.973  2771  2771 I DialerStatusSmsFetcher: com.android.voicemail.impl.sms.StatusSmsFetcher.onReceive:106 Request SMS successfully sent [CONTEXT enable_persistent_logger=true ]
-12-30 18:25:33.047  2835  6763 W libc    : Access denied finding property "persist.adb.tls_server.enable"
-12-30 18:25:33.047  2835  6763 W libc    : Access denied finding property "service.adb.tls.port"
-12-30 18:25:33.036  2835  2835 W IntentService[D: type=1400 audit(0.0:99): avc:  denied  { read } for  name="u:object_r:system_adbd_prop:s0" dev="tmpfs" ino=292 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:system_adbd_prop:s0 tclass=file permissive=0 app=com.google.android.gms
-12-30 18:25:33.058  2835  6763 W SystemServiceRegistry: No service published for: persistent_data_block
-12-30 18:25:33.044  2835  2835 W IntentService[D: type=1400 audit(0.0:100): avc:  denied  { read } for  name="u:object_r:adbd_prop:s0" dev="tmpfs" ino=60 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:adbd_prop:s0 tclass=file permissive=0 app=com.google.android.gms
-12-30 18:25:33.138  5911  6304 I GmscoreIpa: Starting mediastore instant index [CONTEXT service_id=255 ]
-12-30 18:25:33.149   519  2335 D CompatibilityChangeReporter: Compat change id reported: 182734110; UID 10131; state: ENABLED
-12-30 18:25:33.149   519  2335 D CompatibilityChangeReporter: Compat change id reported: 149924527; UID 10131; state: ENABLED
-12-30 18:25:33.150   519  2335 D CompatibilityChangeReporter: Compat change id reported: 132649864; UID 10131; state: DISABLED
-12-30 18:25:33.462   973  5059 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
-12-30 18:25:33.464   973  5059 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=62
-12-30 18:25:33.464   973  5059 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
-12-30 18:25:33.464   973  5059 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:333
-12-30 18:25:33.518  5911  6013 E WakeLock: DG:service ** IS FORCE-RELEASED ON TIMEOUT **
-12-30 18:25:34.079   519  2345 W AlarmManager: Alarms must either supply a PendingIntent or an AlarmReceiver
-12-30 18:25:34.086  5870  6762 W GLSUser : [DeviceKeyStore] Cannot load key: Device key file not found.
-12-30 18:25:34.087  5870  6762 W GLSUser : [DeviceKeyStore] Cannot load key: Device key file not found.
-12-30 18:25:34.120  5870  6762 W GlsClientGrpc: Voilatile gRPC failure INVALID_ARGUMENT: Application credential header not valid. Please fix the client to pass a valid application credential header. [CONTEXT service_id=6 ]
-12-30 18:25:34.120  5870  6762 W GlsClientGrpc: enms: INVALID_ARGUMENT: Application credential header not valid. Please fix the client to pass a valid application credential header.
-12-30 18:25:34.120  5870  6762 W GlsClientGrpc: 	at enmr.h(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
-12-30 18:25:34.120  5870  6762 W GlsClientGrpc: 	at abxw.u(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-12-30 18:25:34.120  5870  6762 W GlsClientGrpc: 	at abxw.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):17)
-12-30 18:25:34.120  5870  6762 W GlsClientGrpc: 	at abxw.g(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
-12-30 18:25:34.120  5870  6762 W GlsClientGrpc: 	at cyeg.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):27)
-12-30 18:25:34.120  5870  6762 W GlsClientGrpc: 	at czpd.call(:com.google.android.gms@231818047@23.18.18 (190800-535401451):78)
-12-30 18:25:34.120  5870  6762 W GlsClientGrpc: 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
-12-30 18:25:34.120  5870  6762 W GlsClientGrpc: 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
-12-30 18:25:34.120  5870  6762 W GlsClientGrpc: 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):7)
-12-30 18:25:34.120  5870  6762 W GlsClientGrpc: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
-12-30 18:25:34.120  5870  6762 W GlsClientGrpc: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
-12-30 18:25:34.120  5870  6762 W GlsClientGrpc: 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
-12-30 18:25:34.120  5870  6762 W GlsClientGrpc: 	at java.lang.Thread.run(Thread.java:1012)
-12-30 18:25:34.124   519  2345 W AlarmManager: Alarms must either supply a PendingIntent or an AlarmReceiver
-12-30 18:25:34.463   973  5059 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
-12-30 18:25:34.465   973  5059 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=62
-12-30 18:25:34.465   973  5059 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
-12-30 18:25:34.465   973  5059 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:333
-12-30 18:25:34.902   340  5428 D android.hardware.audio@7.1-impl.ranchu: threadLoop: entering standby, frames: 579904
+12-30 19:09:54.706     0     0 I servicemanager: Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest.
+12-30 19:09:54.712   969  4918 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-30 19:09:54.718   969  4918 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=62
+12-30 19:09:54.718   969  4918 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-30 19:09:54.718   969  4918 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:333
+12-30 19:09:54.959   833   833 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+12-30 19:09:55.713   969  4918 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-30 19:09:55.713   969  4918 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=62
+12-30 19:09:55.713   969  4918 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-30 19:09:55.713   969  4918 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
+12-30 19:09:56.525   343  1660 D android.hardware.audio@7.1-impl.ranchu: threadLoop: entering standby, frames: 722432

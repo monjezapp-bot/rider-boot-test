@@ -12,6 +12,7 @@ text=""
 text=""
 text=""
 text=""
+text=""
 text="0"
 text="من"
 text="0"
@@ -19,8 +20,9 @@ text="طلبات"
 text="▾"
 text=""
 text=""
-text="58"
+text="79"
 text=""
+text="➤"
 text="◎"
 text=""
 text=""
@@ -28,8 +30,8 @@ text=""
 text=""
 text="المناوبة اليوم"
 text=""
-text="تأخر البدء 16 دقيقة"
-text="9:01 م"
+text="تأخر البدء 32 دقيقة"
+text="9:17 م"
 text="8:45 م إلى الخميس، 1:00 ص"
 text=""
 text="ابدأ العمل"
@@ -46,5 +48,5 @@ seed/ui-13.xml:0
 + true
 + echo '--- order count strings ---'
 --- order count strings ---
-+ grep -oE '[0-9]+ من [0-9]+ طلبات?' seed/ui-17.xml seed/ui-19.xml
 + head -5
++ grep -oE '[0-9]+ من [0-9]+ طلبات?' seed/ui-17.xml seed/ui-19.xml
