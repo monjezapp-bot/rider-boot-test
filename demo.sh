@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# DEMO-mode behaviour test for the instinct-chat test build.
+# DEMO-mode behaviour test for the instinct-chat test build (com.instinct.chat.test).
 mkdir -p seed
 set -x
 PKG=com.instinct.chat.test
@@ -14,11 +14,15 @@ adb shell dumpsys package $PKG | grep -E 'versionName|versionCode' | head -3 | t
 adb shell pm grant $PKG android.permission.POST_NOTIFICATIONS || true
 adb shell settings put global hide_error_dialogs 1 || true
 adb shell settings put secure anr_show_background 0 || true
+adb root || true
+sleep 6
+UID_APP=$(adb shell stat -c %u /data/data/$PKG 2>/dev/null | tr -d '\r')
+echo "uid=$UID_APP" | tee seed/uid.txt || true
 
 dump() { adb shell uiautomator dump /sdcard/ui.xml >/dev/null 2>&1; adb pull /sdcard/ui.xml "seed/ui-$1.xml" >/dev/null 2>&1; }
 
 tap_text() {
-  P=$(python3 - "seed/ui-$1.xml" "$2" <<'PY'
+  P=$(python3 - "seed/ui-$1.xml" "$2" <<'PYX'
 import sys, re
 xml = open(sys.argv[1], encoding='utf-8').read()
 want = sys.argv[2]
@@ -30,7 +34,7 @@ for m in re.finditer(r'<node[^>]*>', xml):
         x1, y1, x2, y2 = map(int, b.groups())
         print((x1 + x2) // 2, (y1 + y2) // 2)
         break
-PY
+PYX
 )
   if [ -z "$P" ]; then echo "NOTFOUND:$2" | tee -a seed/taps.log; return 1; fi
   echo "tap $2 -> $P" | tee -a seed/taps.log
@@ -38,7 +42,7 @@ PY
 }
 
 tap_class() {
-  P=$(python3 - "seed/ui-$1.xml" "$2" <<'PY'
+  P=$(python3 - "seed/ui-$1.xml" "$2" <<'PYX'
 import sys, re
 xml = open(sys.argv[1], encoding='utf-8').read()
 want = sys.argv[2]
@@ -50,99 +54,90 @@ for m in re.finditer(r'<node[^>]*>', xml):
         x1, y1, x2, y2 = map(int, b.groups())
         print((x1 + x2) // 2, (y1 + y2) // 2)
         break
-PY
+PYX
 )
   if [ -z "$P" ]; then echo "NOTFOUND:$2" | tee -a seed/taps.log; return 1; fi
   echo "tap class $2 -> $P" | tee -a seed/taps.log
   adb shell input tap $P
 }
 
-adb logcat -c || true
+# --- session: the test build is debuggable, so seed the token the login would set ---
 adb shell am force-stop $PKG || true
-adb shell input keyevent 4 || true
-adb shell am start -W -n $PKG/com.instinct.chat.LoginActivity > seed/01-launch.txt 2>&1 || true
-cat seed/01-launch.txt || true
-sleep 6
-dump 01
-adb exec-out screencap -p > seed/01-login.png || true
+adb shell mkdir -p /data/data/$PKG/shared_prefs || true
+cat > /tmp/ic.xml <<'XML'
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+<string name="token">__demo__</string>
+</map>
+XML
+adb push /tmp/ic.xml /data/data/$PKG/shared_prefs/ic.xml || true
+adb shell chown "$UID_APP:$UID_APP" /data/data/$PKG/shared_prefs/ic.xml || true
+adb shell chmod 660 /data/data/$PKG/shared_prefs/ic.xml || true
+adb shell restorecon -R /data/data/$PKG >/dev/null 2>&1 || true
+adb shell ls -la /data/data/$PKG/shared_prefs | tee seed/prefs.txt || true
 
-tap_class 01 "EditText" || true
-sleep 1
-adb shell input text "01000000000" || true
-sleep 1
-adb shell input keyevent 4 || true
-sleep 1
+adb logcat -c || true
+adb shell am start -W -n $PKG/com.instinct.chat.ListActivity > seed/01-launch.txt 2>&1 || true
+cat seed/01-launch.txt || true
+sleep 7
+dump 01
+adb exec-out screencap -p > seed/01-list.png || true
+adb shell pidof $PKG | tee seed/pid-01.txt || true
+
+tap_text 01 "تجربة" || true
+sleep 6
 dump 02
-adb exec-out screencap -p > seed/02-typed.png || true
-tap_text 02 "دخول" || true
-sleep 5
+adb exec-out screencap -p > seed/02-chat-open.png || true
+adb shell pidof $PKG | tee seed/pid-02.txt || true
+
+# item 1: standing at the bottom while demo messages keep arriving
+sleep 14
 dump 03
-if grep -q "سجّل دخولك" seed/ui-03.xml 2>/dev/null; then
-  adb shell input keyevent 4 || true
-  sleep 1
-  tap_text 03 "دخول" || true
-  sleep 5
-  dump 03b
-  adb exec-out screencap -p > seed/03b-retry.png || true
-fi
-adb exec-out screencap -p > seed/03-list.png || true
+adb exec-out screencap -p > seed/03-bottom-arrivals.png || true
 adb shell pidof $PKG | tee seed/pid-03.txt || true
 
-LAST=03; grep -q "سجّل دخولك" seed/ui-03b.xml 2>/dev/null && LAST=03b
-tap_text $LAST "تجربة" || true
-sleep 6
+# item 3/2: scroll up more than a screen (drag DOWN = older), then leave it untouched
+adb shell input swipe 360 400 360 1450 600 || true
+sleep 1
+adb shell input swipe 360 400 360 1450 600 || true
+sleep 1
+adb shell input swipe 360 400 360 1450 600 || true
+sleep 2
 dump 04
-adb exec-out screencap -p > seed/04-chat-open.png || true
-adb shell pidof $PKG | tee seed/pid-04.txt || true
-
-# item 1: standing at the bottom while messages arrive
-sleep 14
-dump 05
-adb exec-out screencap -p > seed/05-bottom-after-arrivals.png || true
-adb shell pidof $PKG | tee seed/pid-05.txt || true
-
-# item 3/2: scroll up more than a screen (drag DOWN moves the view to older messages), then leave it untouched
-adb shell input swipe 360 400 360 1450 600 || true
-sleep 1
-adb shell input swipe 360 400 360 1450 600 || true
-sleep 1
-adb shell input swipe 360 400 360 1450 600 || true
-sleep 2
-dump 06
-adb exec-out screencap -p > seed/06-upscroll.png || true
-sleep 10
-dump 07
-adb exec-out screencap -p > seed/07-up-10s.png || true
+adb exec-out screencap -p > seed/04-upscroll.png || true
 sleep 12
+dump 05
+adb exec-out screencap -p > seed/05-up-12s.png || true
+sleep 12
+dump 06
+adb exec-out screencap -p > seed/06-up-24s.png || true
+adb shell pidof $PKG | tee seed/pid-06.txt || true
+if cmp -s seed/05-up-12s.png seed/06-up-24s.png; then echo IDLE-IDENTICAL > seed/idle-compare.txt; else echo IDLE-DIFFERENT > seed/idle-compare.txt; fi
+
+# jump-down pill
+tap_text 06 "جديدة" || tap_text 06 "جديد" || true
+sleep 3
+dump 07
+adb exec-out screencap -p > seed/07-after-jump.png || true
+
+# item 6: close and reopen twice
+adb shell input keyevent 4 || true
+sleep 3
 dump 08
-adb exec-out screencap -p > seed/08-up-22s.png || true
-adb shell pidof $PKG | tee seed/pid-08.txt || true
-
-# tap the jump-down pill if it is there
-tap_text 08 "جديدة" || tap_text 08 "جديد" || true
-sleep 3
+adb exec-out screencap -p > seed/08-list-back.png || true
+tap_text 08 "تجربة" || true
+sleep 6
 dump 09
-adb exec-out screencap -p > seed/09-after-jump.png || true
-
-# item 6: close and reopen the conversation twice
+adb exec-out screencap -p > seed/09-reopen.png || true
+adb shell pidof $PKG | tee seed/pid-09.txt || true
 adb shell input keyevent 4 || true
 sleep 3
+tap_text 08 "تجربة" || true
+sleep 6
 dump 10
-adb exec-out screencap -p > seed/10-list-back.png || true
-tap_text 10 "تجربة" || true
-sleep 5
-dump 11
-adb exec-out screencap -p > seed/11-reopen.png || true
-adb shell pidof $PKG | tee seed/pid-11.txt || true
-adb shell input keyevent 4 || true
-sleep 2
-tap_text 11 "تجربة" || tap_class 11 "android.widget.ListView" || true
-sleep 5
-dump 12
-adb exec-out screencap -p > seed/12-reopen2.png || true
-adb shell pidof $PKG | tee seed/pid-12.txt || true
+adb exec-out screencap -p > seed/10-reopen2.png || true
+adb shell pidof $PKG | tee seed/pid-10.txt || true
 
-if cmp -s seed/D-idle45.png seed/E-idle60.png; then echo "IDLE-IDENTICAL" > seed/idle-compare.txt; else echo "IDLE-DIFFERENT" > seed/idle-compare.txt; fi
 adb logcat -d > seed/logcat.txt || true
 grep -c 'FATAL EXCEPTION' seed/logcat.txt | tee seed/fatal-count.txt || true
 grep -A20 'FATAL EXCEPTION' seed/logcat.txt > seed/crash.txt 2>/dev/null || true
