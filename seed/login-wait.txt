@@ -1,1 +1,1 @@
-login form after 30s
+login form after 40s
