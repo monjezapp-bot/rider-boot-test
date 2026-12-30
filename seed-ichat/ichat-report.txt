@@ -2,6 +2,9 @@ APP:     versionCode=82 minSdk=23 targetSdk=34     versionName=0.1.81
 STEP0 start screen: Instinct Chat سجّل دخولك بالرمز الرمز دخول 
 code field: 540 1229
 CONTROL(111111): مفيش أي رسالة خطأ = الطلب مش واصل للسيرفر :: Instinct Chat سجّل دخولك بالرمز •••••• دخول 
+LOGIN_BTN before=enabled=true clickable=true
+LOGIN_BTN after3s=enabled=true clickable=true
+LOGIN_BTN after25s=enabled=true clickable=true
 login: FAILED :: Instinct Chat سجّل دخولك بالرمز •••••• دخول 
 ABORT: مفيش شاشة محادثة (login=0 chat=0) — التسعة متوقفة، مفيش نتايج
 STEP1 => NOT RUN :: توقف قبل الدخول للمحادثة

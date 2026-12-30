@@ -38,3 +38,4 @@ tap [login-submit] -> 539 656
 tap [control-submit] -> 539 1066
 tap [login-submit] -> 539 656
 tap [control-submit] -> 539 1066
+tap [control-submit] -> 539 1066
