@@ -90,10 +90,12 @@ dump 05
 adb exec-out screencap -p > seed/05-bottom-after-arrivals.png || true
 adb shell pidof $PKG | tee seed/pid-05.txt || true
 
-# item 3/2: scroll up more than a screen, then leave it untouched
-adb shell input swipe 360 1400 360 300 300 || true
+# item 3/2: scroll up more than a screen (drag DOWN moves the view to older messages), then leave it untouched
+adb shell input swipe 360 400 360 1450 600 || true
 sleep 1
-adb shell input swipe 360 1400 360 300 300 || true
+adb shell input swipe 360 400 360 1450 600 || true
+sleep 1
+adb shell input swipe 360 400 360 1450 600 || true
 sleep 2
 dump 06
 adb exec-out screencap -p > seed/06-upscroll.png || true
@@ -129,6 +131,7 @@ dump 12
 adb exec-out screencap -p > seed/12-reopen2.png || true
 adb shell pidof $PKG | tee seed/pid-12.txt || true
 
+if cmp -s seed/D-idle45.png seed/E-idle60.png; then echo "IDLE-IDENTICAL" > seed/idle-compare.txt; else echo "IDLE-DIFFERENT" > seed/idle-compare.txt; fi
 adb logcat -d > seed/logcat.txt || true
 grep -c 'FATAL EXCEPTION' seed/logcat.txt | tee seed/fatal-count.txt || true
 grep -A20 'FATAL EXCEPTION' seed/logcat.txt > seed/crash.txt 2>/dev/null || true
