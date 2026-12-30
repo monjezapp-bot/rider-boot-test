@@ -18,6 +18,7 @@ jobs:
         uses: reactivecircus/android-emulator-runner@v2
         env:
           ICHAT_KEY: ${{ secrets.ICHAT_KEY }}
+          ICHAT_CODE: ${{ secrets.ICHAT_CODE }}
         with:
           api-level: 34
           target: google_apis
