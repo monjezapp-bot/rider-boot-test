@@ -70,16 +70,27 @@ tap_class 01 "EditText" || true
 sleep 1
 adb shell input text "01000000000" || true
 sleep 1
+adb shell input keyevent 4 || true
+sleep 1
 dump 02
 adb exec-out screencap -p > seed/02-typed.png || true
-tap_text 02 "دخول" || tap_text 02 "تسجيل" || tap_text 02 "ابدأ" || true
-sleep 6
+tap_text 02 "دخول" || true
+sleep 5
 dump 03
+if grep -q "سجّل دخولك" seed/ui-03.xml 2>/dev/null; then
+  adb shell input keyevent 4 || true
+  sleep 1
+  tap_text 03 "دخول" || true
+  sleep 5
+  dump 03b
+  adb exec-out screencap -p > seed/03b-retry.png || true
+fi
 adb exec-out screencap -p > seed/03-list.png || true
 adb shell pidof $PKG | tee seed/pid-03.txt || true
 
-tap_text 03 "تجربة" || tap_class 03 "android.widget.ListView" || true
-sleep 5
+LAST=03; grep -q "سجّل دخولك" seed/ui-03b.xml 2>/dev/null && LAST=03b
+tap_text $LAST "تجربة" || true
+sleep 6
 dump 04
 adb exec-out screencap -p > seed/04-chat-open.png || true
 adb shell pidof $PKG | tee seed/pid-04.txt || true
