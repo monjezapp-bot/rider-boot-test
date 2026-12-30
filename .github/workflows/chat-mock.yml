@@ -16,6 +16,9 @@ jobs:
           sudo udevadm trigger --name-match=kvm
       - name: Six-item behaviour test against the local mock backend
         uses: reactivecircus/android-emulator-runner@v2
+        env:
+          RIDER_PHONE: ${{ secrets.RIDER_PHONE }}
+          RIDER_PASSWORD: ${{ secrets.RIDER_PASSWORD }}
         with:
           api-level: 34
           target: google_apis
@@ -30,7 +33,7 @@ jobs:
         if: always()
         run: |
           git config user.name "boot-bot"
-          git config user.email "boot-bot@users.noreply.github.com"
+          git config user.email "boot-bot@boot-bot.invalid"
           git pull --rebase origin main || git rebase --abort || true
           git add -A seed
           git commit -m "chat mock ${{ github.run_id }}" || echo nothing-to-commit
