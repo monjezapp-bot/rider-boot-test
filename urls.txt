@@ -1,4 +1,4 @@
 https://togo-rider-dl.pages.dev/rider-18374.apk
-https://drive.usercontent.google.com/download?id=1aX3oj1BaVtNKHM8Lju3d-02jwpVcGQaX&export=download&confirm=t
+https://togo-rider-dl.pages.dev/apk/18380/rider-18380.apk
 dev.togo.rider.offlinemap
 .MainActivity
