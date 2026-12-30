@@ -1,0 +1,5 @@
+total 40
+drwx------   4 u0_a192 u0_a192        4096 2026-12-30 00:09 .
+drwxrwx--x 226 system  system        12288 2026-12-30 00:09 ..
+drwxrws--x   2 u0_a192 u0_a192_cache  4096 2026-12-30 00:09 cache
+drwxrws--x   2 u0_a192 u0_a192_cache  4096 2026-12-30 00:09 code_cache
