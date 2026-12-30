@@ -1,302 +1,316 @@
 --------- beginning of main
-12-30 18:08:16.077  4020  4020 W View    : requestLayout() improperly called by android.widget.TextView{a13a373 VFED..C.. ......I. 922,1417-1038,1533 aid=1073741840} during layout: running second layout pass
-12-30 18:08:16.077  4020  4020 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:08:16.077  4020  4020 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:08:16.079  4020  4020 W View    : requestLayout() improperly called by dev.togo.rider.offlinemap.HomeOverlay{b22823a V.ED..... ........ 0,0-1080,2400} during second layout pass: posting in next frame
-12-30 18:08:16.079  4020  4020 W View    : requestLayout() improperly called by android.widget.TextView{a13a373 VFED..C.. ........ 922,1417-1038,1533 aid=1073741840} during second layout pass: posting in next frame
-12-30 18:08:16.087  4020  4020 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:08:16.087  4020  4020 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:08:16.090  4020  4020 W View    : requestLayout() improperly called by android.widget.TextView{a13a373 VFED..C.. ......I. 922,1417-1038,1533 aid=1073741840} during layout: running second layout pass
-12-30 18:08:16.090  4020  4020 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:08:16.090  4020  4020 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:08:16.115  4020  4020 W View    : requestLayout() improperly called by dev.togo.rider.offlinemap.HomeOverlay{b22823a V.ED..... ........ 0,0-1080,2400} during second layout pass: posting in next frame
-12-30 18:08:16.115  4020  4020 W View    : requestLayout() improperly called by android.widget.TextView{a13a373 VFED..C.. ........ 922,1417-1038,1533 aid=1073741840} during second layout pass: posting in next frame
-12-30 18:08:16.144  4020  4020 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:08:16.144  4020  4020 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:08:16.144  4020  4020 W View    : requestLayout() improperly called by android.widget.TextView{a13a373 VFED..C.. ......I. 922,1417-1038,1533 aid=1073741840} during layout: running second layout pass
-12-30 18:08:16.144  4020  4020 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:08:16.144  4020  4020 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:08:16.158  4020  4020 W View    : requestLayout() improperly called by dev.togo.rider.offlinemap.HomeOverlay{b22823a V.ED..... ........ 0,0-1080,2400} during second layout pass: posting in next frame
-12-30 18:08:16.158  4020  4020 W View    : requestLayout() improperly called by android.widget.TextView{a13a373 VFED..C.. ........ 922,1417-1038,1533 aid=1073741840} during second layout pass: posting in next frame
-12-30 18:08:16.173  4020  4020 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:08:16.173  4020  4020 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:08:16.173  4020  4020 W View    : requestLayout() improperly called by android.widget.TextView{a13a373 VFED..C.. ......I. 922,1417-1038,1533 aid=1073741840} during layout: running second layout pass
-12-30 18:08:16.173  4020  4020 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:08:16.173  4020  4020 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:08:16.260   976  4992 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
-12-30 18:08:16.261  4020  4020 W View    : requestLayout() improperly called by dev.togo.rider.offlinemap.HomeOverlay{b22823a V.ED..... ........ 0,0-1080,2400} during second layout pass: posting in next frame
-12-30 18:08:16.261  4020  4020 W View    : requestLayout() improperly called by android.widget.TextView{a13a373 VFED..C.. ........ 922,1417-1038,1533 aid=1073741840} during second layout pass: posting in next frame
-12-30 18:08:16.264   976  4992 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=62
-12-30 18:08:16.264   976  4992 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
-12-30 18:08:16.264   976  4992 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:333
-12-30 18:08:16.272  4020  4020 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:08:16.272  4020  4020 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:08:16.273  4020  4020 W View    : requestLayout() improperly called by android.widget.TextView{a13a373 VFED..C.. ......I. 922,1417-1038,1533 aid=1073741840} during layout: running second layout pass
-12-30 18:08:16.273  4020  4020 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:08:16.273  4020  4020 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:08:16.273  4020  4020 W View    : requestLayout() improperly called by dev.togo.rider.offlinemap.HomeOverlay{b22823a V.ED..... ........ 0,0-1080,2400} during second layout pass: posting in next frame
-12-30 18:08:16.273  4020  4020 W View    : requestLayout() improperly called by android.widget.TextView{a13a373 VFED..C.. ........ 922,1417-1038,1533 aid=1073741840} during second layout pass: posting in next frame
-12-30 18:08:16.287  4020  4020 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:08:16.287  4020  4020 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:08:16.287  4020  4020 W View    : requestLayout() improperly called by android.widget.TextView{a13a373 VFED..C.. ......I. 922,1417-1038,1533 aid=1073741840} during layout: running second layout pass
-12-30 18:08:16.287  4020  4020 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:08:16.287  4020  4020 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:08:16.323  4020  4020 W View    : requestLayout() improperly called by dev.togo.rider.offlinemap.HomeOverlay{b22823a V.ED..... ........ 0,0-1080,2400} during second layout pass: posting in next frame
-12-30 18:08:16.323  4020  4020 W View    : requestLayout() improperly called by android.widget.TextView{a13a373 VFED..C.. ........ 922,1417-1038,1533 aid=1073741840} during second layout pass: posting in next frame
-12-30 18:08:16.337  4020  4020 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:08:16.337  4020  4020 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:08:16.337  4020  4020 W View    : requestLayout() improperly called by android.widget.TextView{a13a373 VFED..C.. ......I. 922,1417-1038,1533 aid=1073741840} during layout: running second layout pass
-12-30 18:08:16.337  4020  4020 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:08:16.337  4020  4020 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:08:16.358  4020  4020 W View    : requestLayout() improperly called by dev.togo.rider.offlinemap.HomeOverlay{b22823a V.ED..... ........ 0,0-1080,2400} during second layout pass: posting in next frame
-12-30 18:08:16.358  4020  4020 W View    : requestLayout() improperly called by android.widget.TextView{a13a373 VFED..C.. ........ 922,1417-1038,1533 aid=1073741840} during second layout pass: posting in next frame
-12-30 18:08:16.376  4020  4020 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:08:16.376  4020  4020 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:08:16.377  4020  4020 W View    : requestLayout() improperly called by android.widget.TextView{a13a373 VFED..C.. ......I. 922,1417-1038,1533 aid=1073741840} during layout: running second layout pass
-12-30 18:08:16.377  4020  4020 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:08:16.377  4020  4020 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:08:16.402  4020  4020 W View    : requestLayout() improperly called by dev.togo.rider.offlinemap.HomeOverlay{b22823a V.ED..... ........ 0,0-1080,2400} during second layout pass: posting in next frame
-12-30 18:08:16.402  4020  4020 W View    : requestLayout() improperly called by android.widget.TextView{a13a373 VFED..C.. ........ 922,1417-1038,1533 aid=1073741840} during second layout pass: posting in next frame
-12-30 18:08:16.434  4020  4020 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:08:16.434  4020  4020 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:08:16.434  4020  4020 W View    : requestLayout() improperly called by android.widget.TextView{a13a373 VFED..C.. ......I. 922,1417-1038,1533 aid=1073741840} during layout: running second layout pass
-12-30 18:08:16.435  4020  4020 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:08:16.435  4020  4020 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:08:16.462  4020  4020 W View    : requestLayout() improperly called by dev.togo.rider.offlinemap.HomeOverlay{b22823a V.ED..... ........ 0,0-1080,2400} during second layout pass: posting in next frame
-12-30 18:08:16.463  4020  4020 W View    : requestLayout() improperly called by android.widget.TextView{a13a373 VFED..C.. ........ 922,1417-1038,1533 aid=1073741840} during second layout pass: posting in next frame
-12-30 18:08:16.511  4020  4020 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:08:16.512  4020  4020 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:08:16.512  4020  4020 W View    : requestLayout() improperly called by android.widget.TextView{a13a373 VFED..C.. ......I. 922,1417-1038,1533 aid=1073741840} during layout: running second layout pass
-12-30 18:08:16.512  4020  4020 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:08:16.512  4020  4020 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:08:16.519  4020  4020 W View    : requestLayout() improperly called by dev.togo.rider.offlinemap.HomeOverlay{b22823a V.ED..... ........ 0,0-1080,2400} during second layout pass: posting in next frame
-12-30 18:08:16.520  4020  4020 W View    : requestLayout() improperly called by android.widget.TextView{a13a373 VFED..C.. ........ 922,1417-1038,1533 aid=1073741840} during second layout pass: posting in next frame
-12-30 18:08:16.566  4020  4020 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:08:16.566  4020  4020 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:08:16.567  4020  4020 W View    : requestLayout() improperly called by android.widget.TextView{a13a373 VFED..C.. ......I. 922,1417-1038,1533 aid=1073741840} during layout: running second layout pass
-12-30 18:08:16.567  4020  4020 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:08:16.567  4020  4020 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:08:16.570  4020  4020 W View    : requestLayout() improperly called by dev.togo.rider.offlinemap.HomeOverlay{b22823a V.ED..... ........ 0,0-1080,2400} during second layout pass: posting in next frame
-12-30 18:08:16.570  4020  4020 W View    : requestLayout() improperly called by android.widget.TextView{a13a373 VFED..C.. ........ 922,1417-1038,1533 aid=1073741840} during second layout pass: posting in next frame
-12-30 18:08:16.587  4020  4020 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:08:16.587  4020  4020 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:08:16.587  4020  4020 W View    : requestLayout() improperly called by android.widget.TextView{a13a373 VFED..C.. ......I. 922,1417-1038,1533 aid=1073741840} during layout: running second layout pass
-12-30 18:08:16.587  4020  4020 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:08:16.587  4020  4020 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:08:16.618  4020  4087 D EGL_emulation: app_time_stats: avg=47.24ms min=26.48ms max=60.62ms count=20
-12-30 18:08:16.624  4020  4020 W View    : requestLayout() improperly called by dev.togo.rider.offlinemap.HomeOverlay{b22823a V.ED..... ........ 0,0-1080,2400} during second layout pass: posting in next frame
-12-30 18:08:16.626  4020  4020 W View    : requestLayout() improperly called by android.widget.TextView{a13a373 VFED..C.. ........ 922,1417-1038,1533 aid=1073741840} during second layout pass: posting in next frame
-12-30 18:08:16.654  4020  4020 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:08:16.654  4020  4020 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:08:16.654  4020  4020 W View    : requestLayout() improperly called by android.widget.TextView{a13a373 VFED..C.. ......I. 922,1417-1038,1533 aid=1073741840} during layout: running second layout pass
-12-30 18:08:16.654  4020  4020 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:08:16.654  4020  4020 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:08:16.661  4020  4020 W View    : requestLayout() improperly called by dev.togo.rider.offlinemap.HomeOverlay{b22823a V.ED..... ........ 0,0-1080,2400} during second layout pass: posting in next frame
-12-30 18:08:16.661  4020  4020 W View    : requestLayout() improperly called by android.widget.TextView{a13a373 VFED..C.. ........ 922,1417-1038,1533 aid=1073741840} during second layout pass: posting in next frame
-12-30 18:08:16.672  4020  4020 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:08:16.672  4020  4020 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:08:16.672  4020  4020 W View    : requestLayout() improperly called by android.widget.TextView{a13a373 VFED..C.. ......I. 922,1417-1038,1533 aid=1073741840} during layout: running second layout pass
-12-30 18:08:16.672  4020  4020 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:08:16.672  4020  4020 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:08:16.710  4020  4020 W View    : requestLayout() improperly called by dev.togo.rider.offlinemap.HomeOverlay{b22823a V.ED..... ........ 0,0-1080,2400} during second layout pass: posting in next frame
-12-30 18:08:16.710  4020  4020 W View    : requestLayout() improperly called by android.widget.TextView{a13a373 VFED..C.. ........ 922,1417-1038,1533 aid=1073741840} during second layout pass: posting in next frame
-12-30 18:08:16.728  4020  4020 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:08:16.728  4020  4020 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:08:16.729  4020  4020 W View    : requestLayout() improperly called by android.widget.TextView{a13a373 VFED..C.. ......I. 922,1417-1038,1533 aid=1073741840} during layout: running second layout pass
-12-30 18:08:16.729  4020  4020 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:08:16.729  4020  4020 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:08:16.750  4020  4020 W View    : requestLayout() improperly called by dev.togo.rider.offlinemap.HomeOverlay{b22823a V.ED..... ........ 0,0-1080,2400} during second layout pass: posting in next frame
-12-30 18:08:16.750  4020  4020 W View    : requestLayout() improperly called by android.widget.TextView{a13a373 VFED..C.. ........ 922,1417-1038,1533 aid=1073741840} during second layout pass: posting in next frame
-12-30 18:08:16.756  4020  4020 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:08:16.756  4020  4020 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:08:16.756  4020  4020 W View    : requestLayout() improperly called by android.widget.TextView{a13a373 VFED..C.. ......I. 922,1417-1038,1533 aid=1073741840} during layout: running second layout pass
-12-30 18:08:16.756  4020  4020 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:08:16.756  4020  4020 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:08:16.841  4020  4020 W View    : requestLayout() improperly called by dev.togo.rider.offlinemap.HomeOverlay{b22823a V.ED..... ........ 0,0-1080,2400} during second layout pass: posting in next frame
-12-30 18:08:16.841  4020  4020 W View    : requestLayout() improperly called by android.widget.TextView{a13a373 VFED..C.. ........ 922,1417-1038,1533 aid=1073741840} during second layout pass: posting in next frame
-12-30 18:08:16.856  4020  4020 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:08:16.859  4020  4020 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:08:16.859  4020  4020 W View    : requestLayout() improperly called by android.widget.TextView{a13a373 VFED..C.. ......I. 922,1417-1038,1533 aid=1073741840} during layout: running second layout pass
-12-30 18:08:16.859  4020  4020 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:08:16.859  4020  4020 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:08:16.859  4020  4020 W View    : requestLayout() improperly called by dev.togo.rider.offlinemap.HomeOverlay{b22823a V.ED..... ........ 0,0-1080,2400} during second layout pass: posting in next frame
-12-30 18:08:16.859  4020  4020 W View    : requestLayout() improperly called by android.widget.TextView{a13a373 VFED..C.. ........ 922,1417-1038,1533 aid=1073741840} during second layout pass: posting in next frame
-12-30 18:08:16.870  4020  4020 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:08:16.870  4020  4020 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:08:16.870  4020  4020 W View    : requestLayout() improperly called by android.widget.TextView{a13a373 VFED..C.. ......I. 922,1417-1038,1533 aid=1073741840} during layout: running second layout pass
-12-30 18:08:16.870  4020  4020 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:08:16.870  4020  4020 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:08:16.915  4020  4020 W View    : requestLayout() improperly called by dev.togo.rider.offlinemap.HomeOverlay{b22823a V.ED..... ........ 0,0-1080,2400} during second layout pass: posting in next frame
-12-30 18:08:16.915  4020  4020 W View    : requestLayout() improperly called by android.widget.TextView{a13a373 VFED..C.. ........ 922,1417-1038,1533 aid=1073741840} during second layout pass: posting in next frame
-12-30 18:08:16.937  4020  4020 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:08:16.937  4020  4020 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:08:16.937  4020  4020 W View    : requestLayout() improperly called by android.widget.TextView{a13a373 VFED..C.. ......I. 922,1417-1038,1533 aid=1073741840} during layout: running second layout pass
-12-30 18:08:16.938  4020  4020 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:08:16.938  4020  4020 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:08:16.961  4020  4020 W View    : requestLayout() improperly called by dev.togo.rider.offlinemap.HomeOverlay{b22823a V.ED..... ........ 0,0-1080,2400} during second layout pass: posting in next frame
-12-30 18:08:16.961  4020  4020 W View    : requestLayout() improperly called by android.widget.TextView{a13a373 VFED..C.. ........ 922,1417-1038,1533 aid=1073741840} during second layout pass: posting in next frame
-12-30 18:08:16.975  4020  4020 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:08:16.975  4020  4020 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:08:16.981  4020  4020 W View    : requestLayout() improperly called by android.widget.TextView{a13a373 VFED..C.. ......I. 922,1417-1038,1533 aid=1073741840} during layout: running second layout pass
-12-30 18:08:16.981  4020  4020 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:08:16.981  4020  4020 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:08:16.998  4020  4020 W View    : requestLayout() improperly called by dev.togo.rider.offlinemap.HomeOverlay{b22823a V.ED..... ........ 0,0-1080,2400} during second layout pass: posting in next frame
-12-30 18:08:16.999  4020  4020 W View    : requestLayout() improperly called by android.widget.TextView{a13a373 VFED..C.. ........ 922,1417-1038,1533 aid=1073741840} during second layout pass: posting in next frame
-12-30 18:08:17.003   840   840 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
-12-30 18:08:17.006  4020  4020 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:08:17.006  4020  4020 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:08:17.006  4020  4020 W View    : requestLayout() improperly called by android.widget.TextView{a13a373 VFED..C.. ......I. 922,1417-1038,1533 aid=1073741840} during layout: running second layout pass
-12-30 18:08:17.006  4020  4020 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:08:17.006  4020  4020 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:08:17.046  4020  4020 W View    : requestLayout() improperly called by dev.togo.rider.offlinemap.HomeOverlay{b22823a V.ED..... ........ 0,0-1080,2400} during second layout pass: posting in next frame
-12-30 18:08:17.046  4020  4020 W View    : requestLayout() improperly called by android.widget.TextView{a13a373 VFED..C.. ........ 922,1417-1038,1533 aid=1073741840} during second layout pass: posting in next frame
-12-30 18:08:17.095  4020  4020 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:08:17.095  4020  4020 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:08:17.095  4020  4020 W View    : requestLayout() improperly called by android.widget.TextView{a13a373 VFED..C.. ......I. 922,1417-1038,1533 aid=1073741840} during layout: running second layout pass
-12-30 18:08:17.096  4020  4020 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:08:17.096  4020  4020 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:08:17.099  4020  4020 W View    : requestLayout() improperly called by dev.togo.rider.offlinemap.HomeOverlay{b22823a V.ED..... ........ 0,0-1080,2400} during second layout pass: posting in next frame
-12-30 18:08:17.099  4020  4020 W View    : requestLayout() improperly called by android.widget.TextView{a13a373 VFED..C.. ........ 922,1417-1038,1533 aid=1073741840} during second layout pass: posting in next frame
-12-30 18:08:17.121  4020  4020 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:08:17.121  4020  4020 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:08:17.121  4020  4020 W View    : requestLayout() improperly called by android.widget.TextView{a13a373 VFED..C.. ......I. 922,1417-1038,1533 aid=1073741840} during layout: running second layout pass
-12-30 18:08:17.121  4020  4020 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:08:17.121  4020  4020 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:08:17.147  4020  4020 W View    : requestLayout() improperly called by dev.togo.rider.offlinemap.HomeOverlay{b22823a V.ED..... ........ 0,0-1080,2400} during second layout pass: posting in next frame
-12-30 18:08:17.147  4020  4020 W View    : requestLayout() improperly called by android.widget.TextView{a13a373 VFED..C.. ........ 922,1417-1038,1533 aid=1073741840} during second layout pass: posting in next frame
-12-30 18:08:17.189  4020  4020 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:08:17.190  4020  4020 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:08:17.190  4020  4020 W View    : requestLayout() improperly called by android.widget.TextView{a13a373 VFED..C.. ......I. 922,1417-1038,1533 aid=1073741840} during layout: running second layout pass
-12-30 18:08:17.190  4020  4020 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:08:17.190  4020  4020 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:08:17.206  4020  4020 W View    : requestLayout() improperly called by dev.togo.rider.offlinemap.HomeOverlay{b22823a V.ED..... ........ 0,0-1080,2400} during second layout pass: posting in next frame
-12-30 18:08:17.206  4020  4020 W View    : requestLayout() improperly called by android.widget.TextView{a13a373 VFED..C.. ........ 922,1417-1038,1533 aid=1073741840} during second layout pass: posting in next frame
-12-30 18:08:17.210   976  4992 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
-12-30 18:08:17.211   976  4992 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=62
-12-30 18:08:17.211   976  4992 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
-12-30 18:08:17.211   976  4992 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
-12-30 18:08:17.220  4020  4020 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:08:17.220  4020  4020 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:08:17.221  4020  4020 W View    : requestLayout() improperly called by android.widget.TextView{a13a373 VFED..C.. ......I. 922,1417-1038,1533 aid=1073741840} during layout: running second layout pass
-12-30 18:08:17.221  4020  4020 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:08:17.221  4020  4020 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:08:17.288  4020  4020 W View    : requestLayout() improperly called by dev.togo.rider.offlinemap.HomeOverlay{b22823a V.ED..... ........ 0,0-1080,2400} during second layout pass: posting in next frame
-12-30 18:08:17.288  4020  4020 W View    : requestLayout() improperly called by android.widget.TextView{a13a373 VFED..C.. ........ 922,1417-1038,1533 aid=1073741840} during second layout pass: posting in next frame
-12-30 18:08:17.314  4020  4020 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:08:17.314  4020  4020 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:08:17.314  4020  4020 W View    : requestLayout() improperly called by android.widget.TextView{a13a373 VFED..C.. ......I. 922,1417-1038,1533 aid=1073741840} during layout: running second layout pass
-12-30 18:08:17.314  4020  4020 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:08:17.314  4020  4020 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:08:17.315  4020  4020 W View    : requestLayout() improperly called by dev.togo.rider.offlinemap.HomeOverlay{b22823a V.ED..... ........ 0,0-1080,2400} during second layout pass: posting in next frame
-12-30 18:08:17.315  4020  4020 W View    : requestLayout() improperly called by android.widget.TextView{a13a373 VFED..C.. ........ 922,1417-1038,1533 aid=1073741840} during second layout pass: posting in next frame
-12-30 18:08:17.337  4020  4020 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:08:17.337  4020  4020 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:08:17.337  4020  4020 W View    : requestLayout() improperly called by android.widget.TextView{a13a373 VFED..C.. ......I. 922,1417-1038,1533 aid=1073741840} during layout: running second layout pass
-12-30 18:08:17.337  4020  4020 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:08:17.337  4020  4020 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:08:17.357  4020  4020 W View    : requestLayout() improperly called by dev.togo.rider.offlinemap.HomeOverlay{b22823a V.ED..... ........ 0,0-1080,2400} during second layout pass: posting in next frame
-12-30 18:08:17.357  4020  4020 W View    : requestLayout() improperly called by android.widget.TextView{a13a373 VFED..C.. ........ 922,1417-1038,1533 aid=1073741840} during second layout pass: posting in next frame
-12-30 18:08:17.371  4020  4020 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:08:17.372  4020  4020 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:08:17.372  4020  4020 W View    : requestLayout() improperly called by android.widget.TextView{a13a373 VFED..C.. ......I. 922,1417-1038,1533 aid=1073741840} during layout: running second layout pass
-12-30 18:08:17.372  4020  4020 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:08:17.372  4020  4020 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:08:17.396  4020  4020 W View    : requestLayout() improperly called by dev.togo.rider.offlinemap.HomeOverlay{b22823a V.ED..... ........ 0,0-1080,2400} during second layout pass: posting in next frame
-12-30 18:08:17.396  4020  4020 W View    : requestLayout() improperly called by android.widget.TextView{a13a373 VFED..C.. ........ 922,1417-1038,1533 aid=1073741840} during second layout pass: posting in next frame
-12-30 18:08:17.431  4020  4020 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:08:17.431  4020  4020 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:08:17.431  4020  4020 W View    : requestLayout() improperly called by android.widget.TextView{a13a373 VFED..C.. ......I. 922,1417-1038,1533 aid=1073741840} during layout: running second layout pass
-12-30 18:08:17.431  4020  4020 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:08:17.431  4020  4020 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:08:17.439  4020  4020 W View    : requestLayout() improperly called by dev.togo.rider.offlinemap.HomeOverlay{b22823a V.ED..... ........ 0,0-1080,2400} during second layout pass: posting in next frame
-12-30 18:08:17.440  4020  4020 W View    : requestLayout() improperly called by android.widget.TextView{a13a373 VFED..C.. ........ 922,1417-1038,1533 aid=1073741840} during second layout pass: posting in next frame
-12-30 18:08:17.462  4020  4020 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:08:17.462  4020  4020 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:08:17.462  4020  4020 W View    : requestLayout() improperly called by android.widget.TextView{a13a373 VFED..C.. ......I. 922,1417-1038,1533 aid=1073741840} during layout: running second layout pass
-12-30 18:08:17.462  4020  4020 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:08:17.462  4020  4020 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:08:17.488  4020  4020 W View    : requestLayout() improperly called by dev.togo.rider.offlinemap.HomeOverlay{b22823a V.ED..... ........ 0,0-1080,2400} during second layout pass: posting in next frame
-12-30 18:08:17.489  4020  4020 W View    : requestLayout() improperly called by android.widget.TextView{a13a373 VFED..C.. ........ 922,1417-1038,1533 aid=1073741840} during second layout pass: posting in next frame
-12-30 18:08:17.504  4020  4020 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:08:17.504  4020  4020 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:08:17.504  4020  4020 W View    : requestLayout() improperly called by android.widget.TextView{a13a373 VFED..C.. ......I. 922,1417-1038,1533 aid=1073741840} during layout: running second layout pass
-12-30 18:08:17.504  4020  4020 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:08:17.504  4020  4020 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:08:17.547  4020  4020 W View    : requestLayout() improperly called by dev.togo.rider.offlinemap.HomeOverlay{b22823a V.ED..... ........ 0,0-1080,2400} during second layout pass: posting in next frame
-12-30 18:08:17.547  4020  4020 W View    : requestLayout() improperly called by android.widget.TextView{a13a373 VFED..C.. ........ 922,1417-1038,1533 aid=1073741840} during second layout pass: posting in next frame
-12-30 18:08:17.553  4020  4020 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:08:17.553  4020  4020 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:08:17.554  4020  4020 W View    : requestLayout() improperly called by android.widget.TextView{a13a373 VFED..C.. ......I. 922,1417-1038,1533 aid=1073741840} during layout: running second layout pass
-12-30 18:08:17.554  4020  4020 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:08:17.554  4020  4020 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:08:17.600  4020  4020 W View    : requestLayout() improperly called by dev.togo.rider.offlinemap.HomeOverlay{b22823a V.ED..... ........ 0,0-1080,2400} during second layout pass: posting in next frame
-12-30 18:08:17.600  4020  4020 W View    : requestLayout() improperly called by android.widget.TextView{a13a373 VFED..C.. ........ 922,1417-1038,1533 aid=1073741840} during second layout pass: posting in next frame
-12-30 18:08:17.607  4020  4020 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:08:17.607  4020  4020 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:08:17.607  4020  4020 W View    : requestLayout() improperly called by android.widget.TextView{a13a373 VFED..C.. ......I. 922,1417-1038,1533 aid=1073741840} during layout: running second layout pass
-12-30 18:08:17.607  4020  4020 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:08:17.607  4020  4020 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:08:17.635  4020  4087 D EGL_emulation: app_time_stats: avg=42.77ms min=30.98ms max=62.29ms count=21
-12-30 18:08:17.635  4020  4020 W View    : requestLayout() improperly called by dev.togo.rider.offlinemap.HomeOverlay{b22823a V.ED..... ........ 0,0-1080,2400} during second layout pass: posting in next frame
-12-30 18:08:17.635  4020  4020 W View    : requestLayout() improperly called by android.widget.TextView{a13a373 VFED..C.. ........ 922,1417-1038,1533 aid=1073741840} during second layout pass: posting in next frame
-12-30 18:08:17.637  4020  4020 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:08:17.637  4020  4020 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:08:17.643  4020  4020 W View    : requestLayout() improperly called by android.widget.TextView{a13a373 VFED..C.. ......I. 922,1417-1038,1533 aid=1073741840} during layout: running second layout pass
-12-30 18:08:17.643  4020  4020 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:08:17.643  4020  4020 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:08:17.699  4020  4020 W View    : requestLayout() improperly called by dev.togo.rider.offlinemap.HomeOverlay{b22823a V.ED..... ........ 0,0-1080,2400} during second layout pass: posting in next frame
-12-30 18:08:17.699  4020  4020 W View    : requestLayout() improperly called by android.widget.TextView{a13a373 VFED..C.. ........ 922,1417-1038,1533 aid=1073741840} during second layout pass: posting in next frame
-12-30 18:08:17.706  4020  4020 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:08:17.706  4020  4020 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:08:17.706  4020  4020 W View    : requestLayout() improperly called by android.widget.TextView{a13a373 VFED..C.. ......I. 922,1417-1038,1533 aid=1073741840} during layout: running second layout pass
-12-30 18:08:17.707  4020  4020 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:08:17.707  4020  4020 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:08:17.746  4020  4020 W View    : requestLayout() improperly called by dev.togo.rider.offlinemap.HomeOverlay{b22823a V.ED..... ........ 0,0-1080,2400} during second layout pass: posting in next frame
-12-30 18:08:17.746  4020  4020 W View    : requestLayout() improperly called by android.widget.TextView{a13a373 VFED..C.. ........ 922,1417-1038,1533 aid=1073741840} during second layout pass: posting in next frame
-12-30 18:08:17.754  4020  4020 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:08:17.755  4020  4020 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:08:17.755  4020  4020 W View    : requestLayout() improperly called by android.widget.TextView{a13a373 VFED..C.. ......I. 922,1417-1038,1533 aid=1073741840} during layout: running second layout pass
-12-30 18:08:17.755  4020  4020 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:08:17.755  4020  4020 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:08:17.773  4020  4020 W View    : requestLayout() improperly called by dev.togo.rider.offlinemap.HomeOverlay{b22823a V.ED..... ........ 0,0-1080,2400} during second layout pass: posting in next frame
-12-30 18:08:17.774  4020  4020 W View    : requestLayout() improperly called by android.widget.TextView{a13a373 VFED..C.. ........ 922,1417-1038,1533 aid=1073741840} during second layout pass: posting in next frame
-12-30 18:08:17.790  4020  4020 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:08:17.790  4020  4020 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:08:17.790  4020  4020 W View    : requestLayout() improperly called by android.widget.TextView{a13a373 VFED..C.. ......I. 922,1417-1038,1533 aid=1073741840} during layout: running second layout pass
-12-30 18:08:17.790  4020  4020 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:08:17.790  4020  4020 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:08:17.831  4020  4020 W View    : requestLayout() improperly called by dev.togo.rider.offlinemap.HomeOverlay{b22823a V.ED..... ........ 0,0-1080,2400} during second layout pass: posting in next frame
-12-30 18:08:17.831  4020  4020 W View    : requestLayout() improperly called by android.widget.TextView{a13a373 VFED..C.. ........ 922,1417-1038,1533 aid=1073741840} during second layout pass: posting in next frame
-12-30 18:08:17.837   840   840 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@649d264
+12-30 18:26:14.110  4136  4136 I RiderOverlay: locate-visible=true sheet=true
+12-30 18:26:14.110  4136  4136 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
 --------- beginning of system
-12-30 18:08:17.885   521   534 D CoreBackPreview: Window{a1661c2 u0 Toast}: Setting back callback null
-12-30 18:08:17.887  4020  4020 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:08:17.887  4020  4020 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:08:17.887  4020  4020 W View    : requestLayout() improperly called by android.widget.TextView{a13a373 VFED..C.. ......I. 922,1417-1038,1533 aid=1073741840} during layout: running second layout pass
-12-30 18:08:17.887  4020  4020 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:08:17.887  4020  4020 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:08:17.889  4020  4020 W View    : requestLayout() improperly called by dev.togo.rider.offlinemap.HomeOverlay{b22823a V.ED..... ........ 0,0-1080,2400} during second layout pass: posting in next frame
-12-30 18:08:17.889  4020  4020 W View    : requestLayout() improperly called by android.widget.TextView{a13a373 VFED..C.. ........ 922,1417-1038,1533 aid=1073741840} during second layout pass: posting in next frame
-12-30 18:08:17.891   521   534 W InputManager-JNI: Input channel object 'a1661c2 Toast (client)' was disposed without first being removed with the input manager!
-12-30 18:08:17.892   521   534 W NotificationService: Toast already killed. pkg=dev.togo.rider.offlinemap token=android.os.BinderProxy@180722f
-12-30 18:08:17.904  4020  4020 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:08:17.905  4020  4020 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:08:17.905  4020  4020 W View    : requestLayout() improperly called by android.widget.TextView{a13a373 VFED..C.. ......I. 922,1417-1038,1533 aid=1073741840} during layout: running second layout pass
-12-30 18:08:17.905  4020  4020 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:08:17.905  4020  4020 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:08:17.942  4020  4020 W View    : requestLayout() improperly called by dev.togo.rider.offlinemap.HomeOverlay{b22823a V.ED..... ........ 0,0-1080,2400} during second layout pass: posting in next frame
-12-30 18:08:17.942  4020  4020 W View    : requestLayout() improperly called by android.widget.TextView{a13a373 VFED..C.. ........ 922,1417-1038,1533 aid=1073741840} during second layout pass: posting in next frame
-12-30 18:08:17.997  4020  4020 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:08:17.997  4020  4020 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:08:17.997  4020  4020 W View    : requestLayout() improperly called by android.widget.TextView{a13a373 VFED..C.. ......I. 922,1417-1038,1533 aid=1073741840} during layout: running second layout pass
-12-30 18:08:17.997  4020  4020 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:08:17.997  4020  4020 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:08:17.999  4020  4020 W View    : requestLayout() improperly called by dev.togo.rider.offlinemap.HomeOverlay{b22823a V.ED..... ........ 0,0-1080,2400} during second layout pass: posting in next frame
-12-30 18:08:17.999  4020  4020 W View    : requestLayout() improperly called by android.widget.TextView{a13a373 VFED..C.. ........ 922,1417-1038,1533 aid=1073741840} during second layout pass: posting in next frame
-12-30 18:08:18.003  4020  4020 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:08:18.003  4020  4020 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:08:18.003  4020  4020 W View    : requestLayout() improperly called by android.widget.TextView{a13a373 VFED..C.. ......I. 922,1417-1038,1533 aid=1073741840} during layout: running second layout pass
-12-30 18:08:18.003  4020  4020 I RiderOverlay: locate-visible=true sheet=true
-12-30 18:08:18.003  4020  4020 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
-12-30 18:08:18.078  4020  4020 W View    : requestLayout() improperly called by dev.togo.rider.offlinemap.HomeOverlay{b22823a V.ED..... ........ 0,0-1080,2400} during second layout pass: posting in next frame
-12-30 18:08:18.078  4020  4020 W View    : requestLayout() improperly called by android.widget.TextView{a13a373 VFED..C.. ........ 922,1417-1038,1533 aid=1073741840} during second layout pass: posting in next frame
+12-30 18:26:14.125   519  2346 W AlarmManager: Alarms must either supply a PendingIntent or an AlarmReceiver
+12-30 18:26:14.154  4136  4136 W View    : requestLayout() improperly called by dev.togo.rider.offlinemap.HomeOverlay{e3f988c V.ED..... ........ 0,0-1080,2400} during second layout pass: posting in next frame
+12-30 18:26:14.154  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{e2c364a VFED..C.. ........ 922,1417-1038,1533 aid=1073741840} during second layout pass: posting in next frame
+12-30 18:26:14.154  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{899d9bb VFED..C.. ........ 770,1417-886,1533 aid=1073741839} during second layout pass: posting in next frame
+12-30 18:26:14.159  4136  4136 I RiderOverlay: locate-visible=true sheet=true
+12-30 18:26:14.159  4136  4136 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
+12-30 18:26:14.159  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{e2c364a VFED..C.. ......I. 922,1417-1038,1533 aid=1073741840} during layout: running second layout pass
+12-30 18:26:14.159  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{899d9bb VFED..C.. ......I. 770,1417-886,1533 aid=1073741839} during layout: running second layout pass
+12-30 18:26:14.160  4136  4136 I RiderOverlay: locate-visible=true sheet=true
+12-30 18:26:14.160  4136  4136 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
+12-30 18:26:14.271  4136  4136 W View    : requestLayout() improperly called by dev.togo.rider.offlinemap.HomeOverlay{e3f988c V.ED..... ........ 0,0-1080,2400} during second layout pass: posting in next frame
+12-30 18:26:14.272  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{e2c364a VFED..C.. ........ 922,1417-1038,1533 aid=1073741840} during second layout pass: posting in next frame
+12-30 18:26:14.272  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{899d9bb VFED..C.. ........ 770,1417-886,1533 aid=1073741839} during second layout pass: posting in next frame
+12-30 18:26:14.277  4136  4136 I RiderOverlay: locate-visible=true sheet=true
+12-30 18:26:14.277  4136  4136 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
+12-30 18:26:14.277  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{e2c364a VFED..C.. ......I. 922,1417-1038,1533 aid=1073741840} during layout: running second layout pass
+12-30 18:26:14.278  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{899d9bb VFED..C.. ......I. 770,1417-886,1533 aid=1073741839} during layout: running second layout pass
+12-30 18:26:14.278  4136  4136 I RiderOverlay: locate-visible=true sheet=true
+12-30 18:26:14.278  4136  4136 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
+12-30 18:26:14.297  4136  4136 W View    : requestLayout() improperly called by dev.togo.rider.offlinemap.HomeOverlay{e3f988c V.ED..... ........ 0,0-1080,2400} during second layout pass: posting in next frame
+12-30 18:26:14.297  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{e2c364a VFED..C.. ........ 922,1417-1038,1533 aid=1073741840} during second layout pass: posting in next frame
+12-30 18:26:14.297  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{899d9bb VFED..C.. ........ 770,1417-886,1533 aid=1073741839} during second layout pass: posting in next frame
+12-30 18:26:14.308  4136  4136 I RiderOverlay: locate-visible=true sheet=true
+12-30 18:26:14.308  4136  4136 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
+12-30 18:26:14.309  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{e2c364a VFED..C.. ......I. 922,1417-1038,1533 aid=1073741840} during layout: running second layout pass
+12-30 18:26:14.309  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{899d9bb VFED..C.. ......I. 770,1417-886,1533 aid=1073741839} during layout: running second layout pass
+12-30 18:26:14.309  4136  4136 I RiderOverlay: locate-visible=true sheet=true
+12-30 18:26:14.309  4136  4136 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
+12-30 18:26:14.328  5870  6906 W GLSUser : [DeviceKeyStore] Cannot load key: Device key file not found.
+12-30 18:26:14.328  5870  6906 W GLSUser : [DeviceKeyStore] Cannot load key: Device key file not found.
+12-30 18:26:14.346  4136  4136 W View    : requestLayout() improperly called by dev.togo.rider.offlinemap.HomeOverlay{e3f988c V.ED..... ........ 0,0-1080,2400} during second layout pass: posting in next frame
+12-30 18:26:14.346  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{e2c364a VFED..C.. ........ 922,1417-1038,1533 aid=1073741840} during second layout pass: posting in next frame
+12-30 18:26:14.346  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{899d9bb VFED..C.. ........ 770,1417-886,1533 aid=1073741839} during second layout pass: posting in next frame
+12-30 18:26:14.366  4136  4136 I RiderOverlay: locate-visible=true sheet=true
+12-30 18:26:14.366  4136  4136 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
+12-30 18:26:14.366  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{e2c364a VFED..C.. ......I. 922,1417-1038,1533 aid=1073741840} during layout: running second layout pass
+12-30 18:26:14.366  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{899d9bb VFED..C.. ......I. 770,1417-886,1533 aid=1073741839} during layout: running second layout pass
+12-30 18:26:14.366  4136  4136 I RiderOverlay: locate-visible=true sheet=true
+12-30 18:26:14.366  4136  4136 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
+12-30 18:26:14.396  4136  4136 W View    : requestLayout() improperly called by dev.togo.rider.offlinemap.HomeOverlay{e3f988c V.ED..... ........ 0,0-1080,2400} during second layout pass: posting in next frame
+12-30 18:26:14.396  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{e2c364a VFED..C.. ........ 922,1417-1038,1533 aid=1073741840} during second layout pass: posting in next frame
+12-30 18:26:14.396  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{899d9bb VFED..C.. ........ 770,1417-886,1533 aid=1073741839} during second layout pass: posting in next frame
+12-30 18:26:14.425  4136  4136 I RiderOverlay: locate-visible=true sheet=true
+12-30 18:26:14.426  4136  4136 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
+12-30 18:26:14.426  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{e2c364a VFED..C.. ......I. 922,1417-1038,1533 aid=1073741840} during layout: running second layout pass
+12-30 18:26:14.426  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{899d9bb VFED..C.. ......I. 770,1417-886,1533 aid=1073741839} during layout: running second layout pass
+12-30 18:26:14.426  4136  4136 I RiderOverlay: locate-visible=true sheet=true
+12-30 18:26:14.426  4136  4136 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
+12-30 18:26:14.460  5870  6906 W GlsClientGrpc: Voilatile gRPC failure INVALID_ARGUMENT: Application credential header not valid. Please fix the client to pass a valid application credential header. [CONTEXT service_id=6 ]
+12-30 18:26:14.460  5870  6906 W GlsClientGrpc: enms: INVALID_ARGUMENT: Application credential header not valid. Please fix the client to pass a valid application credential header.
+12-30 18:26:14.460  5870  6906 W GlsClientGrpc: 	at enmr.h(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-30 18:26:14.460  5870  6906 W GlsClientGrpc: 	at abxw.u(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-30 18:26:14.460  5870  6906 W GlsClientGrpc: 	at abxw.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):17)
+12-30 18:26:14.460  5870  6906 W GlsClientGrpc: 	at abxw.g(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-30 18:26:14.460  5870  6906 W GlsClientGrpc: 	at cyeg.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):27)
+12-30 18:26:14.460  5870  6906 W GlsClientGrpc: 	at czpd.call(:com.google.android.gms@231818047@23.18.18 (190800-535401451):78)
+12-30 18:26:14.460  5870  6906 W GlsClientGrpc: 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-30 18:26:14.460  5870  6906 W GlsClientGrpc: 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-30 18:26:14.460  5870  6906 W GlsClientGrpc: 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):7)
+12-30 18:26:14.460  5870  6906 W GlsClientGrpc: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-30 18:26:14.460  5870  6906 W GlsClientGrpc: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-30 18:26:14.460  5870  6906 W GlsClientGrpc: 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-30 18:26:14.460  5870  6906 W GlsClientGrpc: 	at java.lang.Thread.run(Thread.java:1012)
+12-30 18:26:14.476   519  1824 W AlarmManager: Alarms must either supply a PendingIntent or an AlarmReceiver
+12-30 18:26:14.478  4136  4136 W View    : requestLayout() improperly called by dev.togo.rider.offlinemap.HomeOverlay{e3f988c V.ED..... ........ 0,0-1080,2400} during second layout pass: posting in next frame
+12-30 18:26:14.478  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{e2c364a VFED..C.. ........ 922,1417-1038,1533 aid=1073741840} during second layout pass: posting in next frame
+12-30 18:26:14.478  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{899d9bb VFED..C.. ........ 770,1417-886,1533 aid=1073741839} during second layout pass: posting in next frame
+12-30 18:26:14.489   973  5059 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-30 18:26:14.505   973  5059 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=62
+12-30 18:26:14.505   973  5059 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-30 18:26:14.505   973  5059 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:333
+12-30 18:26:14.515  4136  4136 I RiderOverlay: locate-visible=true sheet=true
+12-30 18:26:14.515  4136  4136 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
+12-30 18:26:14.515  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{e2c364a VFED..C.. ......I. 922,1417-1038,1533 aid=1073741840} during layout: running second layout pass
+12-30 18:26:14.515  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{899d9bb VFED..C.. ......I. 770,1417-886,1533 aid=1073741839} during layout: running second layout pass
+12-30 18:26:14.515  4136  4136 I RiderOverlay: locate-visible=true sheet=true
+12-30 18:26:14.515  4136  4136 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
+12-30 18:26:14.519  4136  4136 W View    : requestLayout() improperly called by dev.togo.rider.offlinemap.HomeOverlay{e3f988c V.ED..... ........ 0,0-1080,2400} during second layout pass: posting in next frame
+12-30 18:26:14.519  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{e2c364a VFED..C.. ........ 922,1417-1038,1533 aid=1073741840} during second layout pass: posting in next frame
+12-30 18:26:14.519  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{899d9bb VFED..C.. ........ 770,1417-886,1533 aid=1073741839} during second layout pass: posting in next frame
+12-30 18:26:14.531  4136  4136 I RiderOverlay: locate-visible=true sheet=true
+12-30 18:26:14.531  4136  4136 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
+12-30 18:26:14.531  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{e2c364a VFED..C.. ......I. 922,1417-1038,1533 aid=1073741840} during layout: running second layout pass
+12-30 18:26:14.531  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{899d9bb VFED..C.. ......I. 770,1417-886,1533 aid=1073741839} during layout: running second layout pass
+12-30 18:26:14.531  4136  4136 I RiderOverlay: locate-visible=true sheet=true
+12-30 18:26:14.531  4136  4136 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
+12-30 18:26:14.568  4136  4136 W View    : requestLayout() improperly called by dev.togo.rider.offlinemap.HomeOverlay{e3f988c V.ED..... ........ 0,0-1080,2400} during second layout pass: posting in next frame
+12-30 18:26:14.569  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{e2c364a VFED..C.. ........ 922,1417-1038,1533 aid=1073741840} during second layout pass: posting in next frame
+12-30 18:26:14.570  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{899d9bb VFED..C.. ........ 770,1417-886,1533 aid=1073741839} during second layout pass: posting in next frame
+12-30 18:26:14.576  4136  4136 I RiderOverlay: locate-visible=true sheet=true
+12-30 18:26:14.576  4136  4136 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
+12-30 18:26:14.576  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{e2c364a VFED..C.. ......I. 922,1417-1038,1533 aid=1073741840} during layout: running second layout pass
+12-30 18:26:14.576  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{899d9bb VFED..C.. ......I. 770,1417-886,1533 aid=1073741839} during layout: running second layout pass
+12-30 18:26:14.577  4136  4136 I RiderOverlay: locate-visible=true sheet=true
+12-30 18:26:14.577  4136  4136 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
+12-30 18:26:14.665  4136  4136 W View    : requestLayout() improperly called by dev.togo.rider.offlinemap.HomeOverlay{e3f988c V.ED..... ........ 0,0-1080,2400} during second layout pass: posting in next frame
+12-30 18:26:14.665  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{e2c364a VFED..C.. ........ 922,1417-1038,1533 aid=1073741840} during second layout pass: posting in next frame
+12-30 18:26:14.665  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{899d9bb VFED..C.. ........ 770,1417-886,1533 aid=1073741839} during second layout pass: posting in next frame
+12-30 18:26:14.678  4136  4136 I RiderOverlay: locate-visible=true sheet=true
+12-30 18:26:14.678  4136  4136 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
+12-30 18:26:14.678  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{e2c364a VFED..C.. ......I. 922,1417-1038,1533 aid=1073741840} during layout: running second layout pass
+12-30 18:26:14.678  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{899d9bb VFED..C.. ......I. 770,1417-886,1533 aid=1073741839} during layout: running second layout pass
+12-30 18:26:14.679  4136  4136 I RiderOverlay: locate-visible=true sheet=true
+12-30 18:26:14.679  4136  4136 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
+12-30 18:26:14.691  4136  4136 W View    : requestLayout() improperly called by dev.togo.rider.offlinemap.HomeOverlay{e3f988c V.ED..... ........ 0,0-1080,2400} during second layout pass: posting in next frame
+12-30 18:26:14.691  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{e2c364a VFED..C.. ........ 922,1417-1038,1533 aid=1073741840} during second layout pass: posting in next frame
+12-30 18:26:14.691  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{899d9bb VFED..C.. ........ 770,1417-886,1533 aid=1073741839} during second layout pass: posting in next frame
+12-30 18:26:14.692  4136  4136 I RiderOverlay: locate-visible=true sheet=true
+12-30 18:26:14.692  4136  4136 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
+12-30 18:26:14.692  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{e2c364a VFED..C.. ......I. 922,1417-1038,1533 aid=1073741840} during layout: running second layout pass
+12-30 18:26:14.692  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{899d9bb VFED..C.. ......I. 770,1417-886,1533 aid=1073741839} during layout: running second layout pass
+12-30 18:26:14.692  4136  4136 I RiderOverlay: locate-visible=true sheet=true
+12-30 18:26:14.692  4136  4136 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
+12-30 18:26:14.749  4136  4136 W View    : requestLayout() improperly called by dev.togo.rider.offlinemap.HomeOverlay{e3f988c V.ED..... ........ 0,0-1080,2400} during second layout pass: posting in next frame
+12-30 18:26:14.749  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{e2c364a VFED..C.. ........ 922,1417-1038,1533 aid=1073741840} during second layout pass: posting in next frame
+12-30 18:26:14.749  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{899d9bb VFED..C.. ........ 770,1417-886,1533 aid=1073741839} during second layout pass: posting in next frame
+12-30 18:26:14.759  4136  4136 I RiderOverlay: locate-visible=true sheet=true
+12-30 18:26:14.759  4136  4136 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
+12-30 18:26:14.759  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{e2c364a VFED..C.. ......I. 922,1417-1038,1533 aid=1073741840} during layout: running second layout pass
+12-30 18:26:14.759  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{899d9bb VFED..C.. ......I. 770,1417-886,1533 aid=1073741839} during layout: running second layout pass
+12-30 18:26:14.759  4136  4136 I RiderOverlay: locate-visible=true sheet=true
+12-30 18:26:14.760  4136  4136 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
+12-30 18:26:14.793  4136  4136 W View    : requestLayout() improperly called by dev.togo.rider.offlinemap.HomeOverlay{e3f988c V.ED..... ........ 0,0-1080,2400} during second layout pass: posting in next frame
+12-30 18:26:14.793  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{e2c364a VFED..C.. ........ 922,1417-1038,1533 aid=1073741840} during second layout pass: posting in next frame
+12-30 18:26:14.793  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{899d9bb VFED..C.. ........ 770,1417-886,1533 aid=1073741839} during second layout pass: posting in next frame
+12-30 18:26:14.809  4136  4136 I RiderOverlay: locate-visible=true sheet=true
+12-30 18:26:14.809  4136  4136 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
+12-30 18:26:14.809  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{e2c364a VFED..C.. ......I. 922,1417-1038,1533 aid=1073741840} during layout: running second layout pass
+12-30 18:26:14.809  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{899d9bb VFED..C.. ......I. 770,1417-886,1533 aid=1073741839} during layout: running second layout pass
+12-30 18:26:14.809  4136  4136 I RiderOverlay: locate-visible=true sheet=true
+12-30 18:26:14.810  4136  4136 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
+12-30 18:26:14.857  4136  4171 D EGL_emulation: app_time_stats: avg=50.89ms min=27.34ms max=83.23ms count=18
+12-30 18:26:14.858  4136  4136 W View    : requestLayout() improperly called by dev.togo.rider.offlinemap.HomeOverlay{e3f988c V.ED..... ........ 0,0-1080,2400} during second layout pass: posting in next frame
+12-30 18:26:14.858  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{e2c364a VFED..C.. ........ 922,1417-1038,1533 aid=1073741840} during second layout pass: posting in next frame
+12-30 18:26:14.858  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{899d9bb VFED..C.. ........ 770,1417-886,1533 aid=1073741839} during second layout pass: posting in next frame
+12-30 18:26:14.877  4136  4136 I RiderOverlay: locate-visible=true sheet=true
+12-30 18:26:14.877  4136  4136 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
+12-30 18:26:14.877  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{e2c364a VFED..C.. ......I. 922,1417-1038,1533 aid=1073741840} during layout: running second layout pass
+12-30 18:26:14.877  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{899d9bb VFED..C.. ......I. 770,1417-886,1533 aid=1073741839} during layout: running second layout pass
+12-30 18:26:14.877  4136  4136 I RiderOverlay: locate-visible=true sheet=true
+12-30 18:26:14.877  4136  4136 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
+12-30 18:26:14.898   840   840 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@7cb35c1
+12-30 18:26:14.898   519  1824 D CoreBackPreview: Window{63f025a u0 Toast}: Setting back callback null
+12-30 18:26:14.903  4136  4136 W View    : requestLayout() improperly called by dev.togo.rider.offlinemap.HomeOverlay{e3f988c V.ED..... ........ 0,0-1080,2400} during second layout pass: posting in next frame
+12-30 18:26:14.903  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{e2c364a VFED..C.. ........ 922,1417-1038,1533 aid=1073741840} during second layout pass: posting in next frame
+12-30 18:26:14.903  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{899d9bb VFED..C.. ........ 770,1417-886,1533 aid=1073741839} during second layout pass: posting in next frame
+12-30 18:26:14.907   519  1824 W InputManager-JNI: Input channel object '63f025a Toast (client)' was disposed without first being removed with the input manager!
+12-30 18:26:14.908   519  1824 W NotificationService: Toast already killed. pkg=dev.togo.rider.offlinemap token=android.os.BinderProxy@4bc47b9
+12-30 18:26:14.909  4136  4136 I RiderOverlay: locate-visible=true sheet=true
+12-30 18:26:14.909  4136  4136 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
+12-30 18:26:14.910  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{e2c364a VFED..C.. ......I. 922,1417-1038,1533 aid=1073741840} during layout: running second layout pass
+12-30 18:26:14.910  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{899d9bb VFED..C.. ......I. 770,1417-886,1533 aid=1073741839} during layout: running second layout pass
+12-30 18:26:14.910  4136  4136 I RiderOverlay: locate-visible=true sheet=true
+12-30 18:26:14.910  4136  4136 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
+12-30 18:26:14.952  4136  4136 W View    : requestLayout() improperly called by dev.togo.rider.offlinemap.HomeOverlay{e3f988c V.ED..... ........ 0,0-1080,2400} during second layout pass: posting in next frame
+12-30 18:26:14.953  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{e2c364a VFED..C.. ........ 922,1417-1038,1533 aid=1073741840} during second layout pass: posting in next frame
+12-30 18:26:14.953  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{899d9bb VFED..C.. ........ 770,1417-886,1533 aid=1073741839} during second layout pass: posting in next frame
+12-30 18:26:14.963  4136  4136 I RiderOverlay: locate-visible=true sheet=true
+12-30 18:26:14.963  4136  4136 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
+12-30 18:26:14.963  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{e2c364a VFED..C.. ......I. 922,1417-1038,1533 aid=1073741840} during layout: running second layout pass
+12-30 18:26:14.963  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{899d9bb VFED..C.. ......I. 770,1417-886,1533 aid=1073741839} during layout: running second layout pass
+12-30 18:26:14.964  4136  4136 I RiderOverlay: locate-visible=true sheet=true
+12-30 18:26:14.967  4136  4136 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
+12-30 18:26:15.037  4136  4136 W View    : requestLayout() improperly called by dev.togo.rider.offlinemap.HomeOverlay{e3f988c V.ED..... ........ 0,0-1080,2400} during second layout pass: posting in next frame
+12-30 18:26:15.037  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{e2c364a VFED..C.. ........ 922,1417-1038,1533 aid=1073741840} during second layout pass: posting in next frame
+12-30 18:26:15.038  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{899d9bb VFED..C.. ........ 770,1417-886,1533 aid=1073741839} during second layout pass: posting in next frame
+12-30 18:26:15.062  4136  4136 I RiderOverlay: locate-visible=true sheet=true
+12-30 18:26:15.062  4136  4136 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
+12-30 18:26:15.062  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{e2c364a VFED..C.. ......I. 922,1417-1038,1533 aid=1073741840} during layout: running second layout pass
+12-30 18:26:15.063  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{899d9bb VFED..C.. ......I. 770,1417-886,1533 aid=1073741839} during layout: running second layout pass
+12-30 18:26:15.063  4136  4136 I RiderOverlay: locate-visible=true sheet=true
+12-30 18:26:15.063  4136  4136 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
+12-30 18:26:15.071  4136  4136 W View    : requestLayout() improperly called by dev.togo.rider.offlinemap.HomeOverlay{e3f988c V.ED..... ........ 0,0-1080,2400} during second layout pass: posting in next frame
+12-30 18:26:15.072  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{e2c364a VFED..C.. ........ 922,1417-1038,1533 aid=1073741840} during second layout pass: posting in next frame
+12-30 18:26:15.072  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{899d9bb VFED..C.. ........ 770,1417-886,1533 aid=1073741839} during second layout pass: posting in next frame
+12-30 18:26:15.077  4136  4136 I RiderOverlay: locate-visible=true sheet=true
+12-30 18:26:15.077  4136  4136 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
+12-30 18:26:15.077  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{e2c364a VFED..C.. ......I. 922,1417-1038,1533 aid=1073741840} during layout: running second layout pass
+12-30 18:26:15.077  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{899d9bb VFED..C.. ......I. 770,1417-886,1533 aid=1073741839} during layout: running second layout pass
+12-30 18:26:15.077  4136  4136 I RiderOverlay: locate-visible=true sheet=true
+12-30 18:26:15.077  4136  4136 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
+12-30 18:26:15.134  4136  4136 W View    : requestLayout() improperly called by dev.togo.rider.offlinemap.HomeOverlay{e3f988c V.ED..... ........ 0,0-1080,2400} during second layout pass: posting in next frame
+12-30 18:26:15.134  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{e2c364a VFED..C.. ........ 922,1417-1038,1533 aid=1073741840} during second layout pass: posting in next frame
+12-30 18:26:15.134  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{899d9bb VFED..C.. ........ 770,1417-886,1533 aid=1073741839} during second layout pass: posting in next frame
+12-30 18:26:15.144  4136  4136 I RiderOverlay: locate-visible=true sheet=true
+12-30 18:26:15.144  4136  4136 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
+12-30 18:26:15.144  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{e2c364a VFED..C.. ......I. 922,1417-1038,1533 aid=1073741840} during layout: running second layout pass
+12-30 18:26:15.144  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{899d9bb VFED..C.. ......I. 770,1417-886,1533 aid=1073741839} during layout: running second layout pass
+12-30 18:26:15.144  4136  4136 I RiderOverlay: locate-visible=true sheet=true
+12-30 18:26:15.145  4136  4136 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
+12-30 18:26:15.190  4136  4136 W View    : requestLayout() improperly called by dev.togo.rider.offlinemap.HomeOverlay{e3f988c V.ED..... ........ 0,0-1080,2400} during second layout pass: posting in next frame
+12-30 18:26:15.190  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{e2c364a VFED..C.. ........ 922,1417-1038,1533 aid=1073741840} during second layout pass: posting in next frame
+12-30 18:26:15.191  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{899d9bb VFED..C.. ........ 770,1417-886,1533 aid=1073741839} during second layout pass: posting in next frame
+12-30 18:26:15.192  4136  4136 I RiderOverlay: locate-visible=true sheet=true
+12-30 18:26:15.192  4136  4136 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
+12-30 18:26:15.192  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{e2c364a VFED..C.. ......I. 922,1417-1038,1533 aid=1073741840} during layout: running second layout pass
+12-30 18:26:15.192  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{899d9bb VFED..C.. ......I. 770,1417-886,1533 aid=1073741839} during layout: running second layout pass
+12-30 18:26:15.193  4136  4136 I RiderOverlay: locate-visible=true sheet=true
+12-30 18:26:15.196  4136  4136 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
+12-30 18:26:15.247  4136  4136 W View    : requestLayout() improperly called by dev.togo.rider.offlinemap.HomeOverlay{e3f988c V.ED..... ........ 0,0-1080,2400} during second layout pass: posting in next frame
+12-30 18:26:15.247  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{e2c364a VFED..C.. ........ 922,1417-1038,1533 aid=1073741840} during second layout pass: posting in next frame
+12-30 18:26:15.248  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{899d9bb VFED..C.. ........ 770,1417-886,1533 aid=1073741839} during second layout pass: posting in next frame
+12-30 18:26:15.259  4136  4136 I RiderOverlay: locate-visible=true sheet=true
+12-30 18:26:15.259  4136  4136 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
+12-30 18:26:15.260  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{e2c364a VFED..C.. ......I. 922,1417-1038,1533 aid=1073741840} during layout: running second layout pass
+12-30 18:26:15.263  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{899d9bb VFED..C.. ......I. 770,1417-886,1533 aid=1073741839} during layout: running second layout pass
+12-30 18:26:15.263  4136  4136 I RiderOverlay: locate-visible=true sheet=true
+12-30 18:26:15.263  4136  4136 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
+12-30 18:26:15.303  4136  4136 W View    : requestLayout() improperly called by dev.togo.rider.offlinemap.HomeOverlay{e3f988c V.ED..... ........ 0,0-1080,2400} during second layout pass: posting in next frame
+12-30 18:26:15.304  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{e2c364a VFED..C.. ........ 922,1417-1038,1533 aid=1073741840} during second layout pass: posting in next frame
+12-30 18:26:15.304  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{899d9bb VFED..C.. ........ 770,1417-886,1533 aid=1073741839} during second layout pass: posting in next frame
+12-30 18:26:15.309  4136  4136 I RiderOverlay: locate-visible=true sheet=true
+12-30 18:26:15.309  4136  4136 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
+12-30 18:26:15.309  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{e2c364a VFED..C.. ......I. 922,1417-1038,1533 aid=1073741840} during layout: running second layout pass
+12-30 18:26:15.309  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{899d9bb VFED..C.. ......I. 770,1417-886,1533 aid=1073741839} during layout: running second layout pass
+12-30 18:26:15.309  4136  4136 I RiderOverlay: locate-visible=true sheet=true
+12-30 18:26:15.309  4136  4136 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
+12-30 18:26:15.344  4136  4136 W View    : requestLayout() improperly called by dev.togo.rider.offlinemap.HomeOverlay{e3f988c V.ED..... ........ 0,0-1080,2400} during second layout pass: posting in next frame
+12-30 18:26:15.386  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{e2c364a VFED..C.. ........ 922,1417-1038,1533 aid=1073741840} during second layout pass: posting in next frame
+12-30 18:26:15.387  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{899d9bb VFED..C.. ........ 770,1417-886,1533 aid=1073741839} during second layout pass: posting in next frame
+12-30 18:26:15.387  4136  4136 I RiderOverlay: locate-visible=true sheet=true
+12-30 18:26:15.387  4136  4136 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
+12-30 18:26:15.387  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{e2c364a VFED..C.. ......I. 922,1417-1038,1533 aid=1073741840} during layout: running second layout pass
+12-30 18:26:15.388  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{899d9bb VFED..C.. ......I. 770,1417-886,1533 aid=1073741839} during layout: running second layout pass
+12-30 18:26:15.388  4136  4136 I RiderOverlay: locate-visible=true sheet=true
+12-30 18:26:15.388  4136  4136 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
+12-30 18:26:15.406  4136  4136 W View    : requestLayout() improperly called by dev.togo.rider.offlinemap.HomeOverlay{e3f988c V.ED..... ........ 0,0-1080,2400} during second layout pass: posting in next frame
+12-30 18:26:15.406  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{e2c364a VFED..C.. ........ 922,1417-1038,1533 aid=1073741840} during second layout pass: posting in next frame
+12-30 18:26:15.406  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{899d9bb VFED..C.. ........ 770,1417-886,1533 aid=1073741839} during second layout pass: posting in next frame
+12-30 18:26:15.449  4136  4136 I RiderOverlay: locate-visible=true sheet=true
+12-30 18:26:15.449  4136  4136 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
+12-30 18:26:15.449  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{e2c364a VFED..C.. ......I. 922,1417-1038,1533 aid=1073741840} during layout: running second layout pass
+12-30 18:26:15.449  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{899d9bb VFED..C.. ......I. 770,1417-886,1533 aid=1073741839} during layout: running second layout pass
+12-30 18:26:15.449  4136  4136 I RiderOverlay: locate-visible=true sheet=true
+12-30 18:26:15.449  4136  4136 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
+12-30 18:26:15.452  4136  4136 W View    : requestLayout() improperly called by dev.togo.rider.offlinemap.HomeOverlay{e3f988c V.ED..... ........ 0,0-1080,2400} during second layout pass: posting in next frame
+12-30 18:26:15.452  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{e2c364a VFED..C.. ........ 922,1417-1038,1533 aid=1073741840} during second layout pass: posting in next frame
+12-30 18:26:15.452  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{899d9bb VFED..C.. ........ 770,1417-886,1533 aid=1073741839} during second layout pass: posting in next frame
+12-30 18:26:15.488  4136  4136 I RiderOverlay: locate-visible=true sheet=true
+12-30 18:26:15.488  4136  4136 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
+12-30 18:26:15.488  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{e2c364a VFED..C.. ......I. 922,1417-1038,1533 aid=1073741840} during layout: running second layout pass
+12-30 18:26:15.488  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{899d9bb VFED..C.. ......I. 770,1417-886,1533 aid=1073741839} during layout: running second layout pass
+12-30 18:26:15.488  4136  4136 I RiderOverlay: locate-visible=true sheet=true
+12-30 18:26:15.488  4136  4136 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
+12-30 18:26:15.489   973  5059 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-30 18:26:15.490   973  5059 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=62
+12-30 18:26:15.490   973  5059 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-30 18:26:15.490   973  5059 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
+12-30 18:26:15.511  4136  4136 W View    : requestLayout() improperly called by dev.togo.rider.offlinemap.HomeOverlay{e3f988c V.ED..... ........ 0,0-1080,2400} during second layout pass: posting in next frame
+12-30 18:26:15.511  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{e2c364a VFED..C.. ........ 922,1417-1038,1533 aid=1073741840} during second layout pass: posting in next frame
+12-30 18:26:15.511  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{899d9bb VFED..C.. ........ 770,1417-886,1533 aid=1073741839} during second layout pass: posting in next frame
+12-30 18:26:15.527  4136  4136 I RiderOverlay: locate-visible=true sheet=true
+12-30 18:26:15.527  4136  4136 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
+12-30 18:26:15.527  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{e2c364a VFED..C.. ......I. 922,1417-1038,1533 aid=1073741840} during layout: running second layout pass
+12-30 18:26:15.527  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{899d9bb VFED..C.. ......I. 770,1417-886,1533 aid=1073741839} during layout: running second layout pass
+12-30 18:26:15.527  4136  4136 I RiderOverlay: locate-visible=true sheet=true
+12-30 18:26:15.527  4136  4136 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
+12-30 18:26:15.569  4136  4136 W View    : requestLayout() improperly called by dev.togo.rider.offlinemap.HomeOverlay{e3f988c V.ED..... ........ 0,0-1080,2400} during second layout pass: posting in next frame
+12-30 18:26:15.577  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{e2c364a VFED..C.. ........ 922,1417-1038,1533 aid=1073741840} during second layout pass: posting in next frame
+12-30 18:26:15.577  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{899d9bb VFED..C.. ........ 770,1417-886,1533 aid=1073741839} during second layout pass: posting in next frame
+12-30 18:26:15.595  4136  4136 I RiderOverlay: locate-visible=true sheet=true
+12-30 18:26:15.595  4136  4136 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
+12-30 18:26:15.595  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{e2c364a VFED..C.. ......I. 922,1417-1038,1533 aid=1073741840} during layout: running second layout pass
+12-30 18:26:15.595  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{899d9bb VFED..C.. ......I. 770,1417-886,1533 aid=1073741839} during layout: running second layout pass
+12-30 18:26:15.595  4136  4136 I RiderOverlay: locate-visible=true sheet=true
+12-30 18:26:15.595  4136  4136 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
+12-30 18:26:15.632  4136  4136 W View    : requestLayout() improperly called by dev.togo.rider.offlinemap.HomeOverlay{e3f988c V.ED..... ........ 0,0-1080,2400} during second layout pass: posting in next frame
+12-30 18:26:15.632  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{e2c364a VFED..C.. ........ 922,1417-1038,1533 aid=1073741840} during second layout pass: posting in next frame
+12-30 18:26:15.632  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{899d9bb VFED..C.. ........ 770,1417-886,1533 aid=1073741839} during second layout pass: posting in next frame
+12-30 18:26:15.644  4136  4136 I RiderOverlay: locate-visible=true sheet=true
+12-30 18:26:15.644  4136  4136 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
+12-30 18:26:15.644  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{e2c364a VFED..C.. ......I. 922,1417-1038,1533 aid=1073741840} during layout: running second layout pass
+12-30 18:26:15.644  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{899d9bb VFED..C.. ......I. 770,1417-886,1533 aid=1073741839} during layout: running second layout pass
+12-30 18:26:15.644  4136  4136 I RiderOverlay: locate-visible=true sheet=true
+12-30 18:26:15.644  4136  4136 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
+12-30 18:26:15.706  4136  4136 W View    : requestLayout() improperly called by dev.togo.rider.offlinemap.HomeOverlay{e3f988c V.ED..... ........ 0,0-1080,2400} during second layout pass: posting in next frame
+12-30 18:26:15.706  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{e2c364a VFED..C.. ........ 922,1417-1038,1533 aid=1073741840} during second layout pass: posting in next frame
+12-30 18:26:15.707  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{899d9bb VFED..C.. ........ 770,1417-886,1533 aid=1073741839} during second layout pass: posting in next frame
+12-30 18:26:15.709  4136  4136 I RiderOverlay: locate-visible=true sheet=true
+12-30 18:26:15.709  4136  4136 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
+12-30 18:26:15.710  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{e2c364a VFED..C.. ......I. 922,1417-1038,1533 aid=1073741840} during layout: running second layout pass
+12-30 18:26:15.710  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{899d9bb VFED..C.. ......I. 770,1417-886,1533 aid=1073741839} during layout: running second layout pass
+12-30 18:26:15.710  4136  4136 I RiderOverlay: locate-visible=true sheet=true
+12-30 18:26:15.710  4136  4136 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
+12-30 18:26:15.761  4136  4136 W View    : requestLayout() improperly called by dev.togo.rider.offlinemap.HomeOverlay{e3f988c V.ED..... ........ 0,0-1080,2400} during second layout pass: posting in next frame
+12-30 18:26:15.761  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{e2c364a VFED..C.. ........ 922,1417-1038,1533 aid=1073741840} during second layout pass: posting in next frame
+12-30 18:26:15.761  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{899d9bb VFED..C.. ........ 770,1417-886,1533 aid=1073741839} during second layout pass: posting in next frame
+12-30 18:26:15.792  4136  4136 I RiderOverlay: locate-visible=true sheet=true
+12-30 18:26:15.792  4136  4136 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
+12-30 18:26:15.792  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{e2c364a VFED..C.. ......I. 922,1417-1038,1533 aid=1073741840} during layout: running second layout pass
+12-30 18:26:15.792  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{899d9bb VFED..C.. ......I. 770,1417-886,1533 aid=1073741839} during layout: running second layout pass
+12-30 18:26:15.792  4136  4136 I RiderOverlay: locate-visible=true sheet=true
+12-30 18:26:15.792  4136  4136 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
+12-30 18:26:15.795  4136  4136 W View    : requestLayout() improperly called by dev.togo.rider.offlinemap.HomeOverlay{e3f988c V.ED..... ........ 0,0-1080,2400} during second layout pass: posting in next frame
+12-30 18:26:15.795  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{e2c364a VFED..C.. ........ 922,1417-1038,1533 aid=1073741840} during second layout pass: posting in next frame
+12-30 18:26:15.795  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{899d9bb VFED..C.. ........ 770,1417-886,1533 aid=1073741839} during second layout pass: posting in next frame
+12-30 18:26:15.871  4136  4171 D EGL_emulation: app_time_stats: avg=50.73ms min=30.12ms max=78.04ms count=18
+12-30 18:26:15.904  4136  4136 I RiderOverlay: locate-visible=true sheet=true
+12-30 18:26:15.904  4136  4136 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
+12-30 18:26:15.904  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{e2c364a VFED..C.. ......I. 922,1417-1038,1533 aid=1073741840} during layout: running second layout pass
+12-30 18:26:15.904  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{899d9bb VFED..C.. ......I. 770,1417-886,1533 aid=1073741839} during layout: running second layout pass
+12-30 18:26:15.904  4136  4136 I RiderOverlay: locate-visible=true sheet=true
+12-30 18:26:15.904  4136  4136 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
+12-30 18:26:15.912  4136  4136 W View    : requestLayout() improperly called by dev.togo.rider.offlinemap.HomeOverlay{e3f988c V.ED..... ........ 0,0-1080,2400} during second layout pass: posting in next frame
+12-30 18:26:15.912  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{e2c364a VFED..C.. ........ 922,1417-1038,1533 aid=1073741840} during second layout pass: posting in next frame
+12-30 18:26:15.912  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{899d9bb VFED..C.. ........ 770,1417-886,1533 aid=1073741839} during second layout pass: posting in next frame
+12-30 18:26:15.926  4136  4136 I RiderOverlay: locate-visible=true sheet=true
+12-30 18:26:15.926  4136  4136 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
+12-30 18:26:15.926  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{e2c364a VFED..C.. ......I. 922,1417-1038,1533 aid=1073741840} during layout: running second layout pass
+12-30 18:26:15.926  4136  4136 W View    : requestLayout() improperly called by android.widget.TextView{899d9bb VFED..C.. ......I. 770,1417-886,1533 aid=1073741839} during layout: running second layout pass
+12-30 18:26:15.926  4136  4136 I RiderOverlay: locate-visible=true sheet=true
+12-30 18:26:15.926  4136  4136 I RiderOverlay: locate-place sheetVis=true sheetTop=1565 sheetH=835 open=true cardBottom=0 margin=867 vis=0
