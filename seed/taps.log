@@ -294,3 +294,24 @@ pill@120s: content-desc="الطلبات: 0 من 0 — افتح قائمة الط
 nav fab: 828 1475
 overview control: NOTFOUND try=8
 NOTFOUND: bell
+tap phone 540 914
+tap pass 540 1063
+login button: 540 1139
+capsule: 613 223
+shift start: 540 2203 try=1
+12-30 17:49:37.708  4188  6195 I RiderOfflineMap: shift-card plan_start=2026-12-30T17:50:00+00:00 plan_end=2026-12-30T23:00:00+00:00 open_shift_ends=- order_count=1 server_now=2026-12-30T17:49:37.952414+00:00
+12-30 17:49:37.822  4188  6195 I RiderOfflineMap: rating-official score=29.38 shift_start=- work=- recording=- break_excess=- status=partial: start component only (approved  measured=-1/-1
+12-30 17:49:40.366  5413  6072 W GLSUser : [AppCertManager] Exception while requesting key: 
+12-30 17:49:40.366  5413  6072 W GLSUser : java.util.concurrent.ExecutionException: avvw: Parse Proto Exception.
+12-30 17:49:40.366  5413  6072 W GLSUser : Caused by: avvw: Parse Proto Exception.
+shift start: 540 2203 try=2
+shift start: 540 2203 try=3
+shift start: 540 2203 try=4
+shift start: 540 2203 try=5
+12-30 17:50:28.034  5413  6289 W TapAndPay: java.lang.NullPointerException: NfcAdapter is null
+shift start: 540 2203 try=6
+shift-start button gone (try 7)
+pill@10s: content-desc="الطلبات: 0 من 1 — افتح قائمة الطلبات"
+nav fab: 828 1475
+overview control: NOTFOUND try=8
+NOTFOUND: bell
