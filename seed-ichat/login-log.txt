@@ -1,81 +1,81 @@
-12-30 22:33:32.780  5461  5593 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-30 22:33:32.784  5461  5593 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-30 22:33:32.787  5461  5593 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-30 22:33:32.792  5461  5593 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-30 22:33:32.795  5461  5593 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-30 22:33:32.798  5461  5593 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-30 22:33:32.803  5461  5593 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-30 22:33:32.807  5461  5593 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-30 22:33:32.815  5461  5593 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-30 22:33:32.821  5461  5593 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-30 22:33:32.825  5461  5807 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-30 22:33:32.830  5461  5807 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-30 22:33:32.834  5461  5898 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-30 22:33:32.837  5461  5593 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-30 22:33:32.843  5461  5593 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-30 22:33:32.849  5461  5593 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-30 22:33:32.856  5461  5807 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-30 22:33:32.862  5461  5802 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-30 22:33:32.865  5461  5802 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-30 22:33:32.880  5461  5808 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-30 22:33:32.888  5461  5808 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-30 22:33:32.902  5461  5898 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-30 22:33:32.908  5461  5898 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-30 22:33:32.912  5461  5802 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-30 22:33:32.918  5461  5807 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-30 22:33:32.922  5461  5807 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-30 22:33:32.926  5461  5807 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-30 22:33:32.930  5461  5807 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-30 22:33:32.934  5461  5807 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-30 22:33:32.939  5461  5807 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-30 22:33:32.943  5461  5807 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-30 22:33:32.947  5461  5807 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-30 22:33:32.951  5461  5807 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-30 22:33:32.954  5461  5807 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-30 22:33:32.959  5461  5807 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-30 22:33:32.963  5461  5807 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-30 22:33:32.967  5461  5807 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-30 22:33:32.971  5461  5807 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-30 22:33:32.976  5461  5807 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-30 22:33:32.979  5461  5807 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-30 22:33:32.983  5461  5807 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-30 22:33:32.987  5461  5807 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-30 22:33:32.990  5461  5807 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-30 22:33:32.998  5461  5807 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-30 22:33:33.001  5461  5807 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-30 22:33:33.006  5461  5807 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-30 22:33:33.018  5461  5807 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-30 22:33:33.026  5461  5807 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-30 22:33:33.034  5461  5807 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-30 22:33:33.039  5461  5807 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-30 22:33:33.044  5461  5808 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-30 22:33:33.049  5461  5808 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-30 22:33:33.063  5461  5808 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-30 22:33:33.107  5461  5787 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-30 22:33:33.115  5461  5787 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-30 22:33:33.136  5461  5787 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-30 22:33:33.158  5461  5787 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-30 22:33:33.164  5461  5787 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-30 22:33:33.185  5461  5787 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-30 22:33:33.190  5461  5593 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-30 22:33:33.196  5461  5802 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-30 22:33:33.201  5461  5898 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-30 22:33:33.205  5461  5593 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-30 22:33:33.209  5461  5808 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-30 22:33:33.213  5461  5808 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-30 22:33:33.218  5461  5593 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-30 22:33:33.225  5461  5594 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-30 22:33:33.229  5461  5593 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-30 22:33:33.234  5461  5593 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
-12-30 22:33:33.766  1008  5932 D NetworkMonitor/100: PROBE_HTTP http://connectivitycheck.gstatic.com/generate_204 Probe failed with exception java.io.IOException: unexpected end of stream on com.android.okhttp.Address@20381c42
-12-30 22:33:33.856  4399  4427 D EGL_emulation: app_time_stats: avg=500.54ms min=498.23ms max=502.85ms count=2
-12-30 22:33:34.004  1008  5931 D NetworkMonitor/100: PROBE_HTTPS https://www.google.com/generate_204 time=249ms ret=204 request={Connection=[close], User-Agent=[Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/60.0.3112.32 Safari/537.36]} headers={null=[HTTP/1.1 204 No Content], Alt-Svc=[h3=":443"; ma=2592000,h3-29=":443"; ma=2592000], Connection=[close], Content-Length=[0], Cross-Origin-Resource-Policy=[cross-origin], Date=[Wed, 30 Dec 2026 22:33:34 GMT], X-Android-Received-Millis=[1798670014003], X-Android-Response-Source=[NETWORK 204], X-Android-Selected-Protocol=[http/1.1], X-Android-Sent-Millis=[1798670013783]}
-12-30 22:33:34.081  5938  5938 W libc    : Access denied finding property "ro.product.name_for_attestation"
-12-30 22:33:34.081  5938  5938 W libc    : Access denied finding property "ro.product.brand_for_attestation"
-12-30 22:33:34.081  5938  5938 W libc    : Access denied finding property "ro.product.model_for_attestation"
-12-30 22:33:34.077  5938  5938 W main    : type=1400 audit(0.0:66): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
-12-30 22:33:34.077  5938  5938 W main    : type=1400 audit(0.0:67): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
-12-30 22:33:34.077  5938  5938 W main    : type=1400 audit(0.0:68): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
-12-30 22:33:35.357  4399  4427 D EGL_emulation: app_time_stats: avg=500.39ms min=498.62ms max=502.66ms count=3
-12-30 22:33:35.389  1680  3055 W A       : [Download] response code: 400
+12-30 22:38:00.752  5388  5502 W PhenotypeConfigurationU: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-30 22:38:00.752  5388  5502 W PhenotypeConfigurationU: 	at zhv.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-30 22:38:00.752  5388  5502 W PhenotypeConfigurationU: 	at hjm.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+12-30 22:38:00.752  5388  5502 W PhenotypeConfigurationU: 	at hjl.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):11)
+12-30 22:38:00.752  5388  5502 W PhenotypeConfigurationU: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-30 22:38:00.767  5388  5715 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-30 22:38:00.778  5388  5715 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-30 22:38:00.781  5388  5715 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-30 22:38:00.781  5388  5715 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-30 22:38:00.781  5388  5715 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):21)
+12-30 22:38:00.781  5388  5715 W PhenotypeConfigurationU: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-30 22:38:00.781  5388  5715 W PhenotypeConfigurationU: 	at zhv.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-30 22:38:00.781  5388  5715 W PhenotypeConfigurationU: 	at hjm.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+12-30 22:38:00.781  5388  5715 W PhenotypeConfigurationU: 	at hjl.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):11)
+12-30 22:38:00.781  5388  5715 W PhenotypeConfigurationU: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-30 22:38:00.782  5388  5844 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-30 22:38:00.784  5388  5844 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-30 22:38:00.784  5388  5844 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-30 22:38:00.784  5388  5844 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):21)
+12-30 22:38:00.784  5388  5844 W PhenotypeConfigurationU: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-30 22:38:00.784  5388  5844 W PhenotypeConfigurationU: 	at zhv.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-30 22:38:00.784  5388  5844 W PhenotypeConfigurationU: 	at hjm.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+12-30 22:38:00.784  5388  5844 W PhenotypeConfigurationU: 	at hjl.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):11)
+12-30 22:38:00.784  5388  5844 W PhenotypeConfigurationU: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-30 22:38:01.880  4293  4318 D EGL_emulation: app_time_stats: avg=500.45ms min=499.46ms max=502.23ms count=3
+12-30 22:38:03.378  4293  4318 D EGL_emulation: app_time_stats: avg=499.36ms min=497.60ms max=500.39ms count=3
+12-30 22:38:05.243   335  6024 I resolv  : res_stats_usable_server: too many resolution errors, ignoring server
+12-30 22:38:05.244   335  6025 I resolv  : res_stats_usable_server: too many resolution errors, ignoring server
+12-30 22:38:05.245  1001  1001 W DnsResolver: resNetworkResult:android.system.ErrnoException: resNetworkResult failed: ECONNREFUSED (Connection refused)
+12-30 22:38:05.245  1001  6023 D NetworkMonitor/100: PROBE_DNS connectivitycheck.gstatic.com 3ms FAIL in type ADDRCONFIG android.net.DnsResolver$DnsException: android.system.ErrnoException: resNetworkResult failed: ECONNREFUSED (Connection refused)
+12-30 22:38:05.246  1001  6023 D NetworkMonitor/100: PROBE_HTTP http://connectivitycheck.gstatic.com/generate_204 Probe failed with exception java.net.ConnectException: Failed to connect to /10.0.2.2:8888
+12-30 22:38:05.246  1001  1001 W DnsResolver: resNetworkResult:android.system.ErrnoException: resNetworkResult failed: ECONNREFUSED (Connection refused)
+12-30 22:38:05.247  1001  6022 D NetworkMonitor/100: PROBE_DNS www.google.com 4ms FAIL in type ADDRCONFIG android.net.DnsResolver$DnsException: android.system.ErrnoException: resNetworkResult failed: ECONNREFUSED (Connection refused)
+12-30 22:38:05.247  1001  6022 D NetworkMonitor/100: PROBE_HTTPS https://www.google.com/generate_204 Probe failed with exception java.net.ConnectException: Failed to connect to /10.0.2.2:8888
+12-30 22:38:05.248  1001  6021 D NetworkMonitor/100: PROBE_FALLBACK http://play.googleapis.com/generate_204 Probe failed with exception java.net.ConnectException: Failed to connect to /10.0.2.2:8888
+12-30 22:38:05.497  4293  4293 E FrameTracker: force finish cuj, time out: J<IME_INSETS_ANIMATION::1@0@com.instinct.chat>
+12-30 22:38:05.878  6026  6026 W libc    : Access denied finding property "ro.product.name_for_attestation"
+12-30 22:38:05.878  6026  6026 W libc    : Access denied finding property "ro.product.brand_for_attestation"
+12-30 22:38:05.878  6026  6026 W libc    : Access denied finding property "ro.product.model_for_attestation"
+12-30 22:38:05.875  6026  6026 W main    : type=1400 audit(0.0:61): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+12-30 22:38:05.875  6026  6026 W main    : type=1400 audit(0.0:62): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+12-30 22:38:05.875  6026  6026 W main    : type=1400 audit(0.0:63): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+12-30 22:38:06.981  1838  1887 I earchbox:search: JIT allocated 62KB for compiled code of java.lang.Object com.google.android.apps.gsa.binaries.velvet.app.ael.b()
+12-30 22:38:07.701  5480  5480 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.auth.cryptauth.cryptauthservice.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsBoundBrokerService }
+12-30 22:38:10.500  1838  1838 I BgTaskExecutorImpl: Starting PERIODIC background task MDD_MAINTENANCE_TASK.
+12-30 22:38:10.512  1838  1838 I BgTaskExecutorImpl: Starting PERIODIC background task REFRESH_AUTH_TOKENS.
+12-30 22:38:10.568  1838  3025 E d       : RuntimeException while executing runnable cb{com.google.apps.tiktok.tracing.ej@6f25a8e} with executor MoreExecutors.directExecutor()
+12-30 22:38:10.568  1838  3025 E d       : java.lang.NullPointerException: Attempt to read from field 'java.lang.String com.google.android.libraries.mdi.download.ae.b' on a null object reference in method 'void com.google.android.libraries.mdi.download.h.bq.gH(java.lang.Object)'
+12-30 22:38:10.594  1838  6053 E d       : RuntimeException while executing runnable cb{com.google.apps.tiktok.tracing.ej@198a6bc} with executor MoreExecutors.directExecutor()
+12-30 22:38:10.594  1838  6053 E d       : java.lang.NullPointerException: Attempt to read from field 'java.lang.String com.google.android.libraries.mdi.download.ae.b' on a null object reference in method 'void com.google.android.libraries.mdi.download.h.bq.gH(java.lang.Object)'
+12-30 22:38:10.625  1838  2347 I HotwordModelPopulator: Updated file group for locale 'hotword_model_en-US_okhey' from location: https://www.gstatic.com/android-search/hotword/x_google/975058821313279e27b2c3f04de0beef/hotword.data. Download already finished.
+12-30 22:38:10.626  1838  2353 I HotwordModelPopulator: Updated file group for locale 'hotword_model_en-US_okhey' from location: https://www.gstatic.com/android-search/hotword/x_google/975058821313279e27b2c3f04de0beef/hotword.data. Download already finished.
+12-30 22:38:10.626  1838  2347 I HotwordModelPopulator: Updated file group for locale 'hotword_model_en-US_okhey' from location: https://www.gstatic.com/android-search/hotword/x_google/975058821313279e27b2c3f04de0beef/hotword.data. Download already finished.
+12-30 22:38:10.627  1838  2353 I HotwordModelPopulator: Updated file group for locale 'hotword_model_en-US_okhey' from location: https://www.gstatic.com/android-search/hotword/x_google/975058821313279e27b2c3f04de0beef/hotword.data. Download already finished.
+12-30 22:38:10.628  1838  2354 I HotwordModelPopulator: Updated file group for locale 'hotword_model_en-US_okhey' from location: https://www.gstatic.com/android-search/hotword/x_google/975058821313279e27b2c3f04de0beef/hotword.data. Download already finished.
+12-30 22:38:10.628  1838  2352 I HotwordModelPopulator: Updated file group for locale 'hotword_model_en-US_okhey' from location: https://www.gstatic.com/android-search/hotword/x_google/975058821313279e27b2c3f04de0beef/hotword.data. Download already finished.
+12-30 22:38:10.731  5480  6047 I ChimeraConfigurator: Detected pending changes for urgent request: [vision.ocr]. Pending module sets: container:2318189190800+mlkit.ocr.common,tflite_dynamite:2640104055100800+tflite_dynamite,vision_ocr:2316024025100000+vision.ocr
+12-30 22:38:10.736  5480  6047 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-30 22:38:10.881  5388  6077 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package: flg=0x45000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+12-30 22:38:11.726  1619  2272 I IPCThreadState: oneway function results for code 2 on binder at 0x7ae7ebfa3420 will be dropped but finished with status UNKNOWN_TRANSACTION
+12-30 22:38:11.959  5388  6078 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package: flg=0x45000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+12-30 22:38:12.395  4293  4318 D EGL_emulation: app_time_stats: avg=498.29ms min=494.81ms max=500.04ms count=3
+12-30 22:38:13.895  4293  4318 D EGL_emulation: app_time_stats: avg=499.94ms min=499.60ms max=500.12ms count=3
+12-30 22:38:14.895  4293  4318 D EGL_emulation: app_time_stats: avg=499.98ms min=499.23ms max=500.73ms count=2
+12-30 22:38:16.912  4293  4318 D EGL_emulation: app_time_stats: avg=500.11ms min=499.90ms max=500.31ms count=2
+12-30 22:38:18.119  6086  6086 W libc    : Access denied finding property "ro.product.name_for_attestation"
+12-30 22:38:18.119  6086  6086 W libc    : Access denied finding property "ro.product.brand_for_attestation"
+12-30 22:38:18.119  6086  6086 W libc    : Access denied finding property "ro.product.model_for_attestation"
+12-30 22:38:18.115  6086  6086 W main    : type=1400 audit(0.0:64): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+12-30 22:38:18.115  6086  6086 W main    : type=1400 audit(0.0:65): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+12-30 22:38:18.115  6086  6086 W main    : type=1400 audit(0.0:66): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+12-30 22:38:18.412  4293  4318 D EGL_emulation: app_time_stats: avg=500.15ms min=499.55ms max=500.85ms count=3
+12-30 22:38:19.413  4293  4318 D EGL_emulation: app_time_stats: avg=500.35ms min=499.11ms max=501.60ms count=2
+12-30 22:38:20.112  6104  6104 W libc    : Access denied finding property "ro.product.name_for_attestation"
+12-30 22:38:20.112  6104  6104 W libc    : Access denied finding property "ro.product.brand_for_attestation"
+12-30 22:38:20.113  6104  6104 W libc    : Access denied finding property "ro.product.model_for_attestation"
+12-30 22:38:20.111  6104  6104 W main    : type=1400 audit(0.0:67): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+12-30 22:38:20.111  6104  6104 W main    : type=1400 audit(0.0:68): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+12-30 22:38:20.111  6104  6104 W main    : type=1400 audit(0.0:69): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+12-30 22:38:21.911  4293  4318 D EGL_emulation: app_time_stats: avg=500.01ms min=498.04ms max=501.98ms count=2
 device_net_ok=200
