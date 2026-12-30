@@ -188,23 +188,24 @@ dismiss_anr || true
 dump 05b
 adb exec-out screencap -p > seed/05b-later2.png || true
 
-# C) tap the jump-down pill
-tap_text 05 "رسايل جديدة" || tap_text 05 "جديدة (" || adb shell input tap 151 2066 || true
+# C) stay scrolled up for the second arrival (t+190s) -> counter must reach (2)
+sleep 45
+dismiss_anr || true
+dump 05c
+adb exec-out screencap -p > seed/05c-after-second-arrival.png || true
+adb shell pidof $PKG | tee seed/pid-05c.txt || true
+
+# D) tap the pill -> jump to the newest message, counter resets
+tap_text 05c "رسايل جديدة" || tap_text 05c "جديدة (" || adb shell input tap 151 2066 || true
 sleep 4
 dismiss_anr || true
 dump 06
 adb exec-out screencap -p > seed/06-after-jump.png || true
-
-# D) IMAGE arrives while at the bottom (t+190s): must load and the list must follow it
-sleep 35
+sleep 6
 dismiss_anr || true
-dump 07
-adb exec-out screencap -p > seed/07-image-at-bottom.png || true
-sleep 10
-dismiss_anr || true
-dump 07b
-adb exec-out screencap -p > seed/07b-image-at-bottom-later.png || true
-adb shell pidof $PKG | tee seed/pid-07.txt || true
+dump 06b
+adb exec-out screencap -p > seed/06b-after-jump-later.png || true
+adb shell pidof $PKG | tee seed/pid-06.txt || true
 
 # E) close and reopen twice: must open at the newest message, counter zero
 adb shell input keyevent 4 || true
