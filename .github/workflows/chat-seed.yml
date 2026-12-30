@@ -18,104 +18,22 @@ jobs:
         uses: reactivecircus/android-emulator-runner@v2
         with:
           api-level: 34
-          emulator-boot-timeout: 900
           target: google_apis
           arch: x86_64
           ram-size: 4096M
           profile: pixel_6
           disable-animations: true
+          emulator-boot-timeout: 900
           emulator-options: -no-snapshot -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none
-          script: |
-            set -x
-            mkdir -p seed
-            curl -fL --retry 3 -o app.apk "https://togo-rider-dl.pages.dev/apk/ichat/instinct-chat-0.1.68-fix.apk"
-            sha256sum app.apk | tee seed/apk.sha256
-            adb install -r app.apk > seed/install.txt 2>&1 || true
-            cat seed/install.txt
-            adb root || true
-            sleep 6
-            adb shell pm path com.instinct.chat | tee seed/pm-path.txt
-            adb shell ls -la /data/data/com.instinct.chat | tee seed/datadir.txt
-            adb shell ls -la /data/data/com.instinct.chat/cache /data/data/com.instinct.chat/shared_prefs /data/data/com.instinct.chat/files 2>&1 | tee seed/dirs.txt
-            UID_APP=$(adb shell dumpsys package com.instinct.chat | grep -m1 'userId=' | tr -d ' \r' | cut -d= -f2)
-            echo "uid=$UID_APP" | tee seed/uid.txt
-            python3 - <<'PY'
-            import json
-            msgs = [
-              {"id":"101","sender":"sara","sender_label":"سارة","body":"أهلاً يا طارق، الطلب وصل ولا لسه؟","kind":"text","created_at":"2026-12-30T00:10:00Z"},
-              {"id":"102","sender":"tarek","body":"وصل خلاص، جاي في الطريق","kind":"text","created_at":"2026-12-30T00:11:00Z"},
-              {"id":"103","sender":"sara","body":"تمام، استنى عليا عند البوابة","kind":"text","created_at":"2026-12-30T00:12:00Z"},
-              {"id":"104","sender":"sara","body":"","kind":"voice","duration_sec":7,"created_at":"2026-12-30T00:13:00Z"},
-              {"id":"105","sender":"tarek","body":"سمعت الرسالة، هبدأ أتحرك","kind":"text","quote_id":"104","quote_body":"","quote_kind":"voice","quote_sender":"sara","created_at":"2026-12-30T00:14:00Z"},
-              {"id":"106","sender":"sara","body":"","kind":"image","created_at":"2026-12-30T00:15:00Z"},
-              {"id":"107","sender":"tarek","body":"وصلت البوابة","kind":"text","created_at":"2026-12-30T00:16:00Z"}
-            ]
-            for i in range(20):
-                msgs.append({"id":str(200+i),"sender":"sara" if i%2 else "tarek","body":"رسالة رقم %d في المحادثة التجريبية" % (i+1),"kind":"text","created_at":"2026-12-30T00:%02d:00Z" % (17+i if 17+i < 60 else 59)})
-            conv = [{"id":1,"title":"سارة","last_body":"وصلت البوابة","last_at":"2026-12-30T00:16:00Z","unread":3}]
-            xml = "<?xml version='1.0' encoding='utf-8' standalone='yes' ?>\n<map>\n"
-            xml += '<string name="token">seed-token-local</string>\n'
-            xml += '<string name="conv_cache">' + json.dumps(conv, ensure_ascii=False).replace("&","&amp;").replace("<","&lt;").replace(">","&gt;") + '</string>\n'
-            xml += '<string name="last_conv">1</string>\n'
-            xml += "</map>\n"
-            open('/tmp/ic.xml','w').write(xml)
-            open('/tmp/msgs_1.json','w').write(json.dumps(msgs, ensure_ascii=False))
-            print('prefs bytes', len(xml), 'msgs', len(msgs))
-            PY
-            adb shell mkdir -p /data/data/com.instinct.chat/shared_prefs /data/data/com.instinct.chat/cache
-            adb push /tmp/ic.xml /data/data/com.instinct.chat/shared_prefs/ic.xml
-            adb push /tmp/msgs_1.json /data/data/com.instinct.chat/cache/msgs_1.json
-            adb shell chown $UID_APP:$UID_APP /data/data/com.instinct.chat/shared_prefs/ic.xml /data/data/com.instinct.chat/cache/msgs_1.json
-            adb shell chmod 660 /data/data/com.instinct.chat/shared_prefs/ic.xml /data/data/com.instinct.chat/cache/msgs_1.json
-            adb shell restorecon -R /data/data/com.instinct.chat >/dev/null 2>&1 || true
-            adb shell ls -la /data/data/com.instinct.chat/shared_prefs /data/data/com.instinct.chat/cache | tee seed/seeded.txt
-            adb logcat -c || true
-            adb shell cmd connectivity airplane-mode enable > seed/airplane.txt 2>&1 || true
-            adb shell svc wifi disable >> seed/airplane.txt 2>&1 || true
-            adb shell svc data disable >> seed/airplane.txt 2>&1 || true
-            sleep 3
-            adb shell am force-stop com.instinct.chat
-            adb shell am start -W -n com.instinct.chat/.ListActivity > seed/launch-list.txt 2>&1 || true
-            cat seed/launch-list.txt
-            sleep 8
-            adb exec-out screencap -p > seed/1-list.png || true
-            adb shell pidof com.instinct.chat | tee seed/pid-list.txt
-            adb shell am start -W -n com.instinct.chat/.ChatActivity --el conv 1 > seed/launch-chat.txt 2>&1 || true
-            cat seed/launch-chat.txt
-            sleep 6
-            adb exec-out screencap -p > seed/2-chat.png || true
-            adb shell pidof com.instinct.chat | tee seed/pid-chat-open.txt
-            adb shell input swipe 540 1400 540 400 300 || true
-            sleep 1
-            adb shell input swipe 540 1400 540 400 300 || true
-            sleep 1
-            adb shell input swipe 540 500 540 1500 300 || true
-            sleep 2
-            adb exec-out screencap -p > seed/3-after-scroll.png || true
-            adb shell pidof com.instinct.chat | tee seed/pid-after-scroll.txt
-            adb shell input tap 540 1200 || true
-            sleep 2
-            adb exec-out screencap -p > seed/4-after-tap.png || true
-            adb shell pidof com.instinct.chat | tee seed/pid-after-tap.txt
-            adb logcat -d > seed/logcat.txt || true
-            grep -c 'FATAL EXCEPTION' seed/logcat.txt | tee seed/fatal-count.txt
-            grep -A15 'FATAL EXCEPTION' seed/logcat.txt > seed/crash.txt || true
-            adb shell dumpsys window | grep -m3 mCurrentFocus > seed/focus.txt 2>&1 || true
-            adb shell am force-stop com.instinct.chat
-            adb shell am start -W -n com.instinct.chat/.ListActivity > seed/relaunch.txt 2>&1 || true
-            sleep 6
-            adb exec-out screencap -p > seed/5-relaunch.png || true
-            adb shell pidof com.instinct.chat | tee seed/pid-relaunch.txt
-            adb shell cmd connectivity airplane-mode disable >/dev/null 2>&1 || true
-            echo DONE | tee seed/DONE.txt
+          script: bash seed.sh
       - name: Commit results
         if: always()
         run: |
           git config user.name "boot-bot"
           git config user.email "boot-bot@users.noreply.github.com"
-          git add -A seed || true
-          git commit -m "chat seed ${{ github.run_id }}" || true
-          git push || true
+          git add -A seed
+          git commit -m "chat seed ${{ github.run_id }}" || echo nothing-to-commit
+          git push || echo push-failed
       - uses: actions/upload-artifact@v4
         if: always()
         with:
