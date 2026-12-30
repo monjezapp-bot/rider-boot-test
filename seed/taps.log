@@ -163,3 +163,9 @@ capsule: 613 223
 NOTFOUND: nav fab
 NOTFOUND: bell
 end control: 540 2204
+tap phone 540 914
+tap pass 540 1063
+login button: 540 1139
+capsule: 613 223
+NOTFOUND: nav fab
+NOTFOUND: bell
