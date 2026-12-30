@@ -149,9 +149,13 @@ dismiss_anr || true
 dump 05
 adb exec-out screencap -p > seed/05-later.png || true
 adb shell pidof $PKG | tee seed/pid-05.txt || true
+sleep 8
+dismiss_anr || true
+dump 05b
+adb exec-out screencap -p > seed/05b-later2.png || true
 
 # item 4/3: tap the jump-down pill if it exists (search the exact counter wording)
-tap_text 05 "رسايل جديدة" || tap_text 05 "جديدة (" || true
+tap_text 05 "رسايل جديدة" || tap_text 05 "جديدة (" || adb shell input tap 151 2066 || true
 sleep 4
 dismiss_anr || true
 dump 06
