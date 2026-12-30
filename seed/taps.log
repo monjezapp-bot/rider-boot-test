@@ -413,3 +413,4 @@ nav fab: 828 1475 try=3
 nav fab: 828 1475 try=4
 overview control: NOTFOUND try=8
 NOTFOUND: bell
+chip: NOTFOUND
