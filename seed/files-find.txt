@@ -1,0 +1,8 @@
+.
+./cache
+./code_cache
+./shared_prefs
+./shared_prefs/ic.xml
+./shared_prefs/ic_test.xml
+./files
+./files/crash_last.txt

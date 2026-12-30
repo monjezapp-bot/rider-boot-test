@@ -1,18 +1,19 @@
-{"event": "start", "port": 8787, "scenario": "scenario.json", "messages": 27, "events": 3, "ts": "2026-12-30T03:28:39"}
-{"method": "GET", "path": "/api/login", "query": "", "auth": "", "ts": "2026-12-30T03:28:41"}
-{"method": "GET", "path": "/api/conversations", "query": "", "auth": "Bearer seed-token-local", "ts": "2026-12-30T03:28:47"}
-{"method": "GET", "path": "/api/hosts", "query": "", "auth": "", "ts": "2026-12-30T03:28:47"}
-{"method": "GET", "path": "/api/conversations", "query": "", "auth": "Bearer seed-token-local", "ts": "2026-12-30T03:28:52"}
-{"method": "GET", "path": "/api/conversations", "query": "", "auth": "Bearer seed-token-local", "ts": "2026-12-30T03:28:57"}
-{"method": "GET", "path": "/api/messages", "query": "after=0", "auth": "Bearer seed-token-local", "ts": "2026-12-30T03:29:01"}
-{"method": "GET", "path": "/api/messages", "query": "after=0", "auth": "Bearer seed-token-local", "ts": "2026-12-30T03:29:03"}
-{"method": "GET", "path": "/api/hosts", "query": "", "auth": "", "ts": "2026-12-30T03:29:17"}
-{"method": "GET", "path": "/api/conversations", "query": "", "auth": "Bearer seed-token-local", "ts": "2026-12-30T03:29:18"}
-{"method": "GET", "path": "/api/conversations", "query": "", "auth": "Bearer seed-token-local", "ts": "2026-12-30T03:29:22"}
-{"method": "GET", "path": "/api/conversations", "query": "", "auth": "Bearer seed-token-local", "ts": "2026-12-30T03:29:27"}
-{"method": "GET", "path": "/api/messages", "query": "after=219", "auth": "Bearer seed-token-local", "ts": "2026-12-30T03:29:31"}
-{"method": "GET", "path": "/api/messages", "query": "after=219", "auth": "Bearer seed-token-local", "ts": "2026-12-30T03:29:33"}
-{"event": "inject", "at_s": 70, "ids": ["301"], "ts": "2026-12-30T03:29:49"}
-{"method": "GET", "path": "/api/messages", "query": "after=219", "auth": "Bearer seed-token-local", "ts": "2026-12-30T03:30:33"}
-{"event": "inject", "at_s": 130, "ids": ["302"], "ts": "2026-12-30T03:30:49"}
-{"method": "GET", "path": "/api/messages", "query": "after=301", "auth": "Bearer seed-token-local", "ts": "2026-12-30T03:31:33"}
+{"event": "start", "port": 8787, "scenario": "scenario.json", "messages": 27, "events": 3, "ts": "2026-12-30T03:49:06"}
+{"method": "GET", "path": "/api/login", "query": "", "auth": "", "ts": "2026-12-30T03:49:08"}
+{"method": "GET", "path": "/api/hosts", "query": "", "auth": "", "ts": "2026-12-30T03:49:18"}
+{"method": "GET", "path": "/api/conversations", "query": "", "auth": "Bearer seed-token-local", "ts": "2026-12-30T03:49:18"}
+{"method": "GET", "path": "/api/conversations", "query": "", "auth": "Bearer seed-token-local", "ts": "2026-12-30T03:49:23"}
+{"method": "GET", "path": "/api/conversations", "query": "", "auth": "Bearer seed-token-local", "ts": "2026-12-30T03:49:28"}
+{"method": "GET", "path": "/api/messages", "query": "after=0", "auth": "Bearer seed-token-local", "ts": "2026-12-30T03:49:33"}
+{"method": "GET", "path": "/api/messages", "query": "after=0", "auth": "Bearer seed-token-local", "ts": "2026-12-30T03:49:35"}
+{"method": "GET", "path": "/api/hosts", "query": "", "auth": "", "ts": "2026-12-30T03:49:52"}
+{"method": "GET", "path": "/api/conversations", "query": "", "auth": "Bearer seed-token-local", "ts": "2026-12-30T03:49:52"}
+{"method": "GET", "path": "/api/conversations", "query": "", "auth": "Bearer seed-token-local", "ts": "2026-12-30T03:49:57"}
+{"method": "GET", "path": "/api/conversations", "query": "", "auth": "Bearer seed-token-local", "ts": "2026-12-30T03:50:02"}
+{"method": "GET", "path": "/api/messages", "query": "after=219", "auth": "Bearer seed-token-local", "ts": "2026-12-30T03:50:06"}
+{"method": "GET", "path": "/api/messages", "query": "after=219", "auth": "Bearer seed-token-local", "ts": "2026-12-30T03:50:08"}
+{"event": "inject", "at_s": 70, "ids": ["301"], "ts": "2026-12-30T03:50:16"}
+{"method": "GET", "path": "/api/messages", "query": "after=219", "auth": "Bearer seed-token-local", "ts": "2026-12-30T03:51:08"}
+{"event": "inject", "at_s": 130, "ids": ["302"], "ts": "2026-12-30T03:51:16"}
+{"method": "GET", "path": "/api/messages", "query": "after=301", "auth": "Bearer seed-token-local", "ts": "2026-12-30T03:52:08"}
+{"event": "inject", "at_s": 190, "ids": ["304"], "ts": "2026-12-30T03:52:16"}
