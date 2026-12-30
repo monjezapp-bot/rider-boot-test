@@ -3,8 +3,8 @@
 mkdir -p seed
 set -x
 PKG=com.instinct.chat.test
-APK=https://togo-rider-dl.pages.dev/apk/ichat/instinct-chat-test-0.1.70.apk
-WANT_SHA=b4dfdfc5775e50c57d500ee2b45fd04652b57dae93ff458dbecf54379d829f22
+APK=https://togo-rider-dl.pages.dev/apk/ichat/instinct-chat-test-0.1.71.apk
+WANT_SHA=1199f4d093286a3603cf23e4ed439d3ebb110396b5fc37532d73781cf957fa9f
 BASE=http://10.0.2.2:8787
 
 curl -fL --retry 3 -o app.apk "$APK" || true
@@ -128,11 +128,7 @@ adb exec-out screencap -p > seed/02-chat-bottom.png || true
 adb shell pidof $PKG | tee seed/pid-02.txt || true
 
 # item 3/2: scroll up before the first arrival (arrival at t+70s)
-adb shell input swipe 360 400 360 1450 600 || true
-sleep 1
-adb shell input swipe 360 400 360 1450 600 || true
-sleep 1
-adb shell input swipe 360 400 360 1450 600 || true
+adb shell input swipe 360 900 360 1250 500 || true
 sleep 2
 dismiss_anr || true
 dump 03
