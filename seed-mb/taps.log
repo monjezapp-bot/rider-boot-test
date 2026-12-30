@@ -23,3 +23,8 @@ wait 22 dump=4156B
 wait 23 dump=4156B 
 wait 24 dump=4156B 
 READY=0
+wait 1 dump=1804B 
+map ready at wait 2
+READY=1
+tap phone 540 914
+tap pass 540 1063
