@@ -1,0 +1,2 @@
+VERIFIER-REJECTED=0
+0 build rejected, no publish

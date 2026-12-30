@@ -1,2 +1,0 @@
-780:12-30 19:42:10.137  4183  4183 I RiderOfflineMap: nav-stations count=1 current=fe833ad6-ca28-4fad-a9a7-612d399adfec
-3691:12-30 19:42:28.362  4183  4183 I RiderOfflineMap: nav-stations count=1 current=fe833ad6-ca28-4fad-a9a7-612d399adfec

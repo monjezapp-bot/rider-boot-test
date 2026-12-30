@@ -1,6 +1,0 @@
-12-30 19:41:53.020  4183  4183 I RiderNav053: ov81 drag reason=1 touch reached
-12-30 19:41:53.020  4183  4183 I RiderNav053: ov81 setFollow enter
-12-30 19:41:53.020  4183  4183 I RiderNav053: ov81 setFollow early no-route-or-lastLat-nan
-12-30 19:42:01.005  4183  4183 I RiderNav053: ov81 drag reason=1 touch reached
-12-30 19:42:01.005  4183  4183 I RiderNav053: ov81 setFollow enter
-12-30 19:42:01.005  4183  4183 I RiderNav053: ov81 setFollow early no-route-or-lastLat-nan
