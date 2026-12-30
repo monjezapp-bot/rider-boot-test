@@ -3,8 +3,8 @@
 mkdir -p seed
 set -x
 PKG=com.instinct.chat.test
-APK=https://togo-rider-dl.pages.dev/apk/ichat/instinct-chat-test-0.1.71.apk
-WANT_SHA=1199f4d093286a3603cf23e4ed439d3ebb110396b5fc37532d73781cf957fa9f
+APK=https://togo-rider-dl.pages.dev/apk/ichat/instinct-chat-test-0.1.72.apk
+WANT_SHA=c2d5eed5b55df027d157b42ea0cd128541524f86720003db25a3e4561f4f98d9
 BASE=http://10.0.2.2:8787
 
 curl -fL --retry 3 -o app.apk "$APK" || true
