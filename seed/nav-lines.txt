@@ -1,0 +1,5 @@
+25390:12-30 12:55:18.750  3517  3517 I RiderOfflineMap: nav-stations count=6 current=7dbcb1cb-3f32-4434-9924-c1e16f53de45
+31848:12-30 12:55:53.525  3517  3517 I RiderOfflineMap: nav-stations count=6 current=7dbcb1cb-3f32-4434-9924-c1e16f53de45
+48428:12-30 12:57:27.759  3517  3517 I RiderOfflineMap: nav-start ok steps=20 named=20 meters=36949 source=render-next alternatives=1
+72138:12-30 12:59:29.441  3517  3517 I RiderOfflineMap: nav-stations count=6 current=7dbcb1cb-3f32-4434-9924-c1e16f53de45
+74862:12-30 12:59:50.789  3517  3517 I RiderOfflineMap: nav-stations count=6 current=7dbcb1cb-3f32-4434-9924-c1e16f53de45
