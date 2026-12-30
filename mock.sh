@@ -13,6 +13,10 @@ cat seed/install.txt || true
 adb shell dumpsys package $PKG | grep -E 'versionName|versionCode' | head -3 | tee seed/version.txt || true
 adb shell pm grant $PKG android.permission.POST_NOTIFICATIONS || true
 adb shell settings put global hide_error_dialogs 1 || true
+adb root || true
+sleep 6
+UID_APP=$(adb shell stat -c %u /data/data/$PKG 2>/dev/null | tr -d '\r')
+echo "uid=$UID_APP" | tee seed/uid.txt || true
 
 # session + server base, written through run-as (the build is debuggable; no adb root)
 adb shell am force-stop $PKG || true
@@ -30,7 +34,13 @@ cat > /tmp/ic_test.xml <<'XML'
 XML
 adb push /tmp/ic.xml /data/local/tmp/ic.xml || true
 adb push /tmp/ic_test.xml /data/local/tmp/ic_test.xml || true
-adb shell "run-as $PKG sh -c 'mkdir -p shared_prefs; cat /data/local/tmp/ic.xml > shared_prefs/ic.xml; cat /data/local/tmp/ic_test.xml > shared_prefs/ic_test.xml; ls -la shared_prefs'" | tee seed/prefs.txt || true
+adb shell mkdir -p /data/data/$PKG/shared_prefs || true
+adb shell "cat /data/local/tmp/ic.xml > /data/data/$PKG/shared_prefs/ic.xml" || true
+adb shell "cat /data/local/tmp/ic_test.xml > /data/data/$PKG/shared_prefs/ic_test.xml" || true
+adb shell chown "$UID_APP:$UID_APP" /data/data/$PKG/shared_prefs/ic.xml /data/data/$PKG/shared_prefs/ic_test.xml || true
+adb shell chmod 660 /data/data/$PKG/shared_prefs/ic.xml /data/data/$PKG/shared_prefs/ic_test.xml || true
+adb shell restorecon -R /data/data/$PKG >/dev/null 2>&1 || true
+adb shell ls -la /data/data/$PKG/shared_prefs | tee seed/prefs.txt || true
 echo "prefs done" > seed/step-prefs.txt
 
 # local mock backend on the runner host, reachable from the emulator at 10.0.2.2
