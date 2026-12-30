@@ -315,3 +315,50 @@ pill@10s: content-desc="الطلبات: 0 من 1 — افتح قائمة الط�
 nav fab: 828 1475
 overview control: NOTFOUND try=8
 NOTFOUND: bell
+tap phone 540 914
+tap pass 540 1063
+login button: 540 1139
+capsule: 613 223
+shift start: 540 2203 try=1
+shift start: 540 2203 try=2
+12-30 18:07:27.167  4020  6571 I RiderOfflineMap: shift-card plan_start=- plan_end=- open_shift_ends=- order_count=-1 server_now=2026-12-30T18:07:27.327884+00:00
+12-30 18:07:27.301  4020  6571 I RiderOfflineMap: rating-official score=29.38 shift_start=- work=- recording=- break_excess=- status=partial: start component only (approved  measured=-1/-1
+12-30 18:07:27.342  4020  4020 I RiderOfflineMap: state-root keys=work_permission,orders,admin_assignments,zones,progress_done work_permission=true can_operate=false open_shift_id=- active_order_ids=0 wp_keys=state,can_ack,ends_at,plan_id,can_read,can_start,starts_at,card_state,route_hold,saved_home,server_now,can_operate,card_ends_at,card_plan_id,late_seconds,route_locked,next_order_id,open_shift_id,blocked_reason,card_starts_at,last_closed_at,planned_orders,route_revision,acknowledged_at,preview_plan_id,route_order_ids,success_counter,active_order_ids,card_order_count,route_wait_until,admin_assignments,custody_order_ids,route_hold_status,route_wait_reason,closed_day_summary,performance_rating,shift_actual_start,preview_order_count,locate_pending_count,preview_visible_from
+12-30 18:07:27.343  4020  4020 I RiderOfflineMap: shift-window starts_at_raw=2026-12-30T17:50:00+00:00 ends_at_raw=2026-12-30T23:00:00+00:00 card_ends_at_raw=2026-12-30T23:00:00+00:00 ends_field=ends_at parsed_start=1798653000000 parsed_end=1798671600000 plan_id=c5e241cd-f4c5-4399-81b8-a32c8e5f4808
+12-30 18:07:27.344  4020  4020 I RiderSheet: map-card state=shift phase=LATE
+12-30 18:07:27.344  4020  4020 I RiderOfflineMap: shift-open id=-
+12-30 18:07:27.344  4020  4020 I RiderOfflineMap: work-source server open_shift=false can_operate=false work=false local_synced=false
+12-30 18:07:27.344  4020  4020 I RiderOfflineMap: map-card choose=SHIFT source=index.html:2044 work=false left=0 data=true next=false
+12-30 18:07:27.346  4020  4020 I RiderSheet: map-card state=shift phase=LATE
+12-30 18:07:27.346  4020  4020 I RiderSheet: map-card state=shift phase=LATE
+12-30 18:07:27.347  4020  4020 I RiderSheet: map-card state=shift phase=LATE
+shift start: 540 2203 try=3
+shift start: 540 2203 try=4
+shift start: 540 2203 try=5
+shift start: 540 2203 try=6
+shift start: 540 2203 try=7
+12-30 18:08:27.083  4020  6765 I RiderOfflineMap: shift-card plan_start=- plan_end=- open_shift_ends=- order_count=-1 server_now=2026-12-30T18:08:27.326472+00:00
+12-30 18:08:27.200  4020  6765 I RiderOfflineMap: rating-official score=29.38 shift_start=- work=- recording=- break_excess=- status=partial: start component only (approved  measured=-1/-1
+shift start: 540 2203 try=8
+12-30 18:08:42.195  5797  6799 W GLSUser : [AppCertManager] Exception while requesting key: 
+12-30 18:08:42.195  5797  6799 W GLSUser : java.util.concurrent.ExecutionException: avvw: Parse Proto Exception.
+12-30 18:08:42.195  5797  6799 W GLSUser : Caused by: avvw: Parse Proto Exception.
+shift start: 540 2203 try=9
+shift start: 540 2203 try=10
+shift start: 540 2203 try=11
+shift start: 540 2203 try=12
+pill@10s: content-desc="الطلبات: 0 من 0 — افتح قائمة الطلبات"
+pill@20s: content-desc="الطلبات: 0 من 0 — افتح قائمة الطلبات"
+pill@30s: content-desc="الطلبات: 0 من 0 — افتح قائمة الطلبات"
+pill@40s: content-desc="الطلبات: 0 من 0 — افتح قائمة الطلبات"
+pill@50s: content-desc="الطلبات: 0 من 0 — افتح قائمة الطلبات"
+pill@60s: content-desc="الطلبات: 0 من 0 — افتح قائمة الطلبات"
+pill@70s: content-desc="الطلبات: 0 من 0 — افتح قائمة الطلبات"
+pill@80s: content-desc="الطلبات: 0 من 0 — افتح قائمة الطلبات"
+pill@90s: content-desc="الطلبات: 0 من 0 — افتح قائمة الطلبات"
+pill@100s: content-desc="الطلبات: 0 من 0 — افتح قائمة الطلبات"
+pill@110s: content-desc="الطلبات: 0 من 0 — افتح قائمة الطلبات"
+pill@120s: content-desc="الطلبات: 0 من 0 — افتح قائمة الطلبات"
+nav fab gone (try 1)
+overview control: NOTFOUND try=8
+NOTFOUND: bell

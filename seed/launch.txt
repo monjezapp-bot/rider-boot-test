@@ -2,6 +2,6 @@ Starting: Intent { cmp=dev.togo.rider.offlinemap/.MainActivity }
 Status: ok
 LaunchState: COLD
 Activity: dev.togo.rider.offlinemap/.MainActivity
-TotalTime: 1080
-WaitTime: 1131
+TotalTime: 1789
+WaitTime: 1797
 Complete
