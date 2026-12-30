@@ -28,3 +28,9 @@ map ready at wait 2
 READY=1
 tap phone 540 914
 tap pass 540 1063
+wait 1 dump=1805B 
+map ready at wait 2
+READY=1
+tap phone 540 914
+tap pass 540 1063
+login button 540 1139
