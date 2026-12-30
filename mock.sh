@@ -161,18 +161,18 @@ dump 02
 adb exec-out screencap -p > seed/02-chat-bottom.png || true
 adb shell pidof $PKG | tee seed/pid-02.txt || true
 
-# item 4: stay at the bottom and let the TEXT arrival (t+70s) come in
+# A) text arrival while at the bottom (t+70s)
 sleep 45
 dismiss_anr || true
 dump 03
-adb exec-out screencap -p > seed/03-at-bottom-arrival.png || true
+adb exec-out screencap -p > seed/03-at-bottom-text.png || true
 adb shell pidof $PKG | tee seed/pid-03.txt || true
 sleep 8
 dismiss_anr || true
 dump 03b
 adb exec-out screencap -p > seed/03b-at-bottom-later.png || true
 
-# item 1: scroll up one message before the image arrival (t+130s)
+# B) scroll up, then an IMAGE arrives by poll (t+130s): position must not move, pill counts
 adb shell input swipe 360 900 360 1250 500 || true
 sleep 2
 dismiss_anr || true
@@ -188,26 +188,48 @@ dismiss_anr || true
 dump 05b
 adb exec-out screencap -p > seed/05b-later2.png || true
 
-# item 3: tap the jump-down pill if it exists (search the exact counter wording)
+# C) tap the jump-down pill
 tap_text 05 "رسايل جديدة" || tap_text 05 "جديدة (" || adb shell input tap 151 2066 || true
 sleep 4
 dismiss_anr || true
 dump 06
 adb exec-out screencap -p > seed/06-after-jump.png || true
 
-# item 5: scroll up again and wait for the voice arrival (t+190s)
-adb shell input swipe 360 400 360 1450 600 || true
-sleep 1
-adb shell input swipe 360 400 360 1450 600 || true
-sleep 3
+# D) IMAGE arrives while at the bottom (t+190s): must load and the list must follow it
+sleep 35
 dismiss_anr || true
 dump 07
-adb exec-out screencap -p > seed/07-before-voice.png || true
-sleep 30
+adb exec-out screencap -p > seed/07-image-at-bottom.png || true
+sleep 10
+dismiss_anr || true
+dump 07b
+adb exec-out screencap -p > seed/07b-image-at-bottom-later.png || true
+adb shell pidof $PKG | tee seed/pid-07.txt || true
+
+# E) close and reopen twice: must open at the newest message, counter zero
+adb shell input keyevent 4 || true
+sleep 3
 dismiss_anr || true
 dump 08
-adb exec-out screencap -p > seed/08-after-voice.png || true
-adb shell pidof $PKG | tee seed/pid-08.txt || true
+adb exec-out screencap -p > seed/08-list.png || true
+tap_text 08 "سارة" || true
+sleep 6
+dismiss_anr || true
+dump 09
+adb exec-out screencap -p > seed/09-reopen.png || true
+adb shell pidof $PKG | tee seed/pid-09.txt || true
+adb shell input keyevent 4 || true
+sleep 3
+tap_text 08 "سارة" || true
+sleep 6
+dismiss_anr || true
+dump 10
+adb exec-out screencap -p > seed/10-reopen2.png || true
+adb shell pidof $PKG | tee seed/pid-10.txt || true
+
+# F) what the app asked the backend for
+grep '/api/image' seed/server.log | tee seed/image-requests.txt || true
+grep -c '/api/image' seed/server.log | tee seed/image-request-count.txt || true
 
 # item 6: close and reopen twice
 adb shell input keyevent 4 || true
