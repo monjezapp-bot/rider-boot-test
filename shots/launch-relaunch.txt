@@ -1,8 +1,7 @@
 Starting: Intent { cmp=dev.togo.rider.offlinemap/.MainActivity }
-Warning: Activity not started, intent has been delivered to currently running top-most instance.
 Status: ok
-LaunchState: UNKNOWN (0)
-Activity: com.google.android.permissioncontroller/com.android.permissioncontroller.permission.ui.GrantPermissionsActivity
-TotalTime: 0
-WaitTime: 5
+LaunchState: COLD
+Activity: dev.togo.rider.offlinemap/.MainActivity
+TotalTime: 1113
+WaitTime: 1141
 Complete
