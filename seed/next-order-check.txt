@@ -1,0 +1,38 @@
++ echo '--- ui-17 (after back, out of nav) ---'
+--- ui-17 (after back, out of nav) ---
++ grep -o 'text="[^"]*"' seed/ui-17.xml
++ head -40
+text=""
+text=""
+text=""
+text=""
+text=""
+text=""
+text=""
+text=""
+text=""
+text="سجّل دخولك وابدأ عملك."
+text=""
+text=""
+text="01000000013"
+text=""
+text=""
+text="كلمة المرور"
+text="دخول"
+text="أدخل رقم الهاتف وكلمة المرور"
+text="الحساب تنشئه الإدارة. إذا نسيت كلمة المرور، تواصل مع الإدارة لتتحقق من هويتك وتستعيد حسابك. لا يوجد استرداد تلقائي من هنا."
+text=""
+text=""
+text=""
+text=""
++ echo '--- no-next-order text present? ---'
+--- no-next-order text present? ---
++ grep -c 'لا يوجد طلب تالي' seed/ui-17.xml seed/ui-19.xml seed/ui-13.xml
+seed/ui-17.xml:0
+seed/ui-19.xml:0
+seed/ui-13.xml:0
++ true
++ echo '--- order count strings ---'
+--- order count strings ---
++ grep -oE '[0-9]+ من [0-9]+ طلبات?' seed/ui-17.xml seed/ui-19.xml
++ head -5

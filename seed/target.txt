@@ -1,1 +1,2 @@
-target=https://togo-rider-dl.pages.dev/apk/ichat/instinct-chat-test-0.1.79.apk sha=ec6211f59dae13087298a8a4b1ce07a84406d75d64d3e14a3c22efe24c95a7d8
+target: https://togo-rider-dl.pages.dev/apk/18380/rider-18380.apk
+want: sha=6b5e252a4a53d5df7c0428f3eee29f931ae6aa07861ba7e3feee22cf5d1662f2 size=79904619

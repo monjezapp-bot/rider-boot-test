@@ -169,3 +169,9 @@ login button: 540 1139
 capsule: 613 223
 NOTFOUND: nav fab
 NOTFOUND: bell
+tap phone 540 914
+tap pass 540 1063
+login button: 540 1139
+capsule not found, fallback tap
+NOTFOUND: nav fab
+NOTFOUND: bell
