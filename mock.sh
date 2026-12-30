@@ -51,9 +51,39 @@ adb shell restorecon -R /data/data/$PKG >/dev/null 2>&1 || true
 adb shell ls -la /data/data/$PKG/shared_prefs | tee seed/prefs.txt || true
 echo "prefs done" > seed/step-prefs.txt
 
+# media for the mock backend: a real PNG so /api/image/<id> can serve bytes
+mkdir -p media
+python3 - <<'PY' | tee seed/media.txt
+import zlib, struct
+w = h = 480
+raw = bytearray()
+for y in range(h):
+    raw.append(0)
+    for x in range(w):
+        raw += bytes((x * 255 // (w - 1), 90, y * 255 // (h - 1)))
+def chunk(t, d):
+    return struct.pack('>I', len(d)) + t + d + struct.pack('>I', zlib.crc32(t + d) & 0xffffffff)
+png = b'\x89PNG\r\n\x1a\n'
+png += chunk(b'IHDR', struct.pack('>IIBBBBB', w, h, 8, 2, 0, 0, 0))
+png += chunk(b'IDAT', zlib.compress(bytes(raw), 9))
+png += chunk(b'IEND', b'')
+open('media/sample.png', 'wb').write(png)
+print('media/sample.png', len(png))
+PY
+
+# the app asks for /api/image/<id>; the stock mock only routes /api/file and /api/audio
+python3 - <<'PY' | tee seed/patch.txt
+s = open('mock_server.py', encoding='utf-8').read()
+old = 'if p.startswith("/api/file") or p.startswith("/api/audio") or p.startswith("/media"):'
+new = 'if p.startswith("/api/file") or p.startswith("/api/audio") or p.startswith("/api/image") or p.startswith("/media"):'
+s = s.replace(old, new)
+open('mock_server_img.py', 'w', encoding='utf-8').write(s)
+print('patched=', new in s)
+PY
+
 # local mock backend on the runner host, reachable from the emulator at 10.0.2.2
 rm -f seed/server.log
-SCENARIO=scenario.json LOG=seed/server.log PORT=8787 nohup python3 mock_server.py > seed/server.out 2>&1 &
+SCENARIO=scenario.json LOG=seed/server.log PORT=8787 MEDIA_DIR=media nohup python3 mock_server_img.py > seed/server.out 2>&1 &
 SRV=$!
 sleep 2
 curl -sS -m 5 "http://127.0.0.1:8787/api/login" | tee seed/server-ping.txt || true
@@ -127,7 +157,7 @@ dump 02
 adb exec-out screencap -p > seed/02-chat-bottom.png || true
 adb shell pidof $PKG | tee seed/pid-02.txt || true
 
-# item 3/2: scroll up before the first arrival (arrival at t+70s)
+# item 1: scroll up before the first arrival (arrival at t+70s)
 adb shell input swipe 360 900 360 1250 500 || true
 sleep 2
 dismiss_anr || true
@@ -150,25 +180,36 @@ dismiss_anr || true
 dump 05b
 adb exec-out screencap -p > seed/05b-later2.png || true
 
-# item 4/3: tap the jump-down pill if it exists (search the exact counter wording)
+# item 3: tap the jump-down pill if it exists (search the exact counter wording)
 tap_text 05 "رسايل جديدة" || tap_text 05 "جديدة (" || adb shell input tap 151 2066 || true
 sleep 4
 dismiss_anr || true
 dump 06
 adb exec-out screencap -p > seed/06-after-jump.png || true
 
-# item 5: scroll up again and wait for the image arrival (t+130s)
+# item 4: stay at the bottom and let the image arrival (t+130s) come in
+sleep 40
+dismiss_anr || true
+dump 07
+adb exec-out screencap -p > seed/07-at-bottom-arrival.png || true
+adb shell pidof $PKG | tee seed/pid-07.txt || true
+sleep 12
+dismiss_anr || true
+dump 07b
+adb exec-out screencap -p > seed/07b-at-bottom-later.png || true
+
+# item 5: scroll up and wait for the voice arrival (t+190s)
 adb shell input swipe 360 400 360 1450 600 || true
 sleep 1
 adb shell input swipe 360 400 360 1450 600 || true
-sleep 20
-dismiss_anr || true
-dump 07
-adb exec-out screencap -p > seed/07-before-image.png || true
-sleep 20
+sleep 3
 dismiss_anr || true
 dump 08
-adb exec-out screencap -p > seed/08-after-image.png || true
+adb exec-out screencap -p > seed/08-before-voice.png || true
+sleep 40
+dismiss_anr || true
+dump 08b
+adb exec-out screencap -p > seed/08b-after-voice.png || true
 adb shell pidof $PKG | tee seed/pid-08.txt || true
 
 # item 6: close and reopen twice
