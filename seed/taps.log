@@ -651,3 +651,45 @@ nav fab: 828 1475 try=3
 nav fab: 828 1475 try=4
 sheet_with_route: sheet=opened markers=الطلب
 overview control: NOTFOUND try=8
+verifier_rejected=0
+0
+tap phone 540 914
+tap pass 540 1063
+login button: 540 1139
+capsule: 613 223
+shift start: 540 2203 try=1
+shift start: 540 2203 try=2
+shift start: 540 2203 try=3
+shift start: 540 2203 try=4
+shift start: 540 2203 try=5
+shift start: 540 2203 try=6
+shift start: 540 2203 try=7
+12-31 17:53:31.618  5437  6743 W GLSUser : [AppCertManager] Exception while requesting key: 
+12-31 17:53:31.618  5437  6743 W GLSUser : java.util.concurrent.ExecutionException: avvw: Parse Proto Exception.
+12-31 17:53:31.618  5437  6743 W GLSUser : Caused by: avvw: Parse Proto Exception.
+shift start: 540 2203 try=8
+shift start: 540 2203 try=9
+shift start: 540 2203 try=10
+shift start: 540 2203 try=11
+shift start: 540 2203 try=12
+pill@10s: content-desc="الطلبات: 0 من 0 — افتح قائمة الطلبات"
+pill@20s: content-desc="الطلبات: 0 من 0 — افتح قائمة الطلبات"
+pill@30s: content-desc="الطلبات: 0 من 0 — افتح قائمة الطلبات"
+pill@40s: content-desc="الطلبات: 0 من 0 — افتح قائمة الطلبات"
+pill@50s: content-desc="الطلبات: 0 من 0 — افتح قائمة الطلبات"
+pill@60s: content-desc="الطلبات: 0 من 0 — افتح قائمة الطلبات"
+pill@70s: content-desc="الطلبات: 0 من 0 — افتح قائمة الطلبات"
+pill@80s: content-desc="الطلبات: 0 من 0 — افتح قائمة الطلبات"
+pill@90s: content-desc="الطلبات: 0 من 0 — افتح قائمة الطلبات"
+pill@100s: content-desc="الطلبات: 0 من 0 — افتح قائمة الطلبات"
+pill@110s: content-desc="الطلبات: 0 من 0 — افتح قائمة الطلبات"
+pill@120s: content-desc="الطلبات: 0 من 0 — افتح قائمة الطلبات"
+order card target: 536 223
+sheet_no_route: sheet=opened markers=الطلب
+gps feeder pid=3945
+nav fab: 828 1475 try=1
+nav fab: 828 1475 try=2
+nav fab: 828 1475 try=3
+nav fab: 828 1475 try=4
+sheet_with_route: sheet=opened markers=الطلب
+overview control: NOTFOUND try=8
