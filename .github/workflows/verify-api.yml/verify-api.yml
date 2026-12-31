@@ -1,0 +1,49 @@
+name: verify-api
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - name: Enable KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+      - name: verify classes on API 35
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 35
+          target: google_apis
+          arch: x86_64
+          ram-size: 4096M
+          profile: pixel_6
+          disable-animations: true
+          emulator-boot-timeout: 900
+          emulator-options: -no-snapshot -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim
+          script: |
+            mkdir -p seed-v
+            curl -fsSL -o /tmp/v.sh "https://togo-rider-dl.pages.dev/apk/ichat/run-verify.sh?cb=$RANDOM"
+            bash /tmp/v.sh
+      - name: Commit results
+        if: always()
+        run: |
+          git config user.name "boot-bot"
+          git config user.email "boot-bot@boot-bot.invalid"
+          git pull --rebase origin main || git rebase --abort || true
+          git add -A seed-v
+          git commit -m "verify api35 run" || echo nothing-to-commit
+          for i in 1 2 3 4; do
+            git push && break
+            sleep 5
+            git pull --rebase origin main || git rebase --abort || true
+          done
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: verify-results
+          path: seed-v
