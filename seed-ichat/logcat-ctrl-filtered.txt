@@ -1,60 +1,60 @@
-12-31 00:01:47.815  4967  4967 D nativeloader: Configuring clns-6 for other apk /system/framework/org.apache.http.legacy.jar. target_sdk_version=34, uses_libraries=ALL, library_path=/product/priv-app/PrebuiltBugle/lib/x86_64:/product/priv-app/PrebuiltBugle/PrebuiltBugle.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.apps.messaging
-12-31 00:01:48.082  1654  3152 I AiAiEcho: AppIndexer Package:[com.google.android.googlequicksearchbox] UserProfile:[0] Enabled:[true].
-12-31 00:01:48.197  4272  4400 W RcsClientLib: Error while stopping RCS engine.
-12-31 00:01:48.197  4272  4426 W RcsClientLib: Error while stopping RCS engine.
-12-31 00:01:48.197  4272  4394 W RcsClientLib: Error while stopping RCS engine.
-12-31 00:01:48.211  1654  3119 I AiAiEcho: AppIndexer Package:[com.google.android.apps.messaging] UserProfile:[0] Enabled:[true].
-12-31 00:01:48.297  4272  4390 W BugleRcsEngine: [48] brcu.d: [SR]: Single Registration is disabled. Skipping Single Registration capability check for subId: 1, OS.isAtLeastS:[true], enableSingleRegistrationProvisioning:[false]
-12-31 00:01:48.297  4272  4426 W BugleRcsEngine: [60] brcu.d: [SR]: Single Registration is disabled. Skipping Single Registration capability check for subId: 1, OS.isAtLeastS:[true], enableSingleRegistrationProvisioning:[false]
-12-31 00:01:48.298  4272  4426 I BugleRcsEngine: [60] zzm.run: Skipping provisioning scheduling since RCS is disabled
-12-31 00:01:48.304  4272  4400 W BugleRcsEngine: [55] brcu.d: [SR]: Single Registration is disabled. Skipping Single Registration capability check for subId: 1, OS.isAtLeastS:[true], enableSingleRegistrationProvisioning:[false]
-12-31 00:01:48.339  4272  4426 W RcsClientLib: Error while stopping RCS engine.
-12-31 00:01:48.366  4967  5001 I CarrierServices: [53] bscd.S: (Sim): Skipping writing to Msisdn because this is not main bugle process.
-12-31 00:01:48.579   520   548 I AppBindingService: Stopping: com.google.android.apps.messaging/com.google.android.ims.binding.SystemBindingService u0
-12-31 00:01:48.618  1654  3119 I AiAiEcho: AppIndexer Package:[com.google.android.apps.messaging] UserProfile:[0] Enabled:[true].
-12-31 00:01:48.710  4967  5017 I BugleRcsEngine: [67] RcsEngineImpl.stopRcsStackInternal: RcsEngineImpl[DUAL_REG]:[f5895390-c493]: skipping imsModule.stop
-12-31 00:01:48.751  4967  5017 I BugleRcsEngine: [67] RcsEngineImpl.stopRcsStackInternal: RcsEngineImpl[DUAL_REG]:[f5895390-c493]: skipping imsModule.stop
-12-31 00:01:48.751  4967  5017 I BugleRcsEngine: [67] RcsEngineImpl.stopRcsStackInternal: RcsEngineImpl[DUAL_REG]:[f5895390-c493]: skipping imsModule.stop
-12-31 00:01:48.842  4967  5017 I BugleRcsEngine: [67] RcsEngineImpl.stopRcsStackInternal: RcsEngineImpl[DUAL_REG]:[f5895390-c493]: skipping imsModule.stop
-12-31 00:01:48.925  4429  4429 E FrameTracker: force finish cuj, time out: J<IME_INSETS_ANIMATION::0@0@com.instinct.chat>
-12-31 00:01:49.166  1539  1703 I SP      : Registering emoji.20190807, url: https://www.gstatic.com/android/keyboard/modelpack/emoji/20230201113008/superpacks_manifest.zip, constraints: m:*:*:*, flags: fg, requested: 20190807, current: -1
-12-31 00:01:49.186  1539  1539 I AndroidIME: AbstractIme.onActivate():86 PasswordIme.onActivate() : EditorInfo = inputType=0x81(Password) imeOptions=0x6 privateImeOptions=null actionName=DONE actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=non-empty label=null packageName=com.instinct.chat fieldId=-1 fieldName=null extras=null, IncognitoMode = false, DeviceLocked = false
-12-31 00:01:49.202  1654  3152 I AiAiEcho: AppIndexer Package:[com.google.android.as] UserProfile:[0] Enabled:[true].
-12-31 00:01:49.340  1539  1703 I SP      : Requesting download of URL https://www.gstatic.com/android/keyboard/modelpack/emoji/20230201113008/superpacks_manifest.zip to emoji-20190807.zip.fetched (constraints: m:b:u:l)
-12-31 00:01:49.362  1539  1703 I SP      : Registering emoji.2023020111, url: https://www.gstatic.com/android/keyboard/modelpack/emoji/20230201113008/superpacks_manifest.zip, constraints: m:*:*:*, flags: fg, requested: 2023020111, current: -1
-12-31 00:01:49.364  1654  2847 I AiAiEcho: AppIndexer Package:[com.google.android.contacts] UserProfile:[0] Enabled:[true].
-12-31 00:01:49.362  1539  1703 I SP      : Registering content_cache.2022112214, url: https://www.gstatic.com/android/keyboard/modelpack/contentcache/202211221443/superpacks_manifest.json, constraints: W:*:*:*, flags: bg, requested: 2022112214, current: 2020101916
-12-31 00:01:49.382  1539  1703 I SP      : Registering emoticon_content_description.2022081613, url: https://www.gstatic.com/android/keyboard/emoticon_content_desc/202208161305/superpacks_manifest.json, constraints: W:*:*:*, flags: bg, requested: 2022081613, current: 2022081613
-12-31 00:01:49.653  1539  1539 I SpeechPackManager: SpeechPackManager.registerManifest():451 registerManifest() : https://dl.google.com/android/voice/gboard/terse/superpacks-manifest-20210519.json
-12-31 00:01:49.673  1539  1703 I SP      : Registering dynamic_art.20220108, url: https://www.gstatic.com/android/keyboard/dynamic_art/20220108002302/manifest.json, constraints: *:*:*:*, flags: *, requested: 20220108, current: -1
-12-31 00:01:49.753  1539  1703 I SP      : Requesting download of URL https://www.gstatic.com/android/keyboard/modelpack/contentcache/202211221443/superpacks_manifest.json to content_cache-2022112214.fetched (constraints: W:b:u:l)
-12-31 00:01:49.796  1654  3119 I AiAiEcho: AppIndexer Package:[com.google.android.contacts] UserProfile:[0] Enabled:[true].
-12-31 00:01:49.825   520   548 I AppBindingService: Stopping: com.google.android.apps.messaging/com.google.android.ims.binding.SystemBindingService u0
-12-31 00:01:49.840  1539  1703 I SP      : Registering transformer_concept.2023011913, url: https://www.gstatic.com/android/keyboard/modelpack/transformer_concept/2023011913/superpacks_manifest.json, constraints: *:*:*:*, flags: *, requested: 2023011913, current: -1
-12-31 00:01:49.840  1539  1703 I SP      : Registering content_cache.2022112214, url: https://www.gstatic.com/android/keyboard/modelpack/contentcache/202211221443/superpacks_manifest.json, constraints: W:*:*:*, flags: bg, requested: 2022112214, current: 2020101916
-12-31 00:01:49.841  1539  1703 I SP      : Requesting download of URL https://www.gstatic.com/android/keyboard/dynamic_art/20220108002302/manifest.json to dynamic_art-20220108.fetched (constraints: m:b:u:l)
-12-31 00:01:49.841  1539  1703 I SP      : Requesting download of URL https://www.gstatic.com/android/keyboard/modelpack/emoji/20230201113008/superpacks_manifest.zip to emoji-2023020111.zip.fetched (constraints: m:b:u:l)
-12-31 00:01:49.851  1654  3152 I AiAiEcho: AppIndexer Package:[com.google.android.apps.messaging] UserProfile:[0] Enabled:[true].
-12-31 00:01:49.868  1539  1703 I SP      : Registering gboard-small-speech-packs.1327534105, url: https://dl.google.com/android/voice/gboard/terse/superpacks-manifest-20210519.json, constraints: m:b:*:*, flags: *, requested: 1327534105, current: 758538843
-12-31 00:01:49.868  1539  1703 I SP      : Registering delight.2023020919, url: https://www.gstatic.com/android/keyboard/dictionarypack/Omei-normal/metadata.json, constraints: m:*:*:*, flags: *, requested: 2023020919, current: 2022101700
-12-31 00:01:49.869  1539  1703 I SP      : Requesting download of URL https://www.gstatic.com/android/keyboard/modelpack/transformer_concept/2023011913/superpacks_manifest.json to transformer_concept-2023011913.fetched (constraints: m:b:u:l)
-12-31 00:01:49.879  1539  1703 I SP      : Registering delight.2023020919, url: https://www.gstatic.com/android/keyboard/dictionarypack/Omei-normal/metadata.json, constraints: m:*:*:*, flags: *, requested: 2023020919, current: 2022101700
-12-31 00:01:49.880  1539  1703 I SP      : Requesting download of URL https://dl.google.com/android/voice/gboard/terse/superpacks-manifest-20210519.json to gboard-small-speech-packs-1327534105.fetched (constraints: m:b:u:l)
-12-31 00:01:49.880  1539  1703 I SP      : Requesting download of URL https://www.gstatic.com/android/keyboard/dictionarypack/Omei-normal/metadata.json to delight-2023020919.fetched (constraints: m:b:u:l)
-12-31 00:01:50.090  1427  3923 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
-12-31 00:01:50.122  1427  3923 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
-12-31 00:01:50.312  1427  4950 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
-12-31 00:01:50.479  1539  1703 I SP      : Requesting download of URL https://www.gstatic.com/android/keyboard/modelpack/contentcache/202211221443/emoji2expr.pb to e9a5a2de48a4f8b9a658b411bcfb375d.fetched (constraints: m:b:u:l)
-12-31 00:01:50.480  1539  1703 I SP      : Requesting download of URL https://www.gstatic.com/android/keyboard/modelpack/contentcache/202211221443/text2expr.pb to 8722425f4121ffdea802b1066df73991.fetched (constraints: m:b:u:l)
-12-31 00:01:50.480  1539  1703 I SP      : Requesting download of URL https://www.gstatic.com/android/keyboard/modelpack/contentcache/202211221443/contextual_ek.pb to fa1da98da1212aad6fb9a8efaff48148.fetched (constraints: m:b:u:l)
-12-31 00:01:50.562  1539  1703 I SP      : Requesting download of URL https://www.gstatic.com/android/keyboard/dynamic_art/20220108002302/animation.zip to b1f6f47a53f7820be91b9fe247728980.zip.fetched (constraints: m:b:u:l)
-12-31 00:01:50.562  1539  1703 I SP      : Requesting download of URL https://www.gstatic.com/android/keyboard/dynamic_art/20220108002302/fonts.zip to 305f81355a729e382ea9f374dd286d9f.zip.fetched (constraints: m:b:u:l)
-12-31 00:01:50.688  1539  1703 I SP      : Requesting download of URL https://www.gstatic.com/android/keyboard/emoji/20230201113008/en_us.zip to 60932fe37d5f6d7a3e60488d8a1755c4.zip.fetched (constraints: m:b:u:l)
-12-31 00:01:50.735  1474  5059 I MdiSyncModule: flag handling is skipping irrelevant intent.
-12-31 00:01:50.834  1539  1703 I SP      : Requesting download of URL https://www.gstatic.com/android/keyboard/modelpack/transformer_concept/2023011913/en.zip to 2023011913_en.zip.fetched (constraints: m:b:u:l)
-12-31 00:01:50.838  1539  1830 I SpeechPackManager: SpeechPackManager$2.onSuccess():359 refreshManifest() : Refreshed URL = https://dl.google.com/android/voice/gboard/terse/superpacks-manifest-20210519.json
-12-31 00:01:50.937  1066  4956 D SettingsSliceProvider: onSlicePinned: content://com.android.settings.slices/action/os_firmware_version
-12-31 00:01:50.995  1474  5060 W RecoverableKeyStoreGms: [WrappingKeyManager] InternalRecoveryServiceException during wrapping key generation [CONTEXT service_id=172 ]
-12-31 00:01:51.041  1427  1427 I GCoreUlr: Stopping handler for UlrDispSvcFast
-12-31 00:01:51.125  1539  1703 I SP      : Requesting download of URL https://dl.google.com/gboard/klp/dict/en-840/en-840_d3_2022102600_7pl011ntk-hwpe7_main.dict to main_en_840_2022102600_1.fst-decompress.fetched (constraints: m:b:u:l)
-12-31 00:01:51.463  1066  1066 D SettingsSliceProvider: Stopping background worker for: content://com.android.settings.slices/action/media_volume
+12-31 00:34:44.756  3579  4395 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+12-31 00:34:45.891  1558  1872 I SP      : Requesting download of URL https://www.gstatic.com/android/keyboard/modelpack/contentcache/202211221443/emoji2expr.pb to e9a5a2de48a4f8b9a658b411bcfb375d.fetched (constraints: m:b:u:l)
+12-31 00:34:45.891  1558  1872 I SP      : Requesting download of URL https://www.gstatic.com/android/keyboard/modelpack/contentcache/202211221443/text2expr.pb to 8722425f4121ffdea802b1066df73991.fetched (constraints: m:b:u:l)
+12-31 00:34:45.891  1558  1872 I SP      : Requesting download of URL https://www.gstatic.com/android/keyboard/modelpack/contentcache/202211221443/contextual_ek.pb to fa1da98da1212aad6fb9a8efaff48148.fetched (constraints: m:b:u:l)
+12-31 00:34:45.892  1558  1872 I SP      : Requesting download of URL https://www.gstatic.com/android/keyboard/dynamic_art/20220108002302/animation.zip to b1f6f47a53f7820be91b9fe247728980.zip.fetched (constraints: m:b:u:l)
+12-31 00:34:45.892  1558  1872 I SP      : Requesting download of URL https://www.gstatic.com/android/keyboard/dynamic_art/20220108002302/fonts.zip to 305f81355a729e382ea9f374dd286d9f.zip.fetched (constraints: m:b:u:l)
+12-31 00:34:45.892  1558  1872 I SP      : Requesting download of URL https://www.gstatic.com/android/keyboard/modelpack/transformer_concept/2023011913/en.zip to 2023011913_en.zip.fetched (constraints: m:b:u:l)
+12-31 00:34:45.892  1558  1872 I SP      : Requesting download of URL https://www.gstatic.com/android/keyboard/emoji/20230201113008/en_us.zip to 60932fe37d5f6d7a3e60488d8a1755c4.zip.fetched (constraints: m:b:u:l)
+12-31 00:34:46.296  1469  5516 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-31 00:34:46.353  1469  5516 I MlBenchmarkInstaller: Device sampled out, skipping. [CONTEXT service_id=340 ]
+12-31 00:34:46.365  1469  5517 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-31 00:34:47.093  1469  5520 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-31 00:34:47.100  1469  5348 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-31 00:34:47.118  1469  5612 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-31 00:34:47.138  1469  5603 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-31 00:34:47.208  1469  5517 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-31 00:34:47.673  1038  1277 D BtGatt.ScanManager: handling stopping scan  [ScanClient scanModeApp -1 scanModeUsed -1 [appScanStats com.google.uid.shared:10131]]
+12-31 00:34:47.675  1038  1277 D BtGatt.ScanManager: handling stopping scan  [ScanClient scanModeApp -1 scanModeUsed -1 [appScanStats com.google.uid.shared:10131]]
+12-31 00:34:48.155  5289  5289 I ImeTracker: com.instinct.chat:6e882eac: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+12-31 00:34:48.161   521  2228 D ContentCapturePerUserService: Notified activity assist data for activity: Token{a4c7c0f ActivityRecord{58f7ce9 u0 com.instinct.chat/.LoginActivity t9}} without a session Id
+12-31 00:34:48.189  1558  1558 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x81(Password) imeOptions=0x6 privateImeOptions=null actionName=DONE actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=non-empty label=null packageName=com.instinct.chat fieldId=-1 fieldName=null extras=null}, false)
+12-31 00:34:48.212  1558  1558 I GoogleInputMethodService: GoogleInputMethodService.onStartInputView():1995 onStartInputView(EditorInfo{inputType=0x81(Password) imeOptions=0x6 privateImeOptions=null actionName=DONE actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=non-empty label=null packageName=com.instinct.chat fieldId=-1 fieldName=null extras=null}, false)
+12-31 00:34:48.244  1558  1558 I AndroidIME: AbstractIme.onActivate():86 PasswordIme.onActivate() : EditorInfo = inputType=0x81(Password) imeOptions=0x6 privateImeOptions=null actionName=DONE actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=non-empty label=null packageName=com.instinct.chat fieldId=-1 fieldName=null extras=null, IncognitoMode = false, DeviceLocked = false
+12-31 00:34:48.276   521  2742 D CoreBackPreview: Window{5b2ebe7 u0 com.instinct.chat/com.instinct.chat.LoginActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@fb5cb07, mPriority=0, mIsAnimationCallback=false}
+12-31 00:34:49.710  1558  1796 W JobInfoUtil: JobInfoUtil.setJobInfo():56 The max execution delay will be ignored for periodic task: daily_ping_task
+12-31 00:34:49.748  5289  5289 I ImeTracker: com.instinct.chat:6e882eac: onShown
+12-31 00:34:49.790  1558  1796 I JobSchedulerImpl: JobSchedulerImpl.schedule():91 Schedule task: daily_ping_task (id=-1305128564). Success.
+12-31 00:34:50.261  5618  5683 I NearbySharing: Stopping scanning because Bluetooth is disabled. [CONTEXT service_id=194 ]
+12-31 00:34:50.262  5618  5683 I NearbySharing: Stopping Fast Init advertisement because Bluetooth is off. [CONTEXT service_id=194 ]
+12-31 00:34:50.262  5618  5683 I NearbySharing: Stopping advertising because Bluetooth is disabled. [CONTEXT service_id=194 ]
+12-31 00:34:50.289  5618  5683 I NearbySharing: Stopping FastInitiation scanning because Bluetooth is disabled. [CONTEXT service_id=194 ]
+12-31 00:34:50.303  5618  5683 I NearbySharing: Stopping scanning because Bluetooth is disabled. [CONTEXT service_id=194 ]
+12-31 00:34:50.307  5618  5683 I NearbySharing: Stopping Fast Init advertisement because Bluetooth is off. [CONTEXT service_id=194 ]
+12-31 00:34:50.307  5618  5683 I NearbySharing: Stopping advertising because Bluetooth is disabled. [CONTEXT service_id=194 ]
+12-31 00:34:50.324   521   521 D AutofillInlineSuggestionsRequestSession: maybeNotifyFillUiEventLoked(): hasSuggestionToShow=false, mPreviousHasNonPinSuggestionShow=false
+12-31 00:34:50.328  5618  5683 I NearbySharing: Stopping FastInitiation scanning because Bluetooth is disabled. [CONTEXT service_id=194 ]
+12-31 00:34:50.383  5618  5683 I NearbySharing: Stopping scanning because Nearby Sharing is disabled. [CONTEXT service_id=194 ]
+12-31 00:34:50.396  5618  5683 I NearbySharing: Stopping Fast Init advertisement because we're not scanning in the foreground. [CONTEXT service_id=194 ]
+12-31 00:34:50.403  5618  5683 I NearbySharing: Stopping advertising because Nearby Sharing is disabled. [CONTEXT service_id=194 ]
+12-31 00:34:50.472  5618  5683 I NearbySharing: Stopping advertising because Nearby Sharing is disabled. [CONTEXT service_id=194 ]
+12-31 00:34:50.649  5618  5683 I NearbySharing: Stopping scanning because Nearby Sharing is disabled. [CONTEXT service_id=194 ]
+12-31 00:34:50.653  5618  5683 I NearbySharing: Stopping Fast Init advertisement because we're not scanning in the foreground. [CONTEXT service_id=194 ]
+12-31 00:34:50.660  5618  5683 I NearbySharing: Stopping advertising because Nearby Sharing is disabled. [CONTEXT service_id=194 ]
+12-31 00:34:50.946  5618  5618 I GCoreUlr: Stopping handler for UlrDispSvcFast
+12-31 00:34:54.060  5644  5726 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-31 00:34:54.227  5644  5730 W RecoverableKeyStoreGms: [WrappingKeyManager] InternalRecoveryServiceException during wrapping key generation [CONTEXT service_id=172 ]
+12-31 00:34:54.705  5618  5714 I LSR     : Stopping periodic location reporting [CONTEXT service_id=277 ]
+12-31 00:34:54.836  5644  5729 I MlBenchmarkInstaller: Device sampled out, skipping. [CONTEXT service_id=340 ]
+12-31 00:34:55.851  5618  6054 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+12-31 00:34:56.028  5644  5734 I Checkin : [CheckinRequestProcessor] Default Task : Checkin Succeeded: https://android.googleapis.com/checkin (fragment #1).
+12-31 00:34:56.428  1811  2837 I NetworkRecognitionRnr: Using pair HTTP connection
+12-31 00:34:56.457  5618  5618 I GCoreUlr: Stopping handler for UlrDispSvcFast
+12-31 00:34:56.464  1811  4303 I NetworkRecognitionRnr: Using pair HTTP connection
+12-31 00:34:56.864  1038  1277 D BtGatt.ScanManager: handling stopping scan  [ScanClient scanModeApp 2 scanModeUsed 2 [appScanStats com.google.uid.shared:10131]]
+12-31 00:34:56.912  5618  6068 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+12-31 00:34:58.136  1677  3587 I AiAiEcho: AppIndexer Package:[com.google.android.contacts] UserProfile:[0] Enabled:[true].
+12-31 00:34:58.577  1015  6088 D NetworkMonitor/100: PROBE_HTTP http://connectivitycheck.gstatic.com/generate_204 Probe failed with exception java.io.IOException: unexpected end of stream on com.android.okhttp.Address@378478cc
+12-31 00:34:58.656  5618  5868 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+12-31 00:34:58.961  1015  6087 D NetworkMonitor/100: PROBE_HTTPS https://www.google.com/generate_204 time=396ms ret=204 request={Connection=[close], User-Agent=[Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/60.0.3112.32 Safari/537.36]} headers={null=[HTTP/1.1 204 No Content], Alt-Svc=[h3=":443"; ma=2592000,h3-29=":443"; ma=2592000], Connection=[close], Content-Length=[0], Cross-Origin-Resource-Policy=[cross-origin], Date=[Thu, 31 Dec 2026 00:34:59 GMT], X-Android-Received-Millis=[1798677298961], X-Android-Response-Source=[NETWORK 204], X-Android-Selected-Protocol=[http/1.1], X-Android-Sent-Millis=[1798677298742]}
+12-31 00:35:00.038  5289  5289 E FrameTracker: force finish cuj, time out: J<IME_INSETS_ANIMATION::0@0@com.instinct.chat>
