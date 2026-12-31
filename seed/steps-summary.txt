@@ -19,8 +19,8 @@ shift-open|ok|seed/taps.log seed/05s-after-shift-start-*.png
 orders-loaded|unknown|seed/taps.log seed/05w-orders.png
 + echo 'sheet-no-route|sheet=opened markers=الطلب|seed/05cr-sheet-no-route.png seed/ui-05cr.xml'
 sheet-no-route|sheet=opened markers=الطلب|seed/05cr-sheet-no-route.png seed/ui-05cr.xml
-+ echo 'sheet-with-route|sheet=opened markers=الطلب|seed/12s-sheet-with-route.png seed/ui-12s.xml'
-sheet-with-route|sheet=opened markers=الطلب|seed/12s-sheet-with-route.png seed/ui-12s.xml
++ echo 'sheet-with-route|sheet=not-found markers=-|seed/12s-sheet-with-route.png seed/ui-12s.xml'
+sheet-with-route|sheet=not-found markers=-|seed/12s-sheet-with-route.png seed/ui-12s.xml
 + echo $'art-verifier|rejected=0\n0|seed/verify-rejected-lines.txt'
 art-verifier|rejected=0
 0|seed/verify-rejected-lines.txt

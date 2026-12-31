@@ -722,3 +722,19 @@ nav fab: 828 1862 try=4
 sheet_with_route: sheet=opened markers=الطلب
 overview control: NOTFOUND try=8
 end control seen but NOT tapped (keep shift open): 540 2204
+verifier_rejected=0
+0
+tap phone 540 914
+tap pass 540 1063
+login button: 540 1139
+capsule: 613 223
+shift-start button gone (try 1)
+pill@10s: content-desc="الطلبات: 0 من 2 — افتح قائمة الطلبات"
+order card target: 613 223
+sheet_no_route: sheet=opened markers=الطلب
+gps feeder pid=3502
+nav fab: 828 2003 try=1
+nav fab gone (try 2)
+dismiss dialog: 726 1424
+sheet_with_route: sheet=not-found markers=-
+overview control: 980 1733 try=1
