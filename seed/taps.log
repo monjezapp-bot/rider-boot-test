@@ -693,3 +693,32 @@ nav fab: 828 1475 try=3
 nav fab: 828 1475 try=4
 sheet_with_route: sheet=opened markers=الطلب
 overview control: NOTFOUND try=8
+verifier_rejected=0
+0
+tap phone 540 914
+tap pass 540 1063
+login button: 540 1139
+capsule: 613 223
+shift-start button gone (try 1)
+pill@10s: content-desc="الطلبات: 0 من 0 — افتح قائمة الطلبات"
+pill@20s: content-desc="الطلبات: 0 من 0 — افتح قائمة الطلبات"
+pill@30s: content-desc="الطلبات: 0 من 0 — افتح قائمة الطلبات"
+pill@40s: content-desc="الطلبات: 0 من 0 — افتح قائمة الطلبات"
+pill@50s: content-desc="الطلبات: 0 من 0 — افتح قائمة الطلبات"
+pill@60s: content-desc="الطلبات: 0 من 0 — افتح قائمة الطلبات"
+pill@70s: content-desc="الطلبات: 0 من 0 — افتح قائمة الطلبات"
+pill@80s: content-desc="الطلبات: 0 من 0 — افتح قائمة الطلبات"
+pill@90s: content-desc="الطلبات: 0 من 0 — افتح قائمة الطلبات"
+pill@100s: content-desc="الطلبات: 0 من 0 — افتح قائمة الطلبات"
+pill@110s: content-desc="الطلبات: 0 من 0 — افتح قائمة الطلبات"
+pill@120s: content-desc="الطلبات: 0 من 0 — افتح قائمة الطلبات"
+order card target: 540 396
+sheet_no_route: sheet=opened markers=الطلب
+gps feeder pid=3701
+nav fab: 828 1862 try=1
+nav fab: 828 1862 try=2
+nav fab: 828 1862 try=3
+nav fab: 828 1862 try=4
+sheet_with_route: sheet=opened markers=الطلب
+overview control: NOTFOUND try=8
+end control seen but NOT tapped (keep shift open): 540 2204
