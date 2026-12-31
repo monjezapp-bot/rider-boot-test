@@ -1,0 +1,33 @@
++ echo 'flow|result|evidence'
+flow|result|evidence
+++ '[' -f seed/pid-03.txt ']'
+++ echo ok
++ echo 'boot-launch|ok|seed/pid-03.txt'
+boot-launch|ok|seed/pid-03.txt
+++ '[' -f seed/ui-05.xml ']'
+++ grep -q content-desc seed/ui-05.xml
+++ echo ok
++ echo 'map-reached|ok|seed/05-map.png seed/ui-05.xml'
+map-reached|ok|seed/05-map.png seed/ui-05.xml
+++ grep -q 'shift start' seed/taps.log
+++ echo ok
++ echo 'shift-open|ok|seed/taps.log seed/05s-after-shift-start-*.png'
+shift-open|ok|seed/taps.log seed/05s-after-shift-start-*.png
+++ grep -qE 'الطلبات: [1-9]' seed/taps.log
+++ echo unknown
++ echo 'orders-loaded|unknown|seed/taps.log seed/05w-orders.png'
+orders-loaded|unknown|seed/taps.log seed/05w-orders.png
++ echo 'sheet-no-route|sheet=opened markers=الطلب|seed/05cr-sheet-no-route.png seed/ui-05cr.xml'
+sheet-no-route|sheet=opened markers=الطلب|seed/05cr-sheet-no-route.png seed/ui-05cr.xml
++ echo 'sheet-with-route|sheet=opened markers=الطلب|seed/12s-sheet-with-route.png seed/ui-12s.xml'
+sheet-with-route|sheet=opened markers=الطلب|seed/12s-sheet-with-route.png seed/ui-12s.xml
++ echo $'art-verifier|rejected=0\n0|seed/verify-rejected-lines.txt'
+art-verifier|rejected=0
+0|seed/verify-rejected-lines.txt
+++ cat seed/fatal-count.txt
++ echo 'fatal-total|0|seed/crash.txt'
+fatal-total|0|seed/crash.txt
+++ sed -n 's/^sha=//p' seed/apk-sha.txt
+++ cut '-d ' -f1
++ echo 'apk-sha|78fdbfbebe8f873569494d901a66f1eacde3dd8b289f6c7eb5df1221b3afa896|seed/apk-sha.txt'
+apk-sha|78fdbfbebe8f873569494d901a66f1eacde3dd8b289f6c7eb5df1221b3afa896|seed/apk-sha.txt

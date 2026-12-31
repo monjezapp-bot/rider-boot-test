@@ -1,1 +1,1 @@
-mInputShown=false
+mInputShown=true
