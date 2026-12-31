@@ -1,4 +1,5 @@
 APP:     versionCode=84 minSdk=23 targetSdk=34     versionName=0.1.83 
+version gate: vc84 ✓ (0.1.83)
 STEP0 start screen: Instinct Chat سجّل دخولك بالرمز الرمز دخول 
 code field: 540 1229
 CONTROL(111111): مفيش أي رسالة خطأ = الطلب مش واصل للسيرفر :: Instinct Chat سجّل دخولك بالرمز •••••• دخول 
