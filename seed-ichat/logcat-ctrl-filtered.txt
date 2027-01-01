@@ -1,60 +1,60 @@
-01-01 00:09:53.112  4382  4499 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f40a/lottie.json
-01-01 00:09:53.112  4382  4499 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f40a/lottie.json)
-01-01 00:09:53.143  4382  4485 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f40d/lottie.json
-01-01 00:09:53.143  4382  4485 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f40d/lottie.json)
-01-01 00:09:53.168  5644  6059 I MdiSyncModule: flag handling is skipping irrelevant intent.
-01-01 00:09:53.200  5644  5931 I MdiSyncModule: flag handling is skipping irrelevant intent.
-01-01 00:09:53.215  4382  4920 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f438/lottie.json
-01-01 00:09:53.217  4382  4920 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f438/lottie.json)
-01-01 00:09:53.243  4382  4499 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f407/lottie.json
-01-01 00:09:53.243  4382  4499 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f407/lottie.json)
-01-01 00:09:53.246  4382  4920 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f400/lottie.json
-01-01 00:09:53.246  4382  4920 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f400/lottie.json)
-01-01 00:09:53.254  5644  5747 I MdiSyncModule: flag handling is skipping irrelevant intent.
-01-01 00:09:53.266  4382  4485 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f429/lottie.json
-01-01 00:09:53.266  4382  4485 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f429/lottie.json)
-01-01 00:09:53.293  5644  5936 I MdiSyncModule: flag handling is skipping irrelevant intent.
-01-01 00:09:53.312  5644  5932 I MdiSyncModule: flag handling is skipping irrelevant intent.
-01-01 00:09:53.319  4382  4920 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f415/lottie.json
-01-01 00:09:53.319  4382  4920 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f415/lottie.json)
-01-01 00:09:53.329  4382  4499 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f9ae/lottie.json
-01-01 00:09:53.330  4382  4499 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f9ae/lottie.json)
-01-01 00:09:53.352  5644  5937 I MdiSyncModule: flag handling is skipping irrelevant intent.
-01-01 00:09:53.404  4382  4485 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f415_200d_1f9ba/lottie.json
-01-01 00:09:53.404  4382  4485 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f415_200d_1f9ba/lottie.json)
-01-01 00:09:53.411  4382  4920 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f416/lottie.json
-01-01 00:09:53.411  4382  4920 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f416/lottie.json)
-01-01 00:09:53.496  4382  4499 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f40e/lottie.json
-01-01 00:09:53.496  4382  4499 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f40e/lottie.json)
-01-01 00:09:53.511  5644  6056 I MdiSyncModule: flag handling is skipping irrelevant intent.
-01-01 00:09:53.520  4382  4920 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1facf/lottie.json
-01-01 00:09:53.523  4382  4920 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1facf/lottie.json)
-01-01 00:09:53.554  4382  4485 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f402/lottie.json
-01-01 00:09:53.554  4382  4485 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f402/lottie.json)
-01-01 00:09:53.559  4382  4920 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f410/lottie.json
-01-01 00:09:53.559  4382  4920 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f410/lottie.json)
-01-01 00:09:53.597  5644  6058 I MdiSyncModule: flag handling is skipping irrelevant intent.
-01-01 00:09:53.617  4382  4499 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f998/lottie.json
-01-01 00:09:53.617  4382  4499 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f998/lottie.json)
-01-01 00:09:53.669  4382  4485 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f405/lottie.json
-01-01 00:09:53.671  4382  4485 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f405/lottie.json)
-01-01 00:09:53.675  4382  4920 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f412/lottie.json
-01-01 00:09:53.675  4382  4920 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f412/lottie.json)
-01-01 00:09:53.693  5644  6056 I MdiSyncModule: flag handling is skipping irrelevant intent.
-01-01 00:09:53.743  4382  4499 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f98d/lottie.json
-01-01 00:09:53.743  4382  4499 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f98d/lottie.json)
-01-01 00:09:53.757  4382  4920 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f9a7/lottie.json
-01-01 00:09:53.758  4382  4920 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f9a7/lottie.json)
-01-01 00:09:53.775  4382  4485 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f43f_fe0f/lottie.json
-01-01 00:09:53.775  4382  4485 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f43f_fe0f/lottie.json)
-01-01 00:09:53.779  4382  4499 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f9a6/lottie.json
-01-01 00:09:53.779  4382  4499 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f9a6/lottie.json)
-01-01 00:09:53.896  4382  4920 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f987/lottie.json
-01-01 00:09:53.896  4382  4920 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f987/lottie.json)
-01-01 00:09:53.901  4382  4485 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f426/lottie.json
-01-01 00:09:53.902  4382  4485 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f426/lottie.json)
-01-01 00:09:53.930  4382  4499 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f426_200d_2b1b/lottie.json
-01-01 00:09:53.930  4382  4499 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f426_200d_2b1b/lottie.json)
-01-01 00:09:53.977  5644  5939 I MdiSyncModule: flag handling is skipping irrelevant intent.
-01-01 00:09:53.999  4382  4920 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f413/lottie.json
-01-01 00:09:53.999  4382  4920 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f413/lottie.json)
+01-01 00:21:32.921  5578  5680 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+01-01 00:21:32.927  5578  5680 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+01-01 00:21:33.326  5578  5578 I GCoreUlr: Stopping handler for UlrDispSvcFast
+01-01 00:21:37.657  5670  5774 I MdiSyncModule: flag handling is skipping irrelevant intent.
+01-01 00:21:37.684  5670  5774 I MlBenchmarkInstaller: Device sampled out, skipping. [CONTEXT service_id=340 ]
+01-01 00:21:37.709  5670  5764 I MdiSyncModule: flag handling is skipping irrelevant intent.
+01-01 00:21:37.759  5670  5764 I MdiSyncModule: flag handling is skipping irrelevant intent.
+01-01 00:21:37.805  5670  5766 I MdiSyncModule: flag handling is skipping irrelevant intent.
+01-01 00:21:37.910  5670  5776 I MdiSyncModule: flag handling is skipping irrelevant intent.
+01-01 00:21:37.949  5670  5771 I MdiSyncModule: flag handling is skipping irrelevant intent.
+01-01 00:21:37.974  5670  5770 I MdiSyncModule: flag handling is skipping irrelevant intent.
+01-01 00:21:38.004  5670  5771 I MdiSyncModule: flag handling is skipping irrelevant intent.
+01-01 00:21:38.044  5578  5611 I ProximityAuth: [PhoneHubService] No enabled account, stopping service
+01-01 00:21:38.107  5670  5752 I MdiSyncModule: flag handling is skipping irrelevant intent.
+01-01 00:21:38.287  5670  5752 I MdiSyncModule: flag handling is skipping irrelevant intent.
+01-01 00:21:38.753  5670  5755 I MdiSyncModule: flag handling is skipping irrelevant intent.
+01-01 00:21:38.783  5670  5754 I MdiSyncModule: flag handling is skipping irrelevant intent.
+01-01 00:21:38.870  5670  5767 I MdiSyncModule: flag handling is skipping irrelevant intent.
+01-01 00:21:38.880  5670  5774 I MdiSyncModule: flag handling is skipping irrelevant intent.
+01-01 00:21:39.207  5578  5876 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+01-01 00:21:39.261  1029  1293 D BtGatt.ScanManager: handling stopping scan  [ScanClient scanModeApp 2 scanModeUsed 2 [appScanStats com.google.uid.shared:10131]]
+01-01 00:21:39.288  5670  5771 I MdiSyncModule: flag handling is skipping irrelevant intent.
+01-01 00:21:39.477  5670  5771 I MdiSyncModule: flag handling is skipping irrelevant intent.
+01-01 00:21:39.492  5578  5578 I GCoreUlr: Stopping handler for UlrDispSvcFast
+01-01 00:21:39.593  5670  5766 I MdiSyncModule: flag handling is skipping irrelevant intent.
+01-01 00:21:39.918  5123  5319 I BugleRcsEngine: [89] RcsEngineImpl.stopRcsStackInternal: RcsEngineImpl[DUAL_REG]:[a4b27490-3bed]: skipping imsModule.stop
+01-01 00:21:40.016  5670  5771 I MdiSyncModule: flag handling is skipping irrelevant intent.
+01-01 00:21:40.185  5670  5776 I MdiSyncModule: flag handling is skipping irrelevant intent.
+01-01 00:21:40.261  5670  5770 I MdiSyncModule: flag handling is skipping irrelevant intent.
+01-01 00:21:40.573  1654  3600 I AiAiEcho: AppIndexer Package:[com.google.android.contacts] UserProfile:[0] Enabled:[true].
+01-01 00:21:40.808  5670  5752 I MdiSyncModule: flag handling is skipping irrelevant intent.
+01-01 00:21:40.825  5670  5764 I MdiSyncModule: flag handling is skipping irrelevant intent.
+01-01 00:21:40.878  5670  5766 I MdiSyncModule: flag handling is skipping irrelevant intent.
+01-01 00:21:41.015  5578  5877 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+01-01 00:21:41.047  5578  5877 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+01-01 00:21:41.154  5670  5776 I MdiSyncModule: flag handling is skipping irrelevant intent.
+01-01 00:21:41.162  5670  5755 I MdiSyncModule: flag handling is skipping irrelevant intent.
+01-01 00:21:41.190  5670  5776 I MdiSyncModule: flag handling is skipping irrelevant intent.
+01-01 00:21:41.419  5670  5766 I MdiSyncModule: flag handling is skipping irrelevant intent.
+01-01 00:21:41.479  5670  5776 I MdiSyncModule: flag handling is skipping irrelevant intent.
+01-01 00:21:41.517  5670  5772 I MdiSyncModule: flag handling is skipping irrelevant intent.
+01-01 00:21:41.575  5578  5703 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+01-01 00:21:41.655  5670  5776 I MdiSyncModule: flag handling is skipping irrelevant intent.
+01-01 00:21:41.735  5670  5773 I MdiSyncModule: flag handling is skipping irrelevant intent.
+01-01 00:21:41.796  5670  5773 I MdiSyncModule: flag handling is skipping irrelevant intent.
+01-01 00:21:41.803  5670  5771 I MdiSyncModule: flag handling is skipping irrelevant intent.
+01-01 00:21:41.810  5670  5770 I MdiSyncModule: flag handling is skipping irrelevant intent.
+01-01 00:21:41.856  5670  5760 I MdiSyncModule: flag handling is skipping irrelevant intent.
+01-01 00:21:41.893  5670  5766 I MdiSyncModule: flag handling is skipping irrelevant intent.
+01-01 00:21:41.935  5670  5774 I MdiSyncModule: flag handling is skipping irrelevant intent.
+01-01 00:21:41.951  5670  5774 I MdiSyncModule: flag handling is skipping irrelevant intent.
+01-01 00:21:42.015  5670  5766 I MdiSyncModule: flag handling is skipping irrelevant intent.
+01-01 00:21:42.161  5670  5774 I MdiSyncModule: flag handling is skipping irrelevant intent.
+01-01 00:21:42.182  5670  5773 I MdiSyncModule: flag handling is skipping irrelevant intent.
+01-01 00:21:42.201  5670  5769 I MdiSyncModule: flag handling is skipping irrelevant intent.
+01-01 00:21:42.237  5670  5760 I MdiSyncModule: flag handling is skipping irrelevant intent.
+01-01 00:21:42.254  5670  5754 I MdiSyncModule: flag handling is skipping irrelevant intent.
+01-01 00:21:42.283  5670  5752 I MdiSyncModule: flag handling is skipping irrelevant intent.
+01-01 00:21:42.530  1810  2704 I NetworkRecognitionRnr: Using pair HTTP connection
+01-01 00:21:42.555  1810  2403 I NetworkRecognitionRnr: Using pair HTTP connection

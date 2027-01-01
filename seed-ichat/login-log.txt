@@ -1,81 +1,81 @@
-01-01 00:12:25.562  6961  6961 W libc    : Access denied finding property "ro.product.name_for_attestation"
-01-01 00:12:25.562  6961  6961 W libc    : Access denied finding property "ro.product.brand_for_attestation"
-01-01 00:12:25.562  6961  6961 W libc    : Access denied finding property "ro.product.model_for_attestation"
-01-01 00:12:25.559  6961  6961 W main    : type=1400 audit(0.0:150): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
-01-01 00:12:25.559  6961  6961 W main    : type=1400 audit(0.0:151): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
-01-01 00:12:25.559  6961  6961 W main    : type=1400 audit(0.0:152): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
-01-01 00:12:26.953  6646  6663 D EGL_emulation: app_time_stats: avg=500.23ms min=499.09ms max=501.37ms count=3
-01-01 00:12:28.576  6977  6977 W libc    : Access denied finding property "ro.product.name_for_attestation"
-01-01 00:12:28.576  6977  6977 W libc    : Access denied finding property "ro.product.brand_for_attestation"
-01-01 00:12:28.576  6977  6977 W libc    : Access denied finding property "ro.product.model_for_attestation"
-01-01 00:12:28.575  6977  6977 W main    : type=1400 audit(0.0:153): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
-01-01 00:12:28.575  6977  6977 W main    : type=1400 audit(0.0:154): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
-01-01 00:12:28.575  6977  6977 W main    : type=1400 audit(0.0:155): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
-01-01 00:12:29.136  3014  3174 I DialerCountryCodeProvider: com.android.dialer.businessvoice.verifiedcall.impl.i18n.CountryCodeProvider.getSimCountryCodeInternal:85 returning Redacted-2-chars
-01-01 00:12:29.146  5644  6118 E constellation: 	at acos.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
-01-01 00:12:29.146  5644  6118 E constellation: 	at acos.d(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
-01-01 00:12:29.146  5644  6118 E constellation: 	at acoa.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):22)
-01-01 00:12:29.146  5644  6118 E constellation: 	at acoa.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):12)
-01-01 00:12:29.146  5644  6118 E constellation: 	at avsy.eo(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
-01-01 00:12:29.146  5644  6118 E constellation: 	at avtf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
-01-01 00:12:29.146  5644  6118 E constellation: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
-01-01 00:12:29.146  5644  6118 E constellation: 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
-01-01 00:12:29.146  5644  6118 E constellation: 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):7)
-01-01 00:12:29.146  5644  6118 E constellation: 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
-01-01 00:12:29.146  3014  3136 W DialerVerifiedNumberProvider: nkq: 5004: 
-01-01 00:12:29.147  3014  3136 W DialerConstellationSyncWorker: com.android.dialer.businessvoice.control.worker.ConstellationSyncWorker.lambda$syncConstellation$2:110 Constellation api request failed, status code: 5004
-01-01 00:12:29.468  6646  6663 D EGL_emulation: app_time_stats: avg=499.81ms min=499.46ms max=500.15ms count=3
-01-01 00:12:30.468  6646  6663 D EGL_emulation: app_time_stats: avg=500.02ms min=496.25ms max=503.79ms count=2
-01-01 00:12:31.471  6646  6663 D EGL_emulation: app_time_stats: avg=501.29ms min=500.41ms max=502.18ms count=2
-01-01 00:12:31.560  6996  6996 W libc    : Access denied finding property "ro.product.name_for_attestation"
-01-01 00:12:31.561  6996  6996 W libc    : Access denied finding property "ro.product.brand_for_attestation"
-01-01 00:12:31.561  6996  6996 W libc    : Access denied finding property "ro.product.model_for_attestation"
-01-01 00:12:31.559  6996  6996 W main    : type=1400 audit(0.0:156): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
-01-01 00:12:31.559  6996  6996 W main    : type=1400 audit(0.0:157): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
-01-01 00:12:31.559  6996  6996 W main    : type=1400 audit(0.0:158): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
-01-01 00:12:33.070  5644  7013 I ChimeraConfigurator: Detected pending changes for urgent request: [vision.ocr]. Pending module sets: container:2318189190800+mlkit.ocr.common,tflite_dynamite:2640104055100800+tflite_dynamite,vision_ocr:2316024025100000+vision.ocr
-01-01 00:12:33.075  5644  7013 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
-01-01 00:12:34.468  6646  6663 D EGL_emulation: app_time_stats: avg=499.56ms min=498.71ms max=500.03ms count=3
-01-01 00:12:34.543  7018  7018 W libc    : Access denied finding property "ro.product.name_for_attestation"
-01-01 00:12:34.543  7018  7018 W libc    : Access denied finding property "ro.product.brand_for_attestation"
-01-01 00:12:34.543  7018  7018 W libc    : Access denied finding property "ro.product.model_for_attestation"
-01-01 00:12:34.539  7018  7018 W main    : type=1400 audit(0.0:159): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
-01-01 00:12:34.539  7018  7018 W main    : type=1400 audit(0.0:160): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
-01-01 00:12:34.539  7018  7018 W main    : type=1400 audit(0.0:161): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
-01-01 00:12:35.468  6646  6663 D EGL_emulation: app_time_stats: avg=499.93ms min=499.64ms max=500.22ms count=2
-01-01 00:12:36.968  6646  6663 D EGL_emulation: app_time_stats: avg=499.86ms min=498.66ms max=500.98ms count=3
-01-01 00:12:37.569  7035  7035 W libc    : Access denied finding property "ro.product.name_for_attestation"
-01-01 00:12:37.569  7035  7035 W libc    : Access denied finding property "ro.product.brand_for_attestation"
-01-01 00:12:37.569  7035  7035 W libc    : Access denied finding property "ro.product.model_for_attestation"
-01-01 00:12:37.567  7035  7035 W main    : type=1400 audit(0.0:162): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
-01-01 00:12:37.567  7035  7035 W main    : type=1400 audit(0.0:163): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
-01-01 00:12:37.567  7035  7035 W main    : type=1400 audit(0.0:164): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
-01-01 00:12:37.968  6646  6663 D EGL_emulation: app_time_stats: avg=500.03ms min=497.28ms max=502.78ms count=2
-01-01 00:12:38.970  6646  6663 D EGL_emulation: app_time_stats: avg=500.70ms min=498.90ms max=502.51ms count=2
-01-01 00:12:40.469  6646  6663 D EGL_emulation: app_time_stats: avg=499.61ms min=498.06ms max=500.75ms count=3
-01-01 00:12:40.551  7051  7051 W libc    : Access denied finding property "ro.product.name_for_attestation"
-01-01 00:12:40.551  7051  7051 W libc    : Access denied finding property "ro.product.brand_for_attestation"
-01-01 00:12:40.551  7051  7051 W libc    : Access denied finding property "ro.product.model_for_attestation"
-01-01 00:12:40.547  7051  7051 W main    : type=1400 audit(0.0:165): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
-01-01 00:12:40.547  7051  7051 W main    : type=1400 audit(0.0:166): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
-01-01 00:12:40.547  7051  7051 W main    : type=1400 audit(0.0:167): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
-01-01 00:12:41.469  6646  6663 D EGL_emulation: app_time_stats: avg=500.07ms min=499.03ms max=501.10ms count=2
-01-01 00:12:42.968  6646  6663 D EGL_emulation: app_time_stats: avg=499.67ms min=498.74ms max=500.31ms count=3
-01-01 00:12:43.531  7067  7067 W libc    : Access denied finding property "ro.product.name_for_attestation"
-01-01 00:12:43.531  7067  7067 W libc    : Access denied finding property "ro.product.brand_for_attestation"
-01-01 00:12:43.531  7067  7067 W libc    : Access denied finding property "ro.product.model_for_attestation"
-01-01 00:12:43.527  7067  7067 W main    : type=1400 audit(0.0:168): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
-01-01 00:12:43.527  7067  7067 W main    : type=1400 audit(0.0:169): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
-01-01 00:12:43.527  7067  7067 W main    : type=1400 audit(0.0:170): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
-01-01 00:12:44.468  6646  6663 D EGL_emulation: app_time_stats: avg=499.87ms min=499.21ms max=500.63ms count=3
-01-01 00:12:45.468  6646  6663 D EGL_emulation: app_time_stats: avg=500.31ms min=499.10ms max=501.51ms count=2
-01-01 00:12:46.509  7085  7085 W libc    : Access denied finding property "ro.product.name_for_attestation"
-01-01 00:12:46.509  7085  7085 W libc    : Access denied finding property "ro.product.brand_for_attestation"
-01-01 00:12:46.509  7085  7085 W libc    : Access denied finding property "ro.product.model_for_attestation"
-01-01 00:12:46.507  7085  7085 W main    : type=1400 audit(0.0:171): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
-01-01 00:12:46.507  7085  7085 W main    : type=1400 audit(0.0:172): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
-01-01 00:12:46.507  7085  7085 W main    : type=1400 audit(0.0:173): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
-01-01 00:12:46.968  6646  6663 D EGL_emulation: app_time_stats: avg=499.65ms min=499.20ms max=500.34ms count=3
-01-01 00:12:48.403  7104  7104 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
-01-01 00:12:48.403  7104  7104 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+01-01 00:24:00.970  6813  6813 W main    : type=1400 audit(0.0:144): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+01-01 00:24:00.974  6813  6813 W main    : type=1400 audit(0.0:145): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+01-01 00:24:02.047  1810  2390 I PBSessionCacheImpl: Deleted sessionId[7962262947940177] from persistence.
+01-01 00:24:03.970  6829  6829 W main    : type=1400 audit(0.0:146): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+01-01 00:24:03.977  6829  6829 W libc    : Access denied finding property "ro.product.name_for_attestation"
+01-01 00:24:03.977  6829  6829 W libc    : Access denied finding property "ro.product.brand_for_attestation"
+01-01 00:24:03.977  6829  6829 W libc    : Access denied finding property "ro.product.model_for_attestation"
+01-01 00:24:03.974  6829  6829 W main    : type=1400 audit(0.0:147): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+01-01 00:24:03.974  6829  6829 W main    : type=1400 audit(0.0:148): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+01-01 00:24:05.035  1810  2403 I PBSessionCacheImpl: Deleted sessionId[7962262947940180] from persistence.
+01-01 00:24:06.978  6847  6847 W libc    : Access denied finding property "ro.product.name_for_attestation"
+01-01 00:24:06.978  6847  6847 W libc    : Access denied finding property "ro.product.brand_for_attestation"
+01-01 00:24:06.978  6847  6847 W libc    : Access denied finding property "ro.product.model_for_attestation"
+01-01 00:24:06.974  6847  6847 W main    : type=1400 audit(0.0:149): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+01-01 00:24:06.978  6847  6847 W main    : type=1400 audit(0.0:150): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+01-01 00:24:06.978  6847  6847 W main    : type=1400 audit(0.0:151): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+01-01 00:24:08.060  1810  2403 I PBSessionCacheImpl: Deleted sessionId[7962262947940183] from persistence.
+01-01 00:24:08.553  6522  6540 D EGL_emulation: app_time_stats: avg=500.82ms min=483.63ms max=518.01ms count=2
+01-01 00:24:09.984  6864  6864 W libc    : Access denied finding property "ro.product.name_for_attestation"
+01-01 00:24:09.984  6864  6864 W libc    : Access denied finding property "ro.product.brand_for_attestation"
+01-01 00:24:09.984  6864  6864 W libc    : Access denied finding property "ro.product.model_for_attestation"
+01-01 00:24:09.982  6864  6864 W main    : type=1400 audit(0.0:152): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+01-01 00:24:09.982  6864  6864 W main    : type=1400 audit(0.0:153): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+01-01 00:24:09.982  6864  6864 W main    : type=1400 audit(0.0:154): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+01-01 00:24:11.070  1810  2403 I PBSessionCacheImpl: Deleted sessionId[7962262947940186] from persistence.
+01-01 00:24:11.675  2897  2897 I DialerTaskExecutor: com.android.voicemail.impl.scheduling.TaskExecutor.prepareStop:371 no more tasks, stopping service if no task are added in 5000 millis [CONTEXT enable_persistent_logger=true ]
+01-01 00:24:11.676  2897  2897 I DialerRetryPolicy: com.android.voicemail.impl.scheduling.RetryPolicy.onCreate:81 retry #3 for com.android.voicemail.impl.ActivationTask@7acb7fc queued, executing in 5000 [CONTEXT enable_persistent_logger=true ]
+01-01 00:24:12.552  6522  6540 D EGL_emulation: app_time_stats: avg=492.04ms min=475.74ms max=500.25ms count=3
+01-01 00:24:12.986  6881  6881 W libc    : Access denied finding property "ro.product.name_for_attestation"
+01-01 00:24:12.986  6881  6881 W libc    : Access denied finding property "ro.product.brand_for_attestation"
+01-01 00:24:12.987  6881  6881 W libc    : Access denied finding property "ro.product.model_for_attestation"
+01-01 00:24:12.986  6881  6881 W main    : type=1400 audit(0.0:155): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+01-01 00:24:12.986  6881  6881 W main    : type=1400 audit(0.0:156): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+01-01 00:24:12.986  6881  6881 W main    : type=1400 audit(0.0:157): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+01-01 00:24:14.061  1810  2390 I PBSessionCacheImpl: Deleted sessionId[7962262947940189] from persistence.
+01-01 00:24:15.999  6898  6898 W libc    : Access denied finding property "ro.product.name_for_attestation"
+01-01 00:24:15.999  6898  6898 W libc    : Access denied finding property "ro.product.brand_for_attestation"
+01-01 00:24:15.999  6898  6898 W libc    : Access denied finding property "ro.product.model_for_attestation"
+01-01 00:24:15.998  6898  6898 W main    : type=1400 audit(0.0:158): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+01-01 00:24:15.998  6898  6898 W main    : type=1400 audit(0.0:159): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+01-01 00:24:15.998  6898  6898 W main    : type=1400 audit(0.0:160): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+01-01 00:24:16.074  6522  6540 D EGL_emulation: app_time_stats: avg=503.21ms min=500.63ms max=505.79ms count=2
+01-01 00:24:17.078  6522  6540 D EGL_emulation: app_time_stats: avg=500.73ms min=490.98ms max=510.49ms count=2
+01-01 00:24:17.097  1810  2390 I PBSessionCacheImpl: Deleted sessionId[7962262947940192] from persistence.
+01-01 00:24:18.679     0     0 W healthd : battery l=100 v=5000 t=25.0 h=2 st=2 c=900000 fc=3000000 cc=10 chg=a
+01-01 00:24:18.999  6916  6916 W libc    : Access denied finding property "ro.product.name_for_attestation"
+01-01 00:24:19.000  6916  6916 W libc    : Access denied finding property "ro.product.brand_for_attestation"
+01-01 00:24:19.000  6916  6916 W libc    : Access denied finding property "ro.product.model_for_attestation"
+01-01 00:24:18.998  6916  6916 W main    : type=1400 audit(0.0:161): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+01-01 00:24:18.998  6916  6916 W main    : type=1400 audit(0.0:162): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+01-01 00:24:18.998  6916  6916 W main    : type=1400 audit(0.0:163): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+01-01 00:24:20.060  1810  2403 I PBSessionCacheImpl: Deleted sessionId[7962262947940195] from persistence.
+01-01 00:24:21.568  6522  6540 D EGL_emulation: app_time_stats: avg=491.27ms min=473.73ms max=500.61ms count=3
+01-01 00:24:21.996  6932  6932 W libc    : Access denied finding property "ro.product.name_for_attestation"
+01-01 00:24:21.996  6932  6932 W libc    : Access denied finding property "ro.product.brand_for_attestation"
+01-01 00:24:21.996  6932  6932 W libc    : Access denied finding property "ro.product.model_for_attestation"
+01-01 00:24:21.994  6932  6932 W main    : type=1400 audit(0.0:164): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+01-01 00:24:21.994  6932  6932 W main    : type=1400 audit(0.0:165): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+01-01 00:24:21.994  6932  6932 W main    : type=1400 audit(0.0:166): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+01-01 00:24:23.095  1810  2403 I PBSessionCacheImpl: Deleted sessionId[7962262947940198] from persistence.
+01-01 00:24:24.568  6522  6540 D EGL_emulation: app_time_stats: avg=492.92ms min=478.60ms max=500.33ms count=3
+01-01 00:24:24.919  2897  3138 I DialerCountryCodeProvider: com.android.dialer.businessvoice.verifiedcall.impl.i18n.CountryCodeProvider.getSimCountryCodeInternal:85 returning Redacted-2-chars
+01-01 00:24:24.933  5670  5739 E constellation: 	at acos.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+01-01 00:24:24.933  5670  5739 E constellation: 	at acos.d(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+01-01 00:24:24.933  5670  5739 E constellation: 	at acoa.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):22)
+01-01 00:24:24.933  5670  5739 E constellation: 	at acoa.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):12)
+01-01 00:24:24.933  5670  5739 E constellation: 	at avsy.eo(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+01-01 00:24:24.933  5670  5739 E constellation: 	at avtf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
+01-01 00:24:24.933  5670  5739 E constellation: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+01-01 00:24:24.933  5670  5739 E constellation: 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+01-01 00:24:24.933  5670  5739 E constellation: 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):7)
+01-01 00:24:24.933  5670  5739 E constellation: 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+01-01 00:24:24.933  2897  3182 W DialerVerifiedNumberProvider: nkq: 5004: 
+01-01 00:24:24.934  2897  3182 W DialerConstellationSyncWorker: com.android.dialer.businessvoice.control.worker.ConstellationSyncWorker.lambda$syncConstellation$2:110 Constellation api request failed, status code: 5004
+01-01 00:24:25.010  6948  6948 W libc    : Access denied finding property "ro.product.name_for_attestation"
+01-01 00:24:25.010  6948  6948 W libc    : Access denied finding property "ro.product.brand_for_attestation"
+01-01 00:24:25.010  6948  6948 W libc    : Access denied finding property "ro.product.model_for_attestation"
+01-01 00:24:25.006  6948  6948 W main    : type=1400 audit(0.0:167): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+01-01 00:24:25.006  6948  6948 W main    : type=1400 audit(0.0:168): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+01-01 00:24:25.006  6948  6948 W main    : type=1400 audit(0.0:169): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
 device_net_ok=200

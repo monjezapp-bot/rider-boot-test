@@ -2,28 +2,32 @@
 ping: unknown host instinct.chat
 == ping instinct-chat.bybus2026.workers.dev
 PING instinct-chat.bybus2026.workers.dev (104.21.37.141) 56(84) bytes of data.
+64 bytes from 104.21.37.141: icmp_seq=1 ttl=255 time=4.92 ms
 
 --- instinct-chat.bybus2026.workers.dev ping statistics ---
-1 packets transmitted, 0 received, 100% packet loss, time 0ms
-
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 4.923/4.923/4.923/0.000 ms
 == ping instinct-chat.menus-going.workers.dev
-PING instinct-chat.menus-going.workers.dev (104.21.16.175) 56(84) bytes of data.
+PING instinct-chat.menus-going.workers.dev (172.67.214.229) 56(84) bytes of data.
+64 bytes from 172.67.214.229: icmp_seq=1 ttl=255 time=4.88 ms
 
 --- instinct-chat.menus-going.workers.dev ping statistics ---
-1 packets transmitted, 0 received, 100% packet loss, time 0ms
-
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 4.881/4.881/4.881/0.000 ms
 == ping instinct-chat.togo-alerts.workers.dev
-PING instinct-chat.togo-alerts.workers.dev (172.67.204.96) 56(84) bytes of data.
+PING instinct-chat.togo-alerts.workers.dev (104.21.22.106) 56(84) bytes of data.
+64 bytes from 104.21.22.106: icmp_seq=1 ttl=255 time=4.31 ms
 
 --- instinct-chat.togo-alerts.workers.dev ping statistics ---
-1 packets transmitted, 0 received, 100% packet loss, time 0ms
-
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 4.318/4.318/4.318/0.000 ms
 == ping 8.8.8.8
 PING 8.8.8.8 (8.8.8.8) 56(84) bytes of data.
+64 bytes from 8.8.8.8: icmp_seq=1 ttl=255 time=4.74 ms
 
 --- 8.8.8.8 ping statistics ---
-1 packets transmitted, 0 received, 100% packet loss, time 0ms
-
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 4.748/4.748/4.748/0.000 ms
 [init.svc.mdnsd]: [running]
 [net.bt.name]: [Android]
 10.0.2.2:8888
