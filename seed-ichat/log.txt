@@ -7,43 +7,53 @@ part3 http=200 size=22271407
 part4 http=200 size=22271407
 joined size=111357035 sha256=87e09988a48d7f5fb2a2018de7920203a6620b74f7ac4436a44da8026c4a9f00
 == 1b) fetch v1.2 from the release ==
-release http=200 size=111361131
-release sha256=af708b32943b126ea99f7a00c395bcf81310cb667f015bb12d37a90f5a3905e6 size=111361131
+release http=200 size=111365306
+release sha256=76880212188657c9ee72a566fe331ee23d4332c47d93a71f14ebc546cd32feec size=111365306
 using the v1.2 release asset
 == 2) install ==
 Performing Streamed Install
 Success
 == 3) accessibility ==
      Enabled services:{{com.tarek.sawti/com.tarek.sawti.VoiceService}}
-[com.google.android.apps.wellbeing][com.android.systemui][com.google.android.apps.nexuslauncher][com.tarek.sawti][com.google.android.googlequicksearchbox][com.google.android.as][com.google.android.youtube][com.google.android.googlequicksearchbox][com.google.android.apps.nexuslauncher][com.google.android.inputmethod.latin][com.google.android.apps.youtube.music][com.google.android.apps.nexuslauncher][com.google.android.contacts]}]
+[com.tarek.sawti][com.google.android.youtube][com.android.systemui][com.google.android.apps.nexuslauncher][com.google.android.contacts][com.google.android.apps.nexuslauncher][com.google.android.apps.nexuslauncher][com.google.android.apps.youtube.music][com.google.android.apps.wellbeing][com.google.android.googlequicksearchbox][com.google.android.as][com.google.android.inputmethod.latin]}]
 == 4) floating button ==
-shot: 20-home-with-bubble (1373540 bytes)
+shot: 20-home-with-bubble (1373365 bytes)
 tapping the bubble at (75,915)
-shot: 21-listening-card (1373540 bytes)
+shot: 21-listening-card (1373715 bytes)
 listening screen: text=""|text=""|text=""|text=""|text=""|text=""|text=""|text=""|text=""|text=""|text=""|text=""|text=""|text=""|text="Fri, Jan 1"|text=""|text="Gmail"|text="Photos"|text="YouTube"|text=""|text=""|text=""|text=""|text="Phone"|text="Messages"|text="Chrome"|text="صوتي"|text=""|text=""|text=""|text=""|text=""|text=""|
- topResumedActivity=ActivityRecord{f8e48c9 u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t7}
+ topResumedActivity=ActivityRecord{c1d838f u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t7}
 == 5) typed command wifi ==
-shot: 22-setup-acc-on (205550 bytes)
-status: text=""|text=""|text=""|text=""|text=""|text="صوتي"|text="تحكم في تليفونك بكلامك — كل حاجة جوّه التليفون، من غير نت"|text="✔ خدمة التحكم شغالة&#10;✔ إذن الميكروفون تمام&#10;✘ الموديل لسه مش متجهز — اضغط ٣&#10;مفيش سيرفر ومفيش داتابيز."|text="١) فعّل خدمة التحكم"|text="٢) اسمح بالميكروفون"|text="٣) جهّز الموديل العربي (مرة واحدة)"|text="&#127908; اتكلم دلوقتي"|text="أو اكتب الأمر هنا:"|text="مثال: افتح واتساب"|text="نفّذ الأمر المكتوب"|text="سجل الأوامر:"|text=""|text="الأوامر اللي بيفهمها:&#10;• افتح واتساب / خش على يوتيوب&#10;• ارجع / الرئيسية / التطبيقات / الإشعارات&#10;• اضغط على إرسال / دوس على تسجيل&#10;• اكتب مرحبا&#10;• اسحب لفوق / لتحت / يمين / شمال&#10;• كبّر / صغّر / زوم&#10;• اقرا الشاشة&#10;• علي الصوت / وطي الصوت&#10;• واي فاي / بلوتوث / اقفل الشاشة&#10;&#10;الزرار الأزرق العايم: دوس عليه واتكلم في أي تطبيق. اسحبه بأصبعك ينزل أو يطلع."|text=""|text=""|
-TAPPED 540 1410 مثال: افتح واتساب
-TAPPED 540 1491 نفّذ الأمر المكتوب
-shot: 23-typed-wifi (132378 bytes)
-after wifi: text=""|text=""|text=""|text=""|text=""|text=""|text=""|text=""|text=""|text=""|text=""|text=""|text=""|text=""|text=""|text=""|text=""|text=""|text=""|text=""|text=""|text=""|text=""|text=""|text=""|text="T-Mobile"|text="3G"|text=""|text=""|text=""|text=""|text=""|text=""|text="Wi-Fi"|text=""|text=""|text=""|text=""|text=""|text=""|text=""|text="AndroidWifi"|text="Connected"|text=""|text=""|text=""|text=""|text=""|text="Searching for networks…"|text=""|text=""|text=""|text=""|text=""|text="Add network"|text=""|text=""|text="Network preferences"|text="Wi‑Fi turns back on automatically"|text=""|text=""|text="Saved networks"|text="1 network"|text=""|text=""|text="Non-carrier data usage"|text="121 MB used Dec 4, 2026 – Jan 1, 2027"|
- topResumedActivity=ActivityRecord{909a5f7 u0 com.android.settings/.Settings$WifiSettingsActivity t9}
+shot: 22-setup-acc-on (229755 bytes)
+status: text=""|text=""|text=""|text=""|text=""|text=""|text=""|text=""|text=""|text=""|text=""|text=""|text=""|text=""|text="Fri, Jan 1"|text=""|text="Gmail"|text="Photos"|text="YouTube"|text=""|text=""|text=""|text=""|text="Phone"|text="Messages"|text="Chrome"|text="صوتي"|text=""|text=""|text=""|text=""|text=""|text=""|
+NOTFOUND
+NOTFOUND
+shot: 23-typed-wifi (997347 bytes)
+after wifi: text=""|text=""|text=""|text=""|text=""|text=""|text=""|text=""|text=""|text=""|text=""|text=""|text=""|text=""|text="Fri, Jan 1"|text=""|text="Gmail"|text="Photos"|text="YouTube"|text=""|text=""|text=""|text=""|text="Phone"|text="Messages"|text="Chrome"|text="صوتي"|text=""|text=""|text=""|text=""|text=""|text=""|
+ topResumedActivity=ActivityRecord{c1d838f u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t7}
 == 5b) typed command zoom ==
-TAPPED 540 1410 wifi
-TAPPED 540 1491 نفّذ الأمر المكتوب
-shot: 24-typed-zoom (132566 bytes)
-after zoom: text=""|text=""|text=""|text=""|text=""|text=""|text=""|text=""|text=""|text=""|text=""|text=""|text=""|text=""|text=""|text=""|text=""|text=""|text=""|text=""|text=""|text=""|text=""|text=""|text=""|text="T-Mobile"|text="3G"|text=""|text=""|text=""|text=""|text=""|text=""|text="Wi-Fi"|text=""|text=""|text=""|text=""|text=""|text=""|text=""|text="AndroidWifi"|text="Connected"|text=""|text=""|text=""|text=""|text=""|text="Searching for networks…"|text=""|text=""|text=""|text=""|text=""|text="Add network"|text=""|text=""|text="Network preferences"|text="Wi‑Fi turns back on automatically"|text=""|text=""|text="Saved networks"|text="1 network"|text=""|text=""|text="Non-carrier data usage"|text="121 MB used Dec 4, 2026 – Jan 1, 2027"|
+NOTFOUND
+NOTFOUND
+shot: 24-typed-zoom (1005180 bytes)
+after zoom: text=""|text=""|text=""|text=""|text=""|text=""|text=""|text=""|text=""|text=""|text=""|text=""|text=""|text=""|text="Fri, Jan 1"|text=""|text="Gmail"|text="Photos"|text="YouTube"|text=""|text=""|text=""|text=""|text="Phone"|text="Messages"|text="Chrome"|text="صوتي"|text=""|text=""|text=""|text=""|text=""|text=""|
 == 6) model (expected to die on this emulator) ==
-TAPPED 540 1041 ٣) جهّز الموديل العربي (مرة واحدة)
-shot: 25-model-state (132548 bytes)
-after model: text=""|text=""|text=""|text=""|text=""|text=""|text=""|text=""|text=""|text=""|text=""|text=""|text=""|text=""|text=""|text=""|text=""|text=""|text=""|text=""|text=""|text=""|text=""|text=""|text=""|text="T-Mobile"|text="3G"|text=""|text=""|text=""|text=""|text=""|text=""|text="Wi-Fi"|text=""|text=""|text=""|text=""|text=""|text=""|text=""|text="AndroidWifi"|text="Connected"|text=""|text=""|text=""|text=""|text=""|text="Searching for networks…"|text=""|text=""|text=""|text=""|text=""|text="Add network"|text=""|text=""|text="Network preferences"|text="Wi‑Fi turns back on automatically"|text=""|text=""|text="Saved networks"|text="1 network"|text=""|text=""|text="Non-carrier data usage"|text="121 MB used Dec 4, 2026 – Jan 1, 2027"|
-6238
+NOTFOUND
+shot: 25-model-state (1004903 bytes)
+after model: text=""|text=""|text=""|text=""|text=""|text=""|text=""|text=""|text=""|text=""|text=""|text=""|text=""|text=""|text="Fri, Jan 1"|text=""|text="Gmail"|text="Photos"|text="YouTube"|text=""|text=""|text=""|text=""|text="Phone"|text="Messages"|text="Chrome"|text="صوتي"|text=""|text=""|text=""|text=""|text=""|text=""|
+6210
 == 7) logcat ==
-java-fatal=0 native-signal=2
-68915:01-01 03:20:23.488  4272  6217 I VoskAPI : ReadDataFiles():model.cc:213) Decoding params beam=10 max-active=3000 lattice-beam=2
-68916:01-01 03:20:23.492  4272  6217 I VoskAPI : ReadDataFiles():model.cc:216) Silence phones 1:2:3:4:5
-68920:01-01 03:20:23.506  4272  6217 F libc    : Fatal signal 4 (SIGILL), code -6 (SI_TKILL) in tid 6217 (pool-2-thread-1), pid 4272 (com.tarek.sawti)
-68957:01-01 03:20:23.741   516  2512 I ActivityManager: Process com.tarek.sawti (pid 4272) has died: fg  TOP 
+java-fatal=0 native-signal=6
+42115:01-01 03:52:13.381  3707  4922 I VoskAPI : ReadDataFiles():model.cc:213) Decoding params beam=10 max-active=3000 lattice-beam=2
+42117:01-01 03:52:13.386  3707  4922 I VoskAPI : ReadDataFiles():model.cc:216) Silence phones 1:2:3:4:5
+42120:01-01 03:52:13.408  3707  4922 F libc    : Fatal signal 4 (SIGILL), code -6 (SI_TKILL) in tid 4922 (pool-2-thread-1), pid 3707 (com.tarek.sawti)
+42199:01-01 03:52:13.701   521  2180 I ActivityManager: Process com.tarek.sawti (pid 3707) has died: fg  TOP 
+42208:01-01 03:52:13.729   521  2180 W ActivityTaskManager: Force removing ActivityRecord{4b66f7b u0 com.tarek.sawti/.MainActivity t8}: app died, no saved state
+49757:01-01 03:52:39.984  5050  5568 I VoskAPI : ReadDataFiles():model.cc:213) Decoding params beam=10 max-active=3000 lattice-beam=2
+49758:01-01 03:52:40.003  5050  5568 I VoskAPI : ReadDataFiles():model.cc:216) Silence phones 1:2:3:4:5
+49812:01-01 03:52:40.299  5050  5568 F libc    : Fatal signal 4 (SIGILL), code -6 (SI_TKILL) in tid 5568 (pool-2-thread-1), pid 5050 (com.tarek.sawti)
+50065:01-01 03:52:41.145   521  1831 I ActivityManager: Process com.tarek.sawti (pid 5050) has died: fg  TOP 
+55368:01-01 03:52:59.504  5642  6149 I VoskAPI : ReadDataFiles():model.cc:213) Decoding params beam=10 max-active=3000 lattice-beam=2
+55369:01-01 03:52:59.517  5642  6149 I VoskAPI : ReadDataFiles():model.cc:216) Silence phones 1:2:3:4:5
+55380:01-01 03:53:00.050  5642  6149 F libc    : Fatal signal 4 (SIGILL), code -6 (SI_TKILL) in tid 6149 (pool-2-thread-1), pid 5642 (com.tarek.sawti)
+55590:01-01 03:53:00.896   521  2691 I ActivityManager: Process com.tarek.sawti (pid 5642) has died: fg  TOP 
+55599:01-01 03:53:00.917   521  2691 W ActivityTaskManager: Force removing ActivityRecord{3e161ae u0 com.tarek.sawti/.MainActivity t10}: app died, no saved state
 suite finished
