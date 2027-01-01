@@ -17,8 +17,8 @@ shift-open|ok|seed/taps.log seed/05s-after-shift-start-*.png
 ++ echo unknown
 + echo 'orders-loaded|unknown|seed/taps.log seed/05w-orders.png'
 orders-loaded|unknown|seed/taps.log seed/05w-orders.png
-+ echo 'sheet-no-route|sheet=opened markers=الطلب|seed/05cr-sheet-no-route.png seed/ui-05cr.xml'
-sheet-no-route|sheet=opened markers=الطلب|seed/05cr-sheet-no-route.png seed/ui-05cr.xml
++ echo 'sheet-no-route|sheet=not-found markers=-|seed/05cr-sheet-no-route.png seed/ui-05cr.xml'
+sheet-no-route|sheet=not-found markers=-|seed/05cr-sheet-no-route.png seed/ui-05cr.xml
 + echo 'admin-note-on-detail|not-rendered|seed/05d-order-detail.png seed/detail-texts.txt'
 admin-note-on-detail|not-rendered|seed/05d-order-detail.png seed/detail-texts.txt
 + echo 'sheet-with-route|sheet=not-found markers=-|seed/12s-sheet-with-route.png seed/ui-12s.xml'
@@ -29,7 +29,7 @@ art-verifier|rejected=0
 ++ cat seed/fatal-count.txt
 + echo 'fatal-total|0|seed/crash.txt'
 fatal-total|0|seed/crash.txt
-++ cut '-d ' -f1
 ++ sed -n 's/^sha=//p' seed/apk-sha.txt
-+ echo 'apk-sha|15f5a6d7be4e2a7c3138a550da9e9f0e61f876c157479636a09fd7be0a303729|seed/apk-sha.txt'
-apk-sha|15f5a6d7be4e2a7c3138a550da9e9f0e61f876c157479636a09fd7be0a303729|seed/apk-sha.txt
+++ cut '-d ' -f1
++ echo 'apk-sha|659184bb327e2999ac2eaeaa96a2b9df2ff90cb79d761edea608ca2d89437d13|seed/apk-sha.txt'
+apk-sha|659184bb327e2999ac2eaeaa96a2b9df2ff90cb79d761edea608ca2d89437d13|seed/apk-sha.txt
