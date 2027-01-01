@@ -1,7 +1,7 @@
 APP:     versionCode=85 minSdk=23 targetSdk=34     versionName=0.1.84 
 version gate: vc85 ✓ (0.1.84)
 DIAG tools: /system/bin/nc 
-DIAG ping: PING instinct-chat.menus-going.workers.dev (172.67.214.229) 56(84) bytes of data.  
+DIAG ping: PING instinct-chat.menus-going.workers.dev (104.21.16.175) 56(84) bytes of data.  
 CURL: مش موجود على المحاكي — هستخدم المتصفح
 DIAG browser text: Welcome to Chrome Add account to device Use without an account By continuing, you agree to the Terms of Service. To help improve the app, Chrome sends usage and crash data to Google. Manage 
 STEP0 start screen: Instinct Chat سجّل دخولك بالرمز الرمز دخول 

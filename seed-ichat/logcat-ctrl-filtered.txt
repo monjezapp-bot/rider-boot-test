@@ -1,60 +1,60 @@
-12-31 00:34:44.756  3579  4395 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
-12-31 00:34:45.891  1558  1872 I SP      : Requesting download of URL https://www.gstatic.com/android/keyboard/modelpack/contentcache/202211221443/emoji2expr.pb to e9a5a2de48a4f8b9a658b411bcfb375d.fetched (constraints: m:b:u:l)
-12-31 00:34:45.891  1558  1872 I SP      : Requesting download of URL https://www.gstatic.com/android/keyboard/modelpack/contentcache/202211221443/text2expr.pb to 8722425f4121ffdea802b1066df73991.fetched (constraints: m:b:u:l)
-12-31 00:34:45.891  1558  1872 I SP      : Requesting download of URL https://www.gstatic.com/android/keyboard/modelpack/contentcache/202211221443/contextual_ek.pb to fa1da98da1212aad6fb9a8efaff48148.fetched (constraints: m:b:u:l)
-12-31 00:34:45.892  1558  1872 I SP      : Requesting download of URL https://www.gstatic.com/android/keyboard/dynamic_art/20220108002302/animation.zip to b1f6f47a53f7820be91b9fe247728980.zip.fetched (constraints: m:b:u:l)
-12-31 00:34:45.892  1558  1872 I SP      : Requesting download of URL https://www.gstatic.com/android/keyboard/dynamic_art/20220108002302/fonts.zip to 305f81355a729e382ea9f374dd286d9f.zip.fetched (constraints: m:b:u:l)
-12-31 00:34:45.892  1558  1872 I SP      : Requesting download of URL https://www.gstatic.com/android/keyboard/modelpack/transformer_concept/2023011913/en.zip to 2023011913_en.zip.fetched (constraints: m:b:u:l)
-12-31 00:34:45.892  1558  1872 I SP      : Requesting download of URL https://www.gstatic.com/android/keyboard/emoji/20230201113008/en_us.zip to 60932fe37d5f6d7a3e60488d8a1755c4.zip.fetched (constraints: m:b:u:l)
-12-31 00:34:46.296  1469  5516 I MdiSyncModule: flag handling is skipping irrelevant intent.
-12-31 00:34:46.353  1469  5516 I MlBenchmarkInstaller: Device sampled out, skipping. [CONTEXT service_id=340 ]
-12-31 00:34:46.365  1469  5517 I MdiSyncModule: flag handling is skipping irrelevant intent.
-12-31 00:34:47.093  1469  5520 I MdiSyncModule: flag handling is skipping irrelevant intent.
-12-31 00:34:47.100  1469  5348 I MdiSyncModule: flag handling is skipping irrelevant intent.
-12-31 00:34:47.118  1469  5612 I MdiSyncModule: flag handling is skipping irrelevant intent.
-12-31 00:34:47.138  1469  5603 I MdiSyncModule: flag handling is skipping irrelevant intent.
-12-31 00:34:47.208  1469  5517 I MdiSyncModule: flag handling is skipping irrelevant intent.
-12-31 00:34:47.673  1038  1277 D BtGatt.ScanManager: handling stopping scan  [ScanClient scanModeApp -1 scanModeUsed -1 [appScanStats com.google.uid.shared:10131]]
-12-31 00:34:47.675  1038  1277 D BtGatt.ScanManager: handling stopping scan  [ScanClient scanModeApp -1 scanModeUsed -1 [appScanStats com.google.uid.shared:10131]]
-12-31 00:34:48.155  5289  5289 I ImeTracker: com.instinct.chat:6e882eac: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
-12-31 00:34:48.161   521  2228 D ContentCapturePerUserService: Notified activity assist data for activity: Token{a4c7c0f ActivityRecord{58f7ce9 u0 com.instinct.chat/.LoginActivity t9}} without a session Id
-12-31 00:34:48.189  1558  1558 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x81(Password) imeOptions=0x6 privateImeOptions=null actionName=DONE actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=non-empty label=null packageName=com.instinct.chat fieldId=-1 fieldName=null extras=null}, false)
-12-31 00:34:48.212  1558  1558 I GoogleInputMethodService: GoogleInputMethodService.onStartInputView():1995 onStartInputView(EditorInfo{inputType=0x81(Password) imeOptions=0x6 privateImeOptions=null actionName=DONE actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=non-empty label=null packageName=com.instinct.chat fieldId=-1 fieldName=null extras=null}, false)
-12-31 00:34:48.244  1558  1558 I AndroidIME: AbstractIme.onActivate():86 PasswordIme.onActivate() : EditorInfo = inputType=0x81(Password) imeOptions=0x6 privateImeOptions=null actionName=DONE actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=non-empty label=null packageName=com.instinct.chat fieldId=-1 fieldName=null extras=null, IncognitoMode = false, DeviceLocked = false
-12-31 00:34:48.276   521  2742 D CoreBackPreview: Window{5b2ebe7 u0 com.instinct.chat/com.instinct.chat.LoginActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@fb5cb07, mPriority=0, mIsAnimationCallback=false}
-12-31 00:34:49.710  1558  1796 W JobInfoUtil: JobInfoUtil.setJobInfo():56 The max execution delay will be ignored for periodic task: daily_ping_task
-12-31 00:34:49.748  5289  5289 I ImeTracker: com.instinct.chat:6e882eac: onShown
-12-31 00:34:49.790  1558  1796 I JobSchedulerImpl: JobSchedulerImpl.schedule():91 Schedule task: daily_ping_task (id=-1305128564). Success.
-12-31 00:34:50.261  5618  5683 I NearbySharing: Stopping scanning because Bluetooth is disabled. [CONTEXT service_id=194 ]
-12-31 00:34:50.262  5618  5683 I NearbySharing: Stopping Fast Init advertisement because Bluetooth is off. [CONTEXT service_id=194 ]
-12-31 00:34:50.262  5618  5683 I NearbySharing: Stopping advertising because Bluetooth is disabled. [CONTEXT service_id=194 ]
-12-31 00:34:50.289  5618  5683 I NearbySharing: Stopping FastInitiation scanning because Bluetooth is disabled. [CONTEXT service_id=194 ]
-12-31 00:34:50.303  5618  5683 I NearbySharing: Stopping scanning because Bluetooth is disabled. [CONTEXT service_id=194 ]
-12-31 00:34:50.307  5618  5683 I NearbySharing: Stopping Fast Init advertisement because Bluetooth is off. [CONTEXT service_id=194 ]
-12-31 00:34:50.307  5618  5683 I NearbySharing: Stopping advertising because Bluetooth is disabled. [CONTEXT service_id=194 ]
-12-31 00:34:50.324   521   521 D AutofillInlineSuggestionsRequestSession: maybeNotifyFillUiEventLoked(): hasSuggestionToShow=false, mPreviousHasNonPinSuggestionShow=false
-12-31 00:34:50.328  5618  5683 I NearbySharing: Stopping FastInitiation scanning because Bluetooth is disabled. [CONTEXT service_id=194 ]
-12-31 00:34:50.383  5618  5683 I NearbySharing: Stopping scanning because Nearby Sharing is disabled. [CONTEXT service_id=194 ]
-12-31 00:34:50.396  5618  5683 I NearbySharing: Stopping Fast Init advertisement because we're not scanning in the foreground. [CONTEXT service_id=194 ]
-12-31 00:34:50.403  5618  5683 I NearbySharing: Stopping advertising because Nearby Sharing is disabled. [CONTEXT service_id=194 ]
-12-31 00:34:50.472  5618  5683 I NearbySharing: Stopping advertising because Nearby Sharing is disabled. [CONTEXT service_id=194 ]
-12-31 00:34:50.649  5618  5683 I NearbySharing: Stopping scanning because Nearby Sharing is disabled. [CONTEXT service_id=194 ]
-12-31 00:34:50.653  5618  5683 I NearbySharing: Stopping Fast Init advertisement because we're not scanning in the foreground. [CONTEXT service_id=194 ]
-12-31 00:34:50.660  5618  5683 I NearbySharing: Stopping advertising because Nearby Sharing is disabled. [CONTEXT service_id=194 ]
-12-31 00:34:50.946  5618  5618 I GCoreUlr: Stopping handler for UlrDispSvcFast
-12-31 00:34:54.060  5644  5726 I MdiSyncModule: flag handling is skipping irrelevant intent.
-12-31 00:34:54.227  5644  5730 W RecoverableKeyStoreGms: [WrappingKeyManager] InternalRecoveryServiceException during wrapping key generation [CONTEXT service_id=172 ]
-12-31 00:34:54.705  5618  5714 I LSR     : Stopping periodic location reporting [CONTEXT service_id=277 ]
-12-31 00:34:54.836  5644  5729 I MlBenchmarkInstaller: Device sampled out, skipping. [CONTEXT service_id=340 ]
-12-31 00:34:55.851  5618  6054 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
-12-31 00:34:56.028  5644  5734 I Checkin : [CheckinRequestProcessor] Default Task : Checkin Succeeded: https://android.googleapis.com/checkin (fragment #1).
-12-31 00:34:56.428  1811  2837 I NetworkRecognitionRnr: Using pair HTTP connection
-12-31 00:34:56.457  5618  5618 I GCoreUlr: Stopping handler for UlrDispSvcFast
-12-31 00:34:56.464  1811  4303 I NetworkRecognitionRnr: Using pair HTTP connection
-12-31 00:34:56.864  1038  1277 D BtGatt.ScanManager: handling stopping scan  [ScanClient scanModeApp 2 scanModeUsed 2 [appScanStats com.google.uid.shared:10131]]
-12-31 00:34:56.912  5618  6068 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
-12-31 00:34:58.136  1677  3587 I AiAiEcho: AppIndexer Package:[com.google.android.contacts] UserProfile:[0] Enabled:[true].
-12-31 00:34:58.577  1015  6088 D NetworkMonitor/100: PROBE_HTTP http://connectivitycheck.gstatic.com/generate_204 Probe failed with exception java.io.IOException: unexpected end of stream on com.android.okhttp.Address@378478cc
-12-31 00:34:58.656  5618  5868 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
-12-31 00:34:58.961  1015  6087 D NetworkMonitor/100: PROBE_HTTPS https://www.google.com/generate_204 time=396ms ret=204 request={Connection=[close], User-Agent=[Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/60.0.3112.32 Safari/537.36]} headers={null=[HTTP/1.1 204 No Content], Alt-Svc=[h3=":443"; ma=2592000,h3-29=":443"; ma=2592000], Connection=[close], Content-Length=[0], Cross-Origin-Resource-Policy=[cross-origin], Date=[Thu, 31 Dec 2026 00:34:59 GMT], X-Android-Received-Millis=[1798677298961], X-Android-Response-Source=[NETWORK 204], X-Android-Selected-Protocol=[http/1.1], X-Android-Sent-Millis=[1798677298742]}
-12-31 00:35:00.038  5289  5289 E FrameTracker: force finish cuj, time out: J<IME_INSETS_ANIMATION::0@0@com.instinct.chat>
+01-01 00:09:53.112  4382  4499 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f40a/lottie.json
+01-01 00:09:53.112  4382  4499 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f40a/lottie.json)
+01-01 00:09:53.143  4382  4485 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f40d/lottie.json
+01-01 00:09:53.143  4382  4485 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f40d/lottie.json)
+01-01 00:09:53.168  5644  6059 I MdiSyncModule: flag handling is skipping irrelevant intent.
+01-01 00:09:53.200  5644  5931 I MdiSyncModule: flag handling is skipping irrelevant intent.
+01-01 00:09:53.215  4382  4920 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f438/lottie.json
+01-01 00:09:53.217  4382  4920 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f438/lottie.json)
+01-01 00:09:53.243  4382  4499 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f407/lottie.json
+01-01 00:09:53.243  4382  4499 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f407/lottie.json)
+01-01 00:09:53.246  4382  4920 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f400/lottie.json
+01-01 00:09:53.246  4382  4920 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f400/lottie.json)
+01-01 00:09:53.254  5644  5747 I MdiSyncModule: flag handling is skipping irrelevant intent.
+01-01 00:09:53.266  4382  4485 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f429/lottie.json
+01-01 00:09:53.266  4382  4485 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f429/lottie.json)
+01-01 00:09:53.293  5644  5936 I MdiSyncModule: flag handling is skipping irrelevant intent.
+01-01 00:09:53.312  5644  5932 I MdiSyncModule: flag handling is skipping irrelevant intent.
+01-01 00:09:53.319  4382  4920 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f415/lottie.json
+01-01 00:09:53.319  4382  4920 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f415/lottie.json)
+01-01 00:09:53.329  4382  4499 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f9ae/lottie.json
+01-01 00:09:53.330  4382  4499 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f9ae/lottie.json)
+01-01 00:09:53.352  5644  5937 I MdiSyncModule: flag handling is skipping irrelevant intent.
+01-01 00:09:53.404  4382  4485 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f415_200d_1f9ba/lottie.json
+01-01 00:09:53.404  4382  4485 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f415_200d_1f9ba/lottie.json)
+01-01 00:09:53.411  4382  4920 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f416/lottie.json
+01-01 00:09:53.411  4382  4920 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f416/lottie.json)
+01-01 00:09:53.496  4382  4499 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f40e/lottie.json
+01-01 00:09:53.496  4382  4499 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f40e/lottie.json)
+01-01 00:09:53.511  5644  6056 I MdiSyncModule: flag handling is skipping irrelevant intent.
+01-01 00:09:53.520  4382  4920 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1facf/lottie.json
+01-01 00:09:53.523  4382  4920 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1facf/lottie.json)
+01-01 00:09:53.554  4382  4485 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f402/lottie.json
+01-01 00:09:53.554  4382  4485 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f402/lottie.json)
+01-01 00:09:53.559  4382  4920 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f410/lottie.json
+01-01 00:09:53.559  4382  4920 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f410/lottie.json)
+01-01 00:09:53.597  5644  6058 I MdiSyncModule: flag handling is skipping irrelevant intent.
+01-01 00:09:53.617  4382  4499 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f998/lottie.json
+01-01 00:09:53.617  4382  4499 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f998/lottie.json)
+01-01 00:09:53.669  4382  4485 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f405/lottie.json
+01-01 00:09:53.671  4382  4485 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f405/lottie.json)
+01-01 00:09:53.675  4382  4920 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f412/lottie.json
+01-01 00:09:53.675  4382  4920 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f412/lottie.json)
+01-01 00:09:53.693  5644  6056 I MdiSyncModule: flag handling is skipping irrelevant intent.
+01-01 00:09:53.743  4382  4499 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f98d/lottie.json
+01-01 00:09:53.743  4382  4499 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f98d/lottie.json)
+01-01 00:09:53.757  4382  4920 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f9a7/lottie.json
+01-01 00:09:53.758  4382  4920 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f9a7/lottie.json)
+01-01 00:09:53.775  4382  4485 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f43f_fe0f/lottie.json
+01-01 00:09:53.775  4382  4485 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f43f_fe0f/lottie.json)
+01-01 00:09:53.779  4382  4499 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f9a6/lottie.json
+01-01 00:09:53.779  4382  4499 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f9a6/lottie.json)
+01-01 00:09:53.896  4382  4920 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f987/lottie.json
+01-01 00:09:53.896  4382  4920 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f987/lottie.json)
+01-01 00:09:53.901  4382  4485 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f426/lottie.json
+01-01 00:09:53.902  4382  4485 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f426/lottie.json)
+01-01 00:09:53.930  4382  4499 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f426_200d_2b1b/lottie.json
+01-01 00:09:53.930  4382  4499 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f426_200d_2b1b/lottie.json)
+01-01 00:09:53.977  5644  5939 I MdiSyncModule: flag handling is skipping irrelevant intent.
+01-01 00:09:53.999  4382  4920 D cevx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f413/lottie.json
+01-01 00:09:53.999  4382  4920 V cevx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f413/lottie.json)
