@@ -29,7 +29,7 @@ art-verifier|rejected=0
 ++ cat seed/fatal-count.txt
 + echo 'fatal-total|0|seed/crash.txt'
 fatal-total|0|seed/crash.txt
-++ sed -n 's/^sha=//p' seed/apk-sha.txt
 ++ cut '-d ' -f1
-+ echo 'apk-sha|78fdbfbebe8f873569494d901a66f1eacde3dd8b289f6c7eb5df1221b3afa896|seed/apk-sha.txt'
-apk-sha|78fdbfbebe8f873569494d901a66f1eacde3dd8b289f6c7eb5df1221b3afa896|seed/apk-sha.txt
+++ sed -n 's/^sha=//p' seed/apk-sha.txt
++ echo 'apk-sha|15f5a6d7be4e2a7c3138a550da9e9f0e61f876c157479636a09fd7be0a303729|seed/apk-sha.txt'
+apk-sha|15f5a6d7be4e2a7c3138a550da9e9f0e61f876c157479636a09fd7be0a303729|seed/apk-sha.txt
