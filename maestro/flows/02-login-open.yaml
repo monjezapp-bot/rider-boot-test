@@ -1,0 +1,20 @@
+appId: dev.togo.rider.offlinemap
+---
+- runFlow:
+    when:
+      visible: ".*responding.*"
+    commands:
+      - tapOn: "Wait"
+# Step 1 of login: open the form and enter the rider phone number.
+# The password is typed by adb right after this flow (Maestro's inputText mangles it).
+- launchApp
+- extendedWaitUntil:
+    visible: "سجّل دخولك وابدأ عملك."
+    timeout: 300000
+- takeScreenshot: 10-login
+- tapOn:
+    point: "50%,38%"
+- inputText: ${RIDER_TEST_PHONE}
+- hideKeyboard
+- takeScreenshot: 11-phone-entered
+- tapOn: "كلمة المرور"
