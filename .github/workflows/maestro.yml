@@ -1,0 +1,94 @@
+name: maestro
+on:
+  workflow_dispatch:
+    inputs:
+      apk_url:
+        description: "APK URL (empty = urls.txt line 1)"
+        required: false
+        default: ""
+permissions:
+  contents: write
+jobs:
+  flow:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Enable KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+
+      - name: Fetch the APK under test
+        run: |
+          set -euo pipefail
+          URL="${{ github.event.inputs.apk_url }}"
+          [ -n "${URL:-}" ] || URL=$(sed -n '1p' urls.txt)
+          echo "$URL" | tee artifacts-apk-source.txt
+          mkdir -p artifacts/screenshots artifacts/maestro
+          cp artifacts-apk-source.txt artifacts/apk-source.txt
+          curl -fL --retry 3 --retry-delay 2 -o rider.apk "$URL"
+          ls -l rider.apk | tee artifacts/apk-size.txt
+          sha256sum rider.apk | tee artifacts/apk-sha256.txt
+
+      - name: Install Maestro
+        run: |
+          set -euo pipefail
+          curl -Ls "https://get.maestro.mobile.dev" | bash
+          echo "$HOME/.maestro/bin" >> "$GITHUB_PATH"
+
+      - name: Maestro flow on the emulator
+        uses: reactivecircus/android-emulator-runner@v2
+        env:
+          RIDER_TEST_PHONE: ${{ secrets.RIDER_PHONE }}
+          RIDER_TEST_PASSWORD: ${{ secrets.RIDER_PASSWORD }}
+        with:
+          api-level: 34
+          target: google_apis
+          arch: x86_64
+          ram-size: 4096M
+          profile: pixel_6
+          disable-animations: true
+          emulator-boot-timeout: 900
+          emulator-options: -no-snapshot -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none
+          script: bash scripts/maestro-run.sh
+
+      - name: Write proof
+        if: always()
+        run: |
+          SHA=$(awk '{print $1}' artifacts/apk-sha256.txt 2>/dev/null | head -1)
+          SHOTS=$(ls artifacts/screenshots/*.png 2>/dev/null | wc -l)
+          FATAL=$(tr -dc '0-9' < artifacts/fatal-count.txt 2>/dev/null | head -c 6)
+          VERR=$(tr -dc '0-9' < artifacts/verify-errors.txt 2>/dev/null | head -c 6)
+          mkdir -p proof
+          SHA="$SHA" SHOTS="$SHOTS" FATAL="$FATAL" VERR="$VERR" python3 - > "proof/maestro-${SHA:-unknown}.json" <<'PY'
+          import json, os, datetime
+          print(json.dumps({
+            "sha256": os.environ.get("SHA") or "unknown",
+            "workflow": "maestro",
+            "run_id": os.environ.get("GITHUB_RUN_ID"),
+            "screenshots": int(os.environ.get("SHOTS") or 0),
+            "fatal_count": int(os.environ.get("FATAL") or 0),
+            "verification_errors": int(os.environ.get("VERR") or 0),
+            "finished_at": datetime.datetime.utcnow().isoformat() + "Z",
+          }, indent=1))
+          PY
+          cat "proof/maestro-${SHA:-unknown}.json"
+
+      - name: Commit proof
+        if: always()
+        run: |
+          git config user.name "boot-bot"
+          git config user.email "boot-bot@boot-bot.invalid"
+          git pull --rebase origin main || git rebase --abort || true
+          git add -A proof
+          git commit -m "maestro ${{ github.run_id }}" || echo nothing-to-commit
+          for i in 1 2 3 4; do git push && break; sleep 5; git pull --rebase origin main || true; done
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: maestro-artifacts
+          path: artifacts
