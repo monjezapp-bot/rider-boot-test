@@ -1,0 +1,27 @@
+appId: dev.togo.rider.offlinemap
+---
+# Login with the test rider account, then reach the orders screen.
+# The two inputs have no id/hint, so they are addressed by position on the 1080x2400 pixel_6 profile.
+- launchApp
+- extendedWaitUntil:
+    visible: "سجّل دخولك وابدأ عملك."
+    timeout: 120000
+- takeScreenshot: 10-login
+- tapOn:
+    point: "50%,38%"
+- inputText: ${RIDER_TEST_PHONE}
+- takeScreenshot: 11-phone-entered
+- tapOn:
+    point: "50%,44%"
+- inputText: ${RIDER_TEST_PASSWORD}
+- hideKeyboard
+- takeScreenshot: 12-ready
+- tapOn: "دخول"
+- extendedWaitUntil:
+    notVisible: "سجّل دخولك وابدأ عملك."
+    timeout: 120000
+- takeScreenshot: 13-after-login
+- extendedWaitUntil:
+    visible: ".*(الطلبات|أوردر|أوردرات|طلبيات|الشفت|الوردية).*"
+    timeout: 90000
+- takeScreenshot: 14-orders
