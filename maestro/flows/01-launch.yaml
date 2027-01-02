@@ -1,0 +1,12 @@
+appId: dev.togo.rider.offlinemap
+---
+- launchApp:
+    clearState: true
+- waitForAnimationToEnd:
+    timeout: 40000
+- takeScreenshot: 01-launch
+- runFlow:
+    when:
+      visible: "سجّل دخولك وابدأ عملك."
+    commands:
+      - takeScreenshot: 02-login-screen
