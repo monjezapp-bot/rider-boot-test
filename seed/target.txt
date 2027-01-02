@@ -1,2 +1,2 @@
-target: https://togo-rider-dl.pages.dev/apk/18419/rider-18419.apk
-want: sha=659184bb327e2999ac2eaeaa96a2b9df2ff90cb79d761edea608ca2d89437d13 size=79925215
+target: https://github.com/monjezapp-bot/rider-boot-test/releases/download/apk-18466/rider-18466.apk
+want: sha=none size=0

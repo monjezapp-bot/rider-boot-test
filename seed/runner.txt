@@ -1,2 +1,2 @@
-using remote run.sh (23596 bytes)
-2a4ed266e6bee5de537507919256671eba095d87c463ce953c109815eb632763  /tmp/run.sh
+target-in: https://github.com/monjezapp-bot/rider-boot-test/releases/download/apk-18466/rider-18466.apk
+8b8bd205922e7d5db36efef4b05f82dfb2000d559662f30fb7a9f479891e0470  rider-run.sh

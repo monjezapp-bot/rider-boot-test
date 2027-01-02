@@ -819,3 +819,30 @@ gps feeder pid=3844
 nav fab gone (try 1)
 sheet_with_route: sheet=not-found markers=-
 overview control: NOTFOUND try=8
+verifier_rejected=0
+0
+tap phone 540 914
+tap pass 540 1063
+login button: 540 1139
+capsule not found, fallback tap
+shift-start button gone (try 1)
+pill@10s: 
+pill@20s: 
+pill@30s: 
+pill@40s: 
+pill@50s: 
+pill@60s: 
+pill@70s: 
+pill@80s: 
+pill@90s: 
+pill@100s: 
+pill@110s: 
+pill@120s: 
+order card target: NOTFOUND
+sheet_no_route: sheet=not-found markers=-
+order row target: NOTFOUND
+admin_note_on_detail: not-rendered
+gps feeder pid=4039
+nav fab gone (try 1)
+sheet_with_route: sheet=not-found markers=-
+overview control: NOTFOUND try=8
