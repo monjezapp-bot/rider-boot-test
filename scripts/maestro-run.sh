@@ -46,9 +46,29 @@ run_flow maestro/flows/01-launch.yaml artifacts/maestro/01-launch.xml || STATUS=
 if [ -n "${RIDER_TEST_PASSWORD:-}" ]; then
   run_flow maestro/flows/02-login-open.yaml artifacts/maestro/02-login-open.xml || STATUS=1
   # Maestro's inputText drops characters of this password, so the secret is typed with adb here.
-  adb shell input text "$(printf '%s' "$RIDER_TEST_PASSWORD" | sed 's/ /%s/g')" >> artifacts/run.txt 2>&1 || STATUS=1
+  # The app drops the first characters typed straight after focus, so wait, then type in chunks.
+  PW=$(printf '%s' "$RIDER_TEST_PASSWORD" | sed 's/ /%s/g')
+  sleep 3
+  adb shell input text "${PW:0:6}" >> artifacts/run.txt 2>&1 || STATUS=1
+  sleep 1
+  adb shell input text "${PW:6:6}" >> artifacts/run.txt 2>&1 || STATUS=1
+  sleep 1
+  adb shell input text "${PW:12}" >> artifacts/run.txt 2>&1 || STATUS=1
   sleep 1
   adb shell input keyevent 111 >> artifacts/run.txt 2>&1 || true
+  adb shell uiautomator dump /sdcard/ui-pw.xml > /dev/null 2>&1 || true
+  adb pull /sdcard/ui-pw.xml artifacts/ui-pw.xml > /dev/null 2>&1 || true
+  python3 - artifacts/ui-pw.xml >> artifacts/run.txt 2>&1 <<'PYX'
+import re,sys
+try:
+    x=open(sys.argv[1],encoding='utf-8').read()
+except Exception as e:
+    print('pw-check: no dump', e); raise SystemExit
+eds=[m.group(0) for m in re.finditer(r'<node[^>]*class="android.widget.EditText"[^>]*>',x)]
+for i,tag in enumerate(eds):
+    t=re.search(r'text="([^"]*)"',tag)
+    print(f'pw-check: EditText{i} len={len(t.group(1)) if t else -1}')
+PYX
   adb exec-out screencap -p > artifacts/screenshots/12-ready.png 2>/dev/null || true
   run_flow maestro/flows/03-submit-orders.yaml artifacts/maestro/03-submit-orders.xml || STATUS=1
 else
