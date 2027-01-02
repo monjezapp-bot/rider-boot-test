@@ -1,5 +1,10 @@
 appId: dev.togo.rider.offlinemap
 ---
+- runFlow:
+    when:
+      visible: ".*responding.*"
+    commands:
+      - tapOn: "Wait"
 # Login with the test rider account, then reach the orders screen.
 # The two inputs carry no id/hint, so they are addressed by position on the 1080x2400 pixel_6 profile.
 - launchApp
