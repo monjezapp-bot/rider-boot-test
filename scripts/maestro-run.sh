@@ -28,8 +28,13 @@ sleep 2
   done ) &
 ANR=$!
 
+# adb "input text" splits on spaces and silently drops them, so the password is handed to
+# Maestro with %s in place of each space; adb turns %s back into a space on the device.
+PW_FOR_ADB=$(printf '%s' "${RIDER_TEST_PASSWORD:-}" | sed 's/ /%s/g')
+echo "creds: phone_len=${#RIDER_TEST_PHONE} pass_len=${#RIDER_TEST_PASSWORD} spaces=$(printf '%s' "${RIDER_TEST_PASSWORD:-}" | tr -cd ' ' | wc -c)" > artifacts/creds-len.txt
+
 run_flow() { # $1 = flow file, $2 = junit out
-  maestro test -e RIDER_TEST_PHONE="${RIDER_TEST_PHONE:-}" -e RIDER_TEST_PASSWORD="${RIDER_TEST_PASSWORD:-}" \
+  maestro test -e RIDER_TEST_PHONE="${RIDER_TEST_PHONE:-}" -e RIDER_TEST_PASSWORD="$PW_FOR_ADB" \
     --format junit --output "$2" "$1" >> artifacts/run.txt 2>&1
   local rc=$?
   echo "$1 -> exit $rc" | tee -a artifacts/run.txt
