@@ -17,6 +17,17 @@ adb shell screenrecord --size 720x1280 --bit-rate 2000000 --time-limit 420 /sdca
 REC=$!
 sleep 2
 
+# The software-GPU emulator sometimes throws a launcher ANR dialog over the app; it hides the
+# login form from the accessibility tree, so dismiss any that appear while the flows run.
+( for i in $(seq 1 150); do
+    if adb shell dumpsys window windows 2>/dev/null | grep -qiE "Application Not Responding|isn.t responding"; then
+      adb shell input keyevent KEYCODE_BACK >/dev/null 2>&1 || true
+      echo "anr dismissed (tick $i)" >> artifacts/anr-dismissed.txt
+    fi
+    sleep 4
+  done ) &
+ANR=$!
+
 run_flow() { # $1 = flow file, $2 = junit out
   maestro test -e RIDER_TEST_PHONE="${RIDER_TEST_PHONE:-}" -e RIDER_TEST_PASSWORD="${RIDER_TEST_PASSWORD:-}" \
     --format junit --output "$2" "$1" >> artifacts/run.txt 2>&1
@@ -43,6 +54,7 @@ if [ -n "${LATEST:-}" ]; then
   find "$LATEST" -name '*.png' -exec cp -f {} artifacts/screenshots/ \; 2>/dev/null || true
 fi
 
+kill "$ANR" 2>/dev/null || true
 kill -INT "$REC" 2>/dev/null || true
 sleep 3
 adb pull /sdcard/run.mp4 artifacts/run.mp4 2>/dev/null || true
