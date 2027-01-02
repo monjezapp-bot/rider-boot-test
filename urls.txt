@@ -1,4 +1,4 @@
-https://github.com/monjezapp-bot/rider-boot-test/releases/download/apk-18460/rider-18460.apk
+https://togo-rider-dl.pages.dev/apk/18419/rider-18419.apk
 
 dev.togo.rider.offlinemap
 .MainActivity
