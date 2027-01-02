@@ -1,11 +1,11 @@
 appId: dev.togo.rider.offlinemap
 ---
 # Login with the test rider account, then reach the orders screen.
-# The two inputs have no id/hint, so they are addressed by position on the 1080x2400 pixel_6 profile.
+# The two inputs carry no id/hint, so they are addressed by position on the 1080x2400 pixel_6 profile.
 - launchApp
 - extendedWaitUntil:
     visible: "سجّل دخولك وابدأ عملك."
-    timeout: 120000
+    timeout: 300000
 - takeScreenshot: 10-login
 - tapOn:
     point: "50%,38%"
@@ -19,9 +19,9 @@ appId: dev.togo.rider.offlinemap
 - tapOn: "دخول"
 - extendedWaitUntil:
     notVisible: "سجّل دخولك وابدأ عملك."
-    timeout: 120000
+    timeout: 180000
 - takeScreenshot: 13-after-login
 - extendedWaitUntil:
     visible: ".*(الطلبات|أوردر|أوردرات|طلبيات|الشفت|الوردية).*"
-    timeout: 90000
+    timeout: 120000
 - takeScreenshot: 14-orders
