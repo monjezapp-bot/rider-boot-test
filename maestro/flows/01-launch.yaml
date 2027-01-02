@@ -1,12 +1,8 @@
 appId: dev.togo.rider.offlinemap
 ---
-- launchApp:
-    clearState: true
-- waitForAnimationToEnd:
-    timeout: 40000
+# Cold launch only: no clearState, so the map archive the app already unpacked stays put.
+- launchApp
+- extendedWaitUntil:
+    visible: ".*(سجّل دخولك وابدأ عملك|تجهيز الخريطة|Showing a Map).*"
+    timeout: 240000
 - takeScreenshot: 01-launch
-- runFlow:
-    when:
-      visible: "سجّل دخولك وابدأ عملك."
-    commands:
-      - takeScreenshot: 02-login-screen
