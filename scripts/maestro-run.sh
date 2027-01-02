@@ -10,6 +10,8 @@ echo "== install ==" | tee artifacts/run.txt
 adb install -r rider.apk 2>&1 | tee -a artifacts/run.txt || STATUS=1
 adb shell pm list packages | grep -i togo > artifacts/packages.txt 2>&1 || true
 adb logcat -c 2>/dev/null || true
+adb shell settings put global hide_error_dialogs 1 2>/dev/null || true
+adb shell settings put global window_animation_scale 0 2>/dev/null || true
 
 adb shell screenrecord --size 720x1280 --bit-rate 2000000 --time-limit 420 /sdcard/run.mp4 &
 REC=$!
