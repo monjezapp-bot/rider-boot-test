@@ -1,0 +1,18 @@
+appId: dev.togo.rider.offlinemap
+---
+- runFlow:
+    when:
+      visible: ".*responding.*"
+    commands:
+      - tapOn: "Wait"
+# Step 2 of login: submit and prove we reached the orders screen.
+- takeScreenshot: 12-ready
+- tapOn: "دخول"
+- extendedWaitUntil:
+    notVisible: "سجّل دخولك وابدأ عملك."
+    timeout: 180000
+- takeScreenshot: 13-after-login
+- extendedWaitUntil:
+    visible: ".*(الطلبات|أوردر|أوردرات|طلبيات|الشفت|الوردية).*"
+    timeout: 120000
+- takeScreenshot: 14-orders
