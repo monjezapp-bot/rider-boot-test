@@ -31,7 +31,7 @@ ANR=$!
 # adb "input text" splits on spaces and silently drops them, so the password is handed to
 # Maestro with %s in place of each space; adb turns %s back into a space on the device.
 PW_FOR_ADB=$(printf '%s' "${RIDER_TEST_PASSWORD:-}" | sed 's/ /%s/g')
-echo "creds: phone_len=${#RIDER_TEST_PHONE} pass_len=${#RIDER_TEST_PASSWORD} spaces=$(printf '%s' "${RIDER_TEST_PASSWORD:-}" | tr -cd ' ' | wc -c)" > artifacts/creds-len.txt
+printf '%s' "${RIDER_TEST_PASSWORD:-}" | python3 -c "import sys;s=sys.stdin.read();print(\"pass_len=%d upper=%d lower=%d digit=%d other=%d\"%(len(s),sum(c.isupper() for c in s),sum(c.islower() for c in s),sum(c.isdigit() for c in s),sum(not c.isalnum() for c in s)))" > artifacts/creds-mask.txt
 
 run_flow() { # $1 = flow file, $2 = junit out
   maestro test -e RIDER_TEST_PHONE="${RIDER_TEST_PHONE:-}" -e RIDER_TEST_PASSWORD="$PW_FOR_ADB" \
@@ -44,7 +44,13 @@ run_flow() { # $1 = flow file, $2 = junit out
 run_flow maestro/flows/01-launch.yaml artifacts/maestro/01-launch.xml || STATUS=1
 
 if [ -n "${RIDER_TEST_PASSWORD:-}" ]; then
-  run_flow maestro/flows/02-login-orders.yaml artifacts/maestro/02-login-orders.xml || STATUS=1
+  run_flow maestro/flows/02-login-open.yaml artifacts/maestro/02-login-open.xml || STATUS=1
+  # Maestro's inputText drops characters of this password, so the secret is typed with adb here.
+  adb shell input text "$(printf '%s' "$RIDER_TEST_PASSWORD" | sed 's/ /%s/g')" >> artifacts/run.txt 2>&1 || STATUS=1
+  sleep 1
+  adb shell input keyevent 111 >> artifacts/run.txt 2>&1 || true
+  adb exec-out screencap -p > artifacts/screenshots/12-ready.png 2>/dev/null || true
+  run_flow maestro/flows/03-submit-orders.yaml artifacts/maestro/03-submit-orders.xml || STATUS=1
 else
   echo "login flow skipped: no RIDER_TEST_PASSWORD secret" | tee artifacts/maestro/login-skipped.txt
   STATUS=1
