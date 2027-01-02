@@ -6,7 +6,8 @@ appId: dev.togo.rider.offlinemap
     commands:
       - tapOn: "Wait"
 # Login with the test rider account, then reach the orders screen.
-# The two inputs carry no id/hint, so they are addressed by position on the 1080x2400 pixel_6 profile.
+# The inputs carry no id/hint; their floating labels sit exactly over the fields, so the label
+# text is the stable handle. The keyboard is hidden between fields so the layout does not shift.
 - launchApp
 - extendedWaitUntil:
     visible: "سجّل دخولك وابدأ عملك."
@@ -15,9 +16,9 @@ appId: dev.togo.rider.offlinemap
 - tapOn:
     point: "50%,38%"
 - inputText: ${RIDER_TEST_PHONE}
+- hideKeyboard
 - takeScreenshot: 11-phone-entered
-- tapOn:
-    point: "50%,44%"
+- tapOn: "كلمة المرور"
 - inputText: ${RIDER_TEST_PASSWORD}
 - hideKeyboard
 - takeScreenshot: 12-ready
